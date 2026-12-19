@@ -23,6 +23,8 @@
 
 ## Figures
 
+![Where the gene came from](figures/tatdn2p1_origin.png)
+![Only the nuclease half is under selection](figures/tatdn2p1_selection.png)
 ![No loss-of-function variants in people](figures/tatdn2p1_people.png)
 ![Open frame kept across mammals](figures/tatdn2p1_mammals.png)
 ![Ribosomes on the frame in testis](figures/tatdn2p1_ribosomes.png)

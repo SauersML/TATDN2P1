@@ -19,5 +19,4 @@ ax.set_title("TATDN2P1 passes: 0 loss-of-function variants, "
              "24.2 expected", fontsize=11)
 ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout()
-fig.savefig("/Users/user/agent-scratch/bio-claude/figs/fig-tatdn2p1/"
-            "tatdn2p1_lof.png", dpi=160)
+fig.savefig("tatdn2p1_lof.png", dpi=160)

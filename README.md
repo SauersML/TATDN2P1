@@ -21,6 +21,13 @@
 
 **Corrections and limits:** In blind-check/RESULT.md the ribosome row still has empty placeholders, because that run finished 32 minutes after the text; its output is blind-check/data/ribosomes_rana.txt. An earlier statement that macaques, mangabeys, langurs and owl monkey lost the frame is withdrawn: the alignment broke at a repeat.
 
+## Figures
+
+![No loss-of-function variants in people](figures/tatdn2p1_people.png)
+![Open frame kept across mammals](figures/tatdn2p1_mammals.png)
+![Ribosomes on the frame in testis](figures/tatdn2p1_ribosomes.png)
+![The predicted protein](figures/tatdn2p1_protein.png)
+
 ## Files
 
 | Folder | What | From the working folder |

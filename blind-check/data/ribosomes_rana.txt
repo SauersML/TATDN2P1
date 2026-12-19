@@ -1,0 +1,19 @@
+donors ['D1', 'D2', 'D3'] P-sites in single-gene transcripts {'D1': 24418529, 'D2': 28579061, 'D3': 26855272} offsets {'D1': {'26': 9, '27': 10, '28': 12, '29': 12, '30': 12, '31': 12, '32': 12, '33': 12, '34': 12}, 'D2': {'26': 9, '27': 11, '28': 12, '29': 12, '30': 12, '31': 12, '32': 12, '33': 12, '34': 12}, 'D3': {'26': 9, '27': 9, '28': 12, '29': 12, '30': 12, '31': 13, '32': 13, '33': 13, '34': 13}}
+CANDIDATE strict {'t': 'TATDN2P1', 'kind': 'cand', 'n': 554, 'f': [423, 69, 62], 'npos': 259, 'p0': 165, 'don': {'D1': 192, 'D2': 246, 'D3': 116}, 'cod': 115, 'nc': 653, 'half': [211, 212], 'u3': 7, 'l3': 300, 'u5': 129, 'anti': 13, 'f0dens': 215.92649310872895, 'dens': 282.7973455844819, 'd3': 23.333333333333336}
+  frame-0 share reads 0.764 (0.73, 0.8) positions 165 / 259 p = 1.8341674710171688e-23 YES (without ranks) True
+  all reads that fit here with <= 1 mismatch [722, 118, 84] {'D1': 332, 'D2': 389, 'D3': 203} 3' 11
+  codons with reads (decile of ORF) [7, 60, 19, 60, 65, 50, 39, 31, 33, 59] first codons {}
+  where the not strict reads fit too [(('shared', 'chr1'), 187244), (('strict', ''), 514), (('shared', 'chr2'), 292), (('loose', 'chr13'), 259), (('strict', 'chr13'), 191), (('shared', 'chr3'), 171), (('shared', 'chr13'), 167), (('shared', 'chr4'), 73), (('shared', 'chr6'), 44), (('shared', 'chr5'), 42), (('shared', 'chr7'), 34), (('shared', 'chr9'), 17)]
+living targets 200 >=30 strict P-sites 165 YES 155 frame-0 share 5,50,95 % [0.63, 0.75, 0.81] in-frame density median, 95 %, max [369.89, 9895.91, 32493.52] candidate 215.93 share under candidate 0.4
+known targets 10 >=30 strict P-sites 10 YES 7 frame-0 share 5,50,95 % [0.42, 0.74, 0.81] in-frame density median, 95 %, max [563.29, 6857.42, 22375.77] candidate 215.93 share under candidate 0.3
+   YES: [('TKTL1', 49201, 0.81, 597), ('TAF7L', 8326, 0.78, 377), ('PGK2', 8170, 0.76, 418), ('PDHA2', 2462, 0.73, 389), ('PABPC3', 1453, 0.74, 632), ('USP26', 390, 0.68, 914), ('TAF1L', 353, 0.56, 1827)]
+dead targets 356 >=30 strict P-sites 0 YES 0 frame-0 share 5,50,95 % None in-frame density median, 95 %, max [0.0, 1.44, 14.23] candidate 215.93 share under candidate 1.0
+   YES: []
+few targets 143 >=30 strict P-sites 5 YES 3 frame-0 share 5,50,95 % [0.61, 0.71, 0.81] in-frame density median, 95 %, max [0.0, 4.66, 220.67] candidate 215.93 share under candidate 0.993
+   YES: [('MYCLP1', 294, 0.81, 358), ('SIAH1P1', 202, 0.71, 275), ('SSU72P1', 30, 0.73, 194)]
+all dead incl. autosomes 756 YES 0 share under candidate's in-frame density 0.999
+living with similar counts 60 share with a lower frame-0 share 0.717
+GTEx testis TPM 0.899416 translation efficiency of living 10,50,90 % [11.6, 111.3, 453.9] candidate 314.4 rank 0.831 expected P-sites at 10th percentile 20
+TATDN2P3 {'shared +': 24643, 'shared -': 14931, 'strict -': 40, 'strict +': 16, 'loose -': 19, 'loose +': 5} None
+TATDN2P2 {'shared +': 105218, 'shared -': 61748, 'strict -': 1936, 'loose -': 406, 'strict +': 138, 'loose +': 49} None
+TATDN2 {'strict +': 1905, 'shared -': 254, 'shared +': 96, 'loose +': 250, 'strict -': 185, 'loose -': 9} [571, 376, 407]

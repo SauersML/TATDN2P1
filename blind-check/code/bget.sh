@@ -1,0 +1,2 @@
+cd ~/agent-scratch/bio-claude/valid/blind-tatdn/data
+for r in J9U6XK73014:nr J9U7PSXH016:prim J9U8E4RS016:mam; do curl -sS -m 100 "https://blast.ncbi.nlm.nih.gov/blast/Blast.cgi?CMD=Get&FORMAT_OBJECT=Alignment&FORMAT_TYPE=Text&ALIGNMENT_VIEW=Tabular&RID=${r%:*}&DESCRIPTIONS=500&ALIGNMENTS=500" -o ${r#*:}.txt; echo ${r#*:} $(grep -o "Status=[A-Z]*" ${r#*:}.txt | head -1) $(grep -c "^Query_" ${r#*:}.txt); done

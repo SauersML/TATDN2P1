@@ -1,0 +1,18 @@
+{
+  "dataset": "MSV000082508_PXD002367_HumanSperm_v4_resumable",
+  "n_spectra": 299262,
+  "modes": {
+    "cid_0p5da": {
+      "tot_psms_q01": 6722,
+      "p1_hits_q05": [],
+      "p3_hits_q05": [],
+      "tatdn2_peps_q01": []
+    },
+    "hcd_20ppm": {
+      "tot_psms_q01": 177,
+      "p1_hits_q05": [],
+      "p3_hits_q05": [],
+      "tatdn2_peps_q01": []
+    }
+  }
+}

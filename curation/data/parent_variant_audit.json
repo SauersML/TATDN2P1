@@ -1,0 +1,1940 @@
+[
+  {
+    "p1_range": "1-12",
+    "pep": "MASLEEGIYSLK",
+    "t2_range": "127-138",
+    "t2_sub": "MASLEEEACSLK",
+    "n_nonIL_diffs": 3,
+    "n_unexplained": 2,
+    "diffs": [
+      {
+        "pep_i": 7,
+        "t2_pos": 133,
+        "t2_aa": "E",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 134,
+        "t2_aa": "A",
+        "p1_aa": "I",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 135,
+        "t2_aa": "C",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10249604-G-A",
+            "hgvsp": "p.Cys135Tyr",
+            "ex_ac": 2,
+            "ex_an": 1365874,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "18-42",
+    "pep": "SSYNSMNPQFTAGSEGQNETEEPNK",
+    "t2_range": "144-168",
+    "t2_sub": "SSHNSTNSEFAAEAEGQNDTIEEPN",
+    "n_nonIL_diffs": 12,
+    "n_unexplained": 10,
+    "diffs": [
+      {
+        "pep_i": 3,
+        "t2_pos": 146,
+        "t2_aa": "H",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260158-C-T",
+            "hgvsp": "p.His146Tyr",
+            "ex_ac": 1,
+            "ex_an": 1460308,
+            "ex_flt": [],
+            "gn_ac": 1,
+            "gn_an": 151968,
+            "gn_flt": []
+          }
+        ]
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 149,
+        "t2_aa": "T",
+        "p1_aa": "M",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 151,
+        "t2_aa": "S",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 152,
+        "t2_aa": "E",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 154,
+        "t2_aa": "A",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 13,
+        "t2_pos": 156,
+        "t2_aa": "E",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 157,
+        "t2_aa": "A",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 19,
+        "t2_pos": 162,
+        "t2_aa": "D",
+        "p1_aa": "E",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 21,
+        "t2_pos": 164,
+        "t2_aa": "I",
+        "p1_aa": "E",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 23,
+        "t2_pos": 166,
+        "t2_aa": "E",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 24,
+        "t2_pos": 167,
+        "t2_aa": "P",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 25,
+        "t2_pos": 168,
+        "t2_aa": "N",
+        "p1_aa": "K",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260226-C-G",
+            "hgvsp": "p.Asn168Lys",
+            "ex_ac": 1,
+            "ex_an": 1461894,
+            "ex_flt": [
+              "AS_VQSR"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "48-72",
+    "pep": "GRPQDSGSSLSLSVLQEILGDDIPK",
+    "t2_range": "177-201",
+    "t2_sub": "RLRDQGSTMIYLKAIQGILGKSMPK",
+    "n_nonIL_diffs": 16,
+    "n_unexplained": 12,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 177,
+        "t2_aa": "R",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260251-A-G",
+            "hgvsp": "p.Arg177Gly",
+            "ex_ac": 4,
+            "ex_an": 1461894,
+            "ex_flt": [],
+            "gn_ac": 1,
+            "gn_an": 152232,
+            "gn_flt": []
+          }
+        ]
+      },
+      {
+        "pep_i": 2,
+        "t2_pos": 178,
+        "t2_aa": "L",
+        "p1_aa": "R",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 3,
+        "t2_pos": 179,
+        "t2_aa": "R",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260258-G-C",
+            "hgvsp": "p.Arg179Pro",
+            "ex_ac": 1,
+            "ex_an": 1461892,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 180,
+        "t2_aa": "D",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 181,
+        "t2_aa": "Q",
+        "p1_aa": "D",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 182,
+        "t2_aa": "G",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 183,
+        "t2_aa": "S",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 184,
+        "t2_aa": "T",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 185,
+        "t2_aa": "M",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 187,
+        "t2_aa": "Y",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260282-A-C",
+            "hgvsp": "p.Tyr187Ser",
+            "ex_ac": 4,
+            "ex_an": 1461892,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 13,
+        "t2_pos": 189,
+        "t2_aa": "K",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 190,
+        "t2_aa": "A",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 17,
+        "t2_pos": 193,
+        "t2_aa": "G",
+        "p1_aa": "E",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 21,
+        "t2_pos": 197,
+        "t2_aa": "K",
+        "p1_aa": "D",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 22,
+        "t2_pos": 198,
+        "t2_aa": "S",
+        "p1_aa": "D",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 23,
+        "t2_pos": 199,
+        "t2_aa": "M",
+        "p1_aa": "I",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260317-A-C",
+            "hgvsp": "p.Met199Leu",
+            "ex_ac": 1,
+            "ex_an": 1461890,
+            "ex_flt": [
+              "AS_VQSR"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          },
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260317-A-T",
+            "hgvsp": "p.Met199Leu",
+            "ex_ac": 0,
+            "ex_an": 1461888,
+            "ex_flt": [
+              "AC0"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "75-97",
+    "pep": "EEAVISSQSDLGECPYCGERPAR",
+    "t2_range": "204-226",
+    "t2_sub": "GEAATRAKPSAAEHPSHGEGPAR",
+    "n_nonIL_diffs": 14,
+    "n_unexplained": 12,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 204,
+        "t2_aa": "G",
+        "p1_aa": "E",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260333-G-A",
+            "hgvsp": "p.Gly204Glu",
+            "ex_ac": 1,
+            "ex_an": 1461878,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 207,
+        "t2_aa": "A",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 208,
+        "t2_aa": "T",
+        "p1_aa": "I",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260345-C-T",
+            "hgvsp": "p.Thr208Ile",
+            "ex_ac": 1,
+            "ex_an": 1461878,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 209,
+        "t2_aa": "R",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 210,
+        "t2_aa": "A",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 211,
+        "t2_aa": "K",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 212,
+        "t2_aa": "P",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 10,
+        "t2_pos": 213,
+        "t2_aa": "S",
+        "p1_aa": "D",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 214,
+        "t2_aa": "A",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 12,
+        "t2_pos": 215,
+        "t2_aa": "A",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 217,
+        "t2_aa": "H",
+        "p1_aa": "C",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 219,
+        "t2_aa": "S",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 17,
+        "t2_pos": 220,
+        "t2_aa": "H",
+        "p1_aa": "C",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 20,
+        "t2_pos": 223,
+        "t2_aa": "G",
+        "p1_aa": "R",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "98-106",
+    "pep": "NATIFAPQK",
+    "t2_range": "161-169",
+    "t2_sub": "NDTIEEPNK",
+    "n_nonIL_diffs": 4,
+    "n_unexplained": 4,
+    "diffs": [
+      {
+        "pep_i": 2,
+        "t2_pos": 162,
+        "t2_aa": "D",
+        "p1_aa": "A",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 165,
+        "t2_aa": "E",
+        "p1_aa": "F",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 166,
+        "t2_aa": "E",
+        "p1_aa": "A",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 168,
+        "t2_aa": "N",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "109-120",
+    "pep": "ESAPEMSSSCDK",
+    "t2_range": "251-262",
+    "t2_sub": "DATPEVSMEEDK",
+    "n_nonIL_diffs": 7,
+    "n_unexplained": 7,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 251,
+        "t2_aa": "D",
+        "p1_aa": "E",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 2,
+        "t2_pos": 252,
+        "t2_aa": "A",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 3,
+        "t2_pos": 253,
+        "t2_aa": "T",
+        "p1_aa": "A",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 256,
+        "t2_aa": "V",
+        "p1_aa": "M",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 258,
+        "t2_aa": "M",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 259,
+        "t2_aa": "E",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 10,
+        "t2_pos": 260,
+        "t2_aa": "E",
+        "p1_aa": "C",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "137-145",
+    "pep": "TQNTLICEK",
+    "t2_range": "159-167",
+    "t2_sub": "GQNDTIEEP",
+    "n_nonIL_diffs": 5,
+    "n_unexplained": 5,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 159,
+        "t2_aa": "G",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 162,
+        "t2_aa": "D",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 163,
+        "t2_aa": "T",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 165,
+        "t2_aa": "E",
+        "p1_aa": "C",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 167,
+        "t2_aa": "P",
+        "p1_aa": "K",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "146-164",
+    "pep": "CSQPSNFLDDYNPHVIIQK",
+    "t2_range": "298-316",
+    "t2_sub": "CSPPLEFLDDSDSHLEIQK",
+    "n_nonIL_diffs": 8,
+    "n_unexplained": 7,
+    "diffs": [
+      {
+        "pep_i": 3,
+        "t2_pos": 300,
+        "t2_aa": "P",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 302,
+        "t2_aa": "L",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 303,
+        "t2_aa": "E",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 308,
+        "t2_aa": "S",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260645-C-A",
+            "hgvsp": "p.Ser308Tyr",
+            "ex_ac": 0,
+            "ex_an": 1461162,
+            "ex_flt": [
+              "AC0"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 12,
+        "t2_pos": 309,
+        "t2_aa": "D",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 13,
+        "t2_pos": 310,
+        "t2_aa": "S",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 15,
+        "t2_pos": 312,
+        "t2_aa": "L",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 313,
+        "t2_aa": "E",
+        "p1_aa": "I",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "177-195",
+    "pep": "SSPPLNVPDNYNSHSVIQK",
+    "t2_range": "298-316",
+    "t2_sub": "CSPPLEFLDDSDSHLEIQK",
+    "n_nonIL_diffs": 9,
+    "n_unexplained": 6,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 298,
+        "t2_aa": "C",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 303,
+        "t2_aa": "E",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 304,
+        "t2_aa": "F",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 305,
+        "t2_aa": "L",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 10,
+        "t2_pos": 307,
+        "t2_aa": "D",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260641-G-A",
+            "hgvsp": "p.Asp307Asn",
+            "ex_ac": 1,
+            "ex_an": 1461162,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 308,
+        "t2_aa": "S",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260645-C-A",
+            "hgvsp": "p.Ser308Tyr",
+            "ex_ac": 0,
+            "ex_an": 1461162,
+            "ex_flt": [
+              "AC0"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 12,
+        "t2_pos": 309,
+        "t2_aa": "D",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 15,
+        "t2_pos": 312,
+        "t2_aa": "L",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260657-T-C",
+            "hgvsp": "p.Leu312Ser",
+            "ex_ac": 1,
+            "ex_an": 1460426,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 313,
+        "t2_aa": "E",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "267-284",
+    "pep": "SSCYPSLGSSSNTLQAGK",
+    "t2_range": "392-409",
+    "t2_sub": "PSSYPSTGSSSNDAAQVG",
+    "n_nonIL_diffs": 9,
+    "n_unexplained": 6,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 392,
+        "t2_aa": "P",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270356-C-T",
+            "hgvsp": "p.Pro392Ser",
+            "ex_ac": 11,
+            "ex_an": 1461892,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 3,
+        "t2_pos": 394,
+        "t2_aa": "S",
+        "p1_aa": "C",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270362-A-T",
+            "hgvsp": "p.Ser394Cys",
+            "ex_ac": 1,
+            "ex_an": 1461892,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 398,
+        "t2_aa": "T",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270375-C-T",
+            "hgvsp": "p.Thr398Ile",
+            "ex_ac": 3,
+            "ex_an": 1461894,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 13,
+        "t2_pos": 404,
+        "t2_aa": "D",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 405,
+        "t2_aa": "A",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 15,
+        "t2_pos": 406,
+        "t2_aa": "A",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 407,
+        "t2_aa": "Q",
+        "p1_aa": "A",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 17,
+        "t2_pos": 408,
+        "t2_aa": "V",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 18,
+        "t2_pos": 409,
+        "t2_aa": "G",
+        "p1_aa": "K",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "293-302",
+    "pep": "SNNNIFQGER",
+    "t2_range": "148-157",
+    "t2_sub": "STNSEFAAEA",
+    "n_nonIL_diffs": 6,
+    "n_unexplained": 5,
+    "diffs": [
+      {
+        "pep_i": 2,
+        "t2_pos": 149,
+        "t2_aa": "T",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 151,
+        "t2_aa": "S",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 152,
+        "t2_aa": "E",
+        "p1_aa": "I",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 154,
+        "t2_aa": "A",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 155,
+        "t2_aa": "A",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10260186-C-G",
+            "hgvsp": "p.Ala155Gly",
+            "ex_ac": 1,
+            "ex_an": 1461640,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 10,
+        "t2_pos": 157,
+        "t2_aa": "A",
+        "p1_aa": "R",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "303-325",
+    "pep": "SSHQSFLSDYSTSFPVSSENTSR",
+    "t2_range": "410-432",
+    "t2_sub": "KSSRSRMSDYSPNSTGSVQNTSR",
+    "n_nonIL_diffs": 12,
+    "n_unexplained": 7,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 410,
+        "t2_aa": "K",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 3,
+        "t2_pos": 412,
+        "t2_aa": "S",
+        "p1_aa": "H",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 413,
+        "t2_aa": "R",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270420-G-A",
+            "hgvsp": "p.Arg413Gln",
+            "ex_ac": 44,
+            "ex_an": 1461892,
+            "ex_flt": [],
+            "gn_ac": 1,
+            "gn_an": 152150,
+            "gn_flt": []
+          }
+        ]
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 415,
+        "t2_aa": "R",
+        "p1_aa": "F",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 416,
+        "t2_aa": "M",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270428-A-C",
+            "hgvsp": "p.Met416Leu",
+            "ex_ac": 2,
+            "ex_an": 1461892,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          },
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270430-G-A",
+            "hgvsp": "p.Met416Ile",
+            "ex_ac": 3,
+            "ex_an": 1461884,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 12,
+        "t2_pos": 421,
+        "t2_aa": "P",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 13,
+        "t2_pos": 422,
+        "t2_aa": "N",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 423,
+        "t2_aa": "S",
+        "p1_aa": "F",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 15,
+        "t2_pos": 424,
+        "t2_aa": "T",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270452-A-C",
+            "hgvsp": "p.Thr424Pro",
+            "ex_ac": 1,
+            "ex_an": 1461890,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 425,
+        "t2_aa": "G",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270456-G-T",
+            "hgvsp": "p.Gly425Val",
+            "ex_ac": 1,
+            "ex_an": 1461890,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 18,
+        "t2_pos": 427,
+        "t2_aa": "V",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 19,
+        "t2_pos": 428,
+        "t2_aa": "Q",
+        "p1_aa": "E",
+        "deamid": true,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270464-C-G",
+            "hgvsp": "p.Gln428Glu",
+            "ex_ac": null,
+            "ex_an": null,
+            "ex_flt": null,
+            "gn_ac": 2,
+            "gn_an": 152182,
+            "gn_flt": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "337-345",
+    "pep": "NSSLFYYSR",
+    "t2_range": "444-452",
+    "t2_sub": "NSRSFRFSR",
+    "n_nonIL_diffs": 4,
+    "n_unexplained": 3,
+    "diffs": [
+      {
+        "pep_i": 3,
+        "t2_pos": 446,
+        "t2_aa": "R",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270518-C-A",
+            "hgvsp": "p.Arg446Ser",
+            "ex_ac": 3,
+            "ex_an": 1461876,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 447,
+        "t2_aa": "S",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 449,
+        "t2_aa": "R",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 450,
+        "t2_aa": "F",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "356-369",
+    "pep": "VYQEETLGHPYGGR",
+    "t2_range": "464-477",
+    "t2_sub": "TFQEEMPPRPCGGH",
+    "n_nonIL_diffs": 8,
+    "n_unexplained": 4,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 464,
+        "t2_aa": "T",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 2,
+        "t2_pos": 465,
+        "t2_aa": "F",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 469,
+        "t2_aa": "M",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270588-T-C",
+            "hgvsp": "p.Met469Thr",
+            "ex_ac": 1,
+            "ex_an": 1461886,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 470,
+        "t2_aa": "P",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 471,
+        "t2_aa": "P",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 472,
+        "t2_aa": "R",
+        "p1_aa": "H",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270597-G-A",
+            "hgvsp": "p.Arg472His",
+            "ex_ac": 15,
+            "ex_an": 1461884,
+            "ex_flt": [],
+            "gn_ac": 1,
+            "gn_an": 152236,
+            "gn_flt": []
+          }
+        ]
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 474,
+        "t2_aa": "C",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270603-G-A",
+            "hgvsp": "p.Cys474Tyr",
+            "ex_ac": 2,
+            "ex_an": 1461884,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 477,
+        "t2_aa": "H",
+        "p1_aa": "R",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270612-A-G",
+            "hgvsp": "p.His477Arg",
+            "ex_ac": 3,
+            "ex_an": 1461886,
+            "ex_flt": [],
+            "gn_ac": 1,
+            "gn_an": 152234,
+            "gn_flt": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "377-399",
+    "pep": "TIWQPEQPGFIDTHCHLDLLYSR",
+    "t2_range": "486-508",
+    "t2_sub": "HLEPSLEEGFIDTHCHLDMLYSK",
+    "n_nonIL_diffs": 9,
+    "n_unexplained": 9,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 486,
+        "t2_aa": "H",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 3,
+        "t2_pos": 488,
+        "t2_aa": "E",
+        "p1_aa": "W",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 4,
+        "t2_pos": 489,
+        "t2_aa": "P",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 490,
+        "t2_aa": "S",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 491,
+        "t2_aa": "L",
+        "p1_aa": "E",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 492,
+        "t2_aa": "E",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 8,
+        "t2_pos": 493,
+        "t2_aa": "E",
+        "p1_aa": "P",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 19,
+        "t2_pos": 504,
+        "t2_aa": "M",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 23,
+        "t2_pos": 508,
+        "t2_aa": "K",
+        "p1_aa": "R",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "420-444",
+    "pep": "EFQGCISCFCNPQNLSDNLWEDQLK",
+    "t2_range": "529-553",
+    "t2_sub": "EFQGCISDFCDPRTLTDCLWEELLK",
+    "n_nonIL_diffs": 8,
+    "n_unexplained": 7,
+    "diffs": [
+      {
+        "pep_i": 8,
+        "t2_pos": 536,
+        "t2_aa": "D",
+        "p1_aa": "C",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 539,
+        "t2_aa": "D",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 13,
+        "t2_pos": 541,
+        "t2_aa": "R",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 14,
+        "t2_pos": 542,
+        "t2_aa": "T",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 544,
+        "t2_aa": "T",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 18,
+        "t2_pos": 546,
+        "t2_aa": "C",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 22,
+        "t2_pos": 550,
+        "t2_aa": "E",
+        "p1_aa": "D",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270832-G-C",
+            "hgvsp": "p.Glu550Asp",
+            "ex_ac": 1,
+            "ex_an": 1461880,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 23,
+        "t2_pos": 551,
+        "t2_aa": "L",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "445-468",
+    "pep": "DDLVWGVFGCRPHFAHYYNNYQER",
+    "t2_range": "554-577",
+    "t2_sub": "EDLVWGAFGCHPHFARYYSESQER",
+    "n_nonIL_diffs": 7,
+    "n_unexplained": 5,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 554,
+        "t2_aa": "E",
+        "p1_aa": "D",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 7,
+        "t2_pos": 560,
+        "t2_aa": "A",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 11,
+        "t2_pos": 564,
+        "t2_aa": "H",
+        "p1_aa": "R",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 16,
+        "t2_pos": 569,
+        "t2_aa": "R",
+        "p1_aa": "H",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270888-G-A",
+            "hgvsp": "p.Arg569His",
+            "ex_ac": 3,
+            "ex_an": 1461884,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 19,
+        "t2_pos": 572,
+        "t2_aa": "S",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270897-G-A",
+            "hgvsp": "p.Ser572Asn",
+            "ex_ac": 1,
+            "ex_an": 1461888,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 20,
+        "t2_pos": 573,
+        "t2_aa": "E",
+        "p1_aa": "N",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 21,
+        "t2_pos": 574,
+        "t2_aa": "S",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "479-492",
+    "pep": "AVAFGEMGLDYSSK",
+    "t2_range": "588-601",
+    "t2_sub": "AVAFGEMGLDYSYK",
+    "n_nonIL_diffs": 1,
+    "n_unexplained": 0,
+    "diffs": [
+      {
+        "pep_i": 13,
+        "t2_pos": 600,
+        "t2_aa": "Y",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270981-A-C",
+            "hgvsp": "p.Tyr600Ser",
+            "ex_ac": 5,
+            "ex_an": 1455658,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "493-502",
+    "pep": "CTTHIPEQQK",
+    "t2_range": "602-611",
+    "t2_sub": "CTTPVPEQHK",
+    "n_nonIL_diffs": 3,
+    "n_unexplained": 1,
+    "diffs": [
+      {
+        "pep_i": 4,
+        "t2_pos": 605,
+        "t2_aa": "P",
+        "p1_aa": "H",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 5,
+        "t2_pos": 606,
+        "t2_aa": "V",
+        "p1_aa": "I",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10270998-G-A",
+            "hgvsp": "p.Val606Ile",
+            "ex_ac": 4,
+            "ex_an": 1432344,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 610,
+        "t2_aa": "H",
+        "p1_aa": "Q",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10271012-C-A",
+            "hgvsp": "p.His610Gln",
+            "ex_ac": 1,
+            "ex_an": 1404152,
+            "ex_flt": [
+              "AS_VQSR"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "524-534",
+    "pep": "EADEDLLHILK",
+    "t2_range": "633-643",
+    "t2_sub": "EADEDLLEIMK",
+    "n_nonIL_diffs": 2,
+    "n_unexplained": 1,
+    "diffs": [
+      {
+        "pep_i": 8,
+        "t2_pos": 640,
+        "t2_aa": "E",
+        "p1_aa": "H",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 10,
+        "t2_pos": 642,
+        "t2_aa": "M",
+        "p1_aa": "L",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10276453-G-A",
+            "hgvsp": "p.Met642Ile",
+            "ex_ac": 6,
+            "ex_an": 1461794,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "593-605",
+    "pep": "IIVETDAPFFLPR",
+    "t2_range": "702-714",
+    "t2_sub": "IIVETDAPYFLPR",
+    "n_nonIL_diffs": 1,
+    "n_unexplained": 0,
+    "diffs": [
+      {
+        "pep_i": 9,
+        "t2_pos": 710,
+        "t2_aa": "Y",
+        "p1_aa": "F",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10278446-A-T",
+            "hgvsp": "p.Tyr710Phe",
+            "ex_ac": 1,
+            "ex_an": 1459506,
+            "ex_flt": [
+              "AS_VQSR"
+            ],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "p1_range": "610-625",
+    "pep": "SYCQYAHPGLALHTVR",
+    "t2_range": "719-734",
+    "t2_sub": "SLCQYAHPGLALHTVR",
+    "n_nonIL_diffs": 1,
+    "n_unexplained": 1,
+    "diffs": [
+      {
+        "pep_i": 2,
+        "t2_pos": 720,
+        "t2_aa": "L",
+        "p1_aa": "Y",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  },
+  {
+    "p1_range": "632-643",
+    "pep": "GVSLSHTLTVLR",
+    "t2_range": "741-752",
+    "t2_sub": "DQPLSLTLAALR",
+    "n_nonIL_diffs": 6,
+    "n_unexplained": 5,
+    "diffs": [
+      {
+        "pep_i": 1,
+        "t2_pos": 741,
+        "t2_aa": "D",
+        "p1_aa": "G",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 2,
+        "t2_pos": 742,
+        "t2_aa": "Q",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 3,
+        "t2_pos": 743,
+        "t2_aa": "P",
+        "p1_aa": "S",
+        "deamid": false,
+        "gnomad_hits": [
+          {
+            "kind": "EXACT_OR_IL",
+            "id": "3-10278966-C-T",
+            "hgvsp": "p.Pro743Ser",
+            "ex_ac": 1,
+            "ex_an": 1461794,
+            "ex_flt": [],
+            "gn_ac": null,
+            "gn_an": null,
+            "gn_flt": null
+          }
+        ]
+      },
+      {
+        "pep_i": 6,
+        "t2_pos": 746,
+        "t2_aa": "L",
+        "p1_aa": "H",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 9,
+        "t2_pos": 749,
+        "t2_aa": "A",
+        "p1_aa": "T",
+        "deamid": false,
+        "gnomad_hits": []
+      },
+      {
+        "pep_i": 10,
+        "t2_pos": 750,
+        "t2_aa": "A",
+        "p1_aa": "V",
+        "deamid": false,
+        "gnomad_hits": []
+      }
+    ]
+  }
+]

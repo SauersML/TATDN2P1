@@ -1,0 +1,1907 @@
+{
+  "IIVETDAPFFLPR_z2_nce25": {
+    "cosine": 0.9674,
+    "spectral_angle": 0.8369,
+    "sqrt_cosine": 0.9437,
+    "n_pred_pos": 48,
+    "n_matched": 16,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 776.4454,
+        "pred_int": 0.7827,
+        "obs_int": 157203.6,
+        "ppm": 2.12
+      },
+      {
+        "ion": "y11+1",
+        "pred_mz": 1291.6681,
+        "pred_int": 0.7384,
+        "obs_int": 100209.4,
+        "ppm": 4.35
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1063.5571,
+        "pred_int": 0.5883,
+        "obs_int": 87785.6,
+        "ppm": 2.41
+      },
+      {
+        "ion": "y10+1",
+        "pred_mz": 1192.5997,
+        "pred_int": 0.5523,
+        "obs_int": 72921.9,
+        "ppm": 4.71
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.3691,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 962.5094,
+        "pred_int": 0.3617,
+        "obs_int": 68516.3,
+        "ppm": 4.95
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 847.4825,
+        "pred_int": 0.3536,
+        "obs_int": 108942.0,
+        "ppm": 1.08
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.2819,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.1633,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "b4+1",
+        "pred_mz": 455.2864,
+        "pred_int": 0.146,
+        "obs_int": 13158.2,
+        "ppm": 7.23
+      },
+      {
+        "ion": "b6+1",
+        "pred_mz": 671.361,
+        "pred_int": 0.0786,
+        "obs_int": 3283.6,
+        "ppm": -4.64
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0607,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 679.3926,
+        "pred_int": 0.0189,
+        "obs_int": 8546.4,
+        "ppm": -7.0
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 388.7263,
+        "pred_int": 0.0116,
+        "obs_int": 13361.6,
+        "ppm": 6.9
+      }
+    ]
+  },
+  "IIVETDAPFFLPR_z2_nce28": {
+    "cosine": 0.979,
+    "spectral_angle": 0.8694,
+    "sqrt_cosine": 0.9741,
+    "n_pred_pos": 48,
+    "n_matched": 16,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 776.4454,
+        "pred_int": 0.7658,
+        "obs_int": 157203.6,
+        "ppm": 2.12
+      },
+      {
+        "ion": "y11+1",
+        "pred_mz": 1291.6681,
+        "pred_int": 0.7226,
+        "obs_int": 100209.4,
+        "ppm": 4.35
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1063.5571,
+        "pred_int": 0.5863,
+        "obs_int": 87785.6,
+        "ppm": 2.41
+      },
+      {
+        "ion": "y10+1",
+        "pred_mz": 1192.5997,
+        "pred_int": 0.553,
+        "obs_int": 72921.9,
+        "ppm": 4.71
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 847.4825,
+        "pred_int": 0.4113,
+        "obs_int": 108942.0,
+        "ppm": 1.08
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 962.5094,
+        "pred_int": 0.3556,
+        "obs_int": 68516.3,
+        "ppm": 4.95
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.3142,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.2246,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.1342,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "b4+1",
+        "pred_mz": 455.2864,
+        "pred_int": 0.0896,
+        "obs_int": 13158.2,
+        "ppm": 7.23
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0581,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      },
+      {
+        "ion": "b6+1",
+        "pred_mz": 671.361,
+        "pred_int": 0.0362,
+        "obs_int": 3283.6,
+        "ppm": -4.64
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 679.3926,
+        "pred_int": 0.0265,
+        "obs_int": 8546.4,
+        "ppm": -7.0
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 388.7263,
+        "pred_int": 0.0196,
+        "obs_int": 13361.6,
+        "ppm": 6.9
+      }
+    ]
+  },
+  "IIVETDAPFFLPR_z2_nce30": {
+    "cosine": 0.9843,
+    "spectral_angle": 0.8871,
+    "sqrt_cosine": 0.9873,
+    "n_pred_pos": 48,
+    "n_matched": 16,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 776.4454,
+        "pred_int": 0.7967,
+        "obs_int": 157203.6,
+        "ppm": 2.12
+      },
+      {
+        "ion": "y11+1",
+        "pred_mz": 1291.6681,
+        "pred_int": 0.7456,
+        "obs_int": 100209.4,
+        "ppm": 4.35
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1063.5571,
+        "pred_int": 0.6087,
+        "obs_int": 87785.6,
+        "ppm": 2.41
+      },
+      {
+        "ion": "y10+1",
+        "pred_mz": 1192.5997,
+        "pred_int": 0.5863,
+        "obs_int": 72921.9,
+        "ppm": 4.71
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 847.4825,
+        "pred_int": 0.5233,
+        "obs_int": 108942.0,
+        "ppm": 1.08
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 962.5094,
+        "pred_int": 0.3663,
+        "obs_int": 68516.3,
+        "ppm": 4.95
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.3118,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.1861,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.1302,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "b4+1",
+        "pred_mz": 455.2864,
+        "pred_int": 0.0645,
+        "obs_int": 13158.2,
+        "ppm": 7.23
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0627,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 679.3926,
+        "pred_int": 0.0359,
+        "obs_int": 8546.4,
+        "ppm": -7.0
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 175.119,
+        "pred_int": 0.0318,
+        "obs_int": 23742.7,
+        "ppm": 2.81
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 388.7263,
+        "pred_int": 0.026,
+        "obs_int": 13361.6,
+        "ppm": 6.9
+      }
+    ]
+  },
+  "IIVETDAPFFLPR_z2_nce33": {
+    "cosine": 0.9922,
+    "spectral_angle": 0.9203,
+    "sqrt_cosine": 0.9929,
+    "n_pred_pos": 48,
+    "n_matched": 16,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 776.4454,
+        "pred_int": 0.7239,
+        "obs_int": 157203.6,
+        "ppm": 2.12
+      },
+      {
+        "ion": "y11+1",
+        "pred_mz": 1291.6681,
+        "pred_int": 0.6064,
+        "obs_int": 100209.4,
+        "ppm": 4.35
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 847.4825,
+        "pred_int": 0.5969,
+        "obs_int": 108942.0,
+        "ppm": 1.08
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1063.5571,
+        "pred_int": 0.5002,
+        "obs_int": 87785.6,
+        "ppm": 2.41
+      },
+      {
+        "ion": "y10+1",
+        "pred_mz": 1192.5997,
+        "pred_int": 0.4881,
+        "obs_int": 72921.9,
+        "ppm": 4.71
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.2991,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 962.5094,
+        "pred_int": 0.2966,
+        "obs_int": 68516.3,
+        "ppm": 4.95
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.1391,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.1194,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0659,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 175.119,
+        "pred_int": 0.0561,
+        "obs_int": 23742.7,
+        "ppm": 2.81
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 679.3926,
+        "pred_int": 0.0409,
+        "obs_int": 8546.4,
+        "ppm": -7.0
+      },
+      {
+        "ion": "b4+1",
+        "pred_mz": 455.2864,
+        "pred_int": 0.0337,
+        "obs_int": 13158.2,
+        "ppm": 7.23
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 388.7263,
+        "pred_int": 0.032,
+        "obs_int": 13361.6,
+        "ppm": 6.9
+      }
+    ]
+  },
+  "IIVETDAPFFLPR_z2_nce35": {
+    "cosine": 0.9871,
+    "spectral_angle": 0.8975,
+    "sqrt_cosine": 0.9904,
+    "n_pred_pos": 48,
+    "n_matched": 16,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 847.4825,
+        "pred_int": 0.8431,
+        "obs_int": 108942.0,
+        "ppm": 1.08
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 776.4454,
+        "pred_int": 0.8148,
+        "obs_int": 157203.6,
+        "ppm": 2.12
+      },
+      {
+        "ion": "y11+1",
+        "pred_mz": 1291.6681,
+        "pred_int": 0.6382,
+        "obs_int": 100209.4,
+        "ppm": 4.35
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1063.5571,
+        "pred_int": 0.5463,
+        "obs_int": 87785.6,
+        "ppm": 2.41
+      },
+      {
+        "ion": "y10+1",
+        "pred_mz": 1192.5997,
+        "pred_int": 0.5192,
+        "obs_int": 72921.9,
+        "ppm": 4.71
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.3488,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 962.5094,
+        "pred_int": 0.3206,
+        "obs_int": 68516.3,
+        "ppm": 4.95
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.1312,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.1132,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 175.119,
+        "pred_int": 0.0929,
+        "obs_int": 23742.7,
+        "ppm": 2.81
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0796,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 679.3926,
+        "pred_int": 0.0554,
+        "obs_int": 8546.4,
+        "ppm": -7.0
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 388.7263,
+        "pred_int": 0.0357,
+        "obs_int": 13361.6,
+        "ppm": 6.9
+      },
+      {
+        "ion": "b4+1",
+        "pred_mz": 455.2864,
+        "pred_int": 0.0205,
+        "obs_int": 13158.2,
+        "ppm": 7.23
+      }
+    ]
+  },
+  "EADEDLLHILK_z2_nce25": {
+    "cosine": 0.8767,
+    "spectral_angle": 0.6805,
+    "sqrt_cosine": 0.9501,
+    "n_pred_pos": 40,
+    "n_matched": 21,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y9+1",
+        "pred_mz": 1095.6045,
+        "pred_int": 1.0,
+        "obs_int": 71961.8,
+        "ppm": 1.79
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 0.9455,
+        "obs_int": 311846.2,
+        "ppm": -0.12
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.9142,
+        "obs_int": 109318.0,
+        "ppm": 0.01
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.8483,
+        "obs_int": 187935.4,
+        "ppm": 2.3
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.8242,
+        "obs_int": 259201.0,
+        "ppm": 0.79
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.7526,
+        "obs_int": 375309.1,
+        "ppm": 0.76
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.7103,
+        "obs_int": 227803.8,
+        "ppm": 1.27
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.6035,
+        "obs_int": 152273.8,
+        "ppm": 1.58
+      },
+      {
+        "ion": "y10+2",
+        "pred_mz": 583.8244,
+        "pred_int": 0.5946,
+        "obs_int": 77636.2,
+        "ppm": 2.29
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.5119,
+        "obs_int": 166191.9,
+        "ppm": 0.58
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.4236,
+        "obs_int": 67092.6,
+        "ppm": -2.89
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 980.5775,
+        "pred_int": 0.4148,
+        "obs_int": 66920.3,
+        "ppm": 0.69
+      },
+      {
+        "ion": "b10+1",
+        "pred_mz": 1149.5786,
+        "pred_int": 0.3681,
+        "obs_int": 17049.8,
+        "ppm": -5.84
+      },
+      {
+        "ion": "b9+1",
+        "pred_mz": 1036.4945,
+        "pred_int": 0.333,
+        "obs_int": 19707.4,
+        "ppm": -2.82
+      },
+      {
+        "ion": "b8+1",
+        "pred_mz": 923.4105,
+        "pred_int": 0.2732,
+        "obs_int": 36793.2,
+        "ppm": 8.73
+      }
+    ]
+  },
+  "EADEDLLHILK_z2_nce28": {
+    "cosine": 0.9048,
+    "spectral_angle": 0.7199,
+    "sqrt_cosine": 0.9606,
+    "n_pred_pos": 40,
+    "n_matched": 21,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y9+1",
+        "pred_mz": 1095.6045,
+        "pred_int": 1.0,
+        "obs_int": 71961.8,
+        "ppm": 1.79
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 0.9809,
+        "obs_int": 311846.2,
+        "ppm": -0.12
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.9062,
+        "obs_int": 187935.4,
+        "ppm": 2.3
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.8481,
+        "obs_int": 259201.0,
+        "ppm": 0.79
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.7974,
+        "obs_int": 375309.1,
+        "ppm": 0.76
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.7534,
+        "obs_int": 227803.8,
+        "ppm": 1.27
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.6724,
+        "obs_int": 109318.0,
+        "ppm": 0.01
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.6211,
+        "obs_int": 152273.8,
+        "ppm": 1.58
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.5189,
+        "obs_int": 166191.9,
+        "ppm": 0.58
+      },
+      {
+        "ion": "y10+2",
+        "pred_mz": 583.8244,
+        "pred_int": 0.4808,
+        "obs_int": 77636.2,
+        "ppm": 2.29
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 980.5775,
+        "pred_int": 0.4409,
+        "obs_int": 66920.3,
+        "ppm": 0.69
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.399,
+        "obs_int": 67092.6,
+        "ppm": -2.89
+      },
+      {
+        "ion": "b8+1",
+        "pred_mz": 923.4105,
+        "pred_int": 0.2573,
+        "obs_int": 36793.2,
+        "ppm": 8.73
+      },
+      {
+        "ion": "b10+1",
+        "pred_mz": 1149.5786,
+        "pred_int": 0.2558,
+        "obs_int": 17049.8,
+        "ppm": -5.84
+      },
+      {
+        "ion": "b9+1",
+        "pred_mz": 1036.4945,
+        "pred_int": 0.2526,
+        "obs_int": 19707.4,
+        "ppm": -2.82
+      }
+    ]
+  },
+  "EADEDLLHILK_z2_nce30": {
+    "cosine": 0.9236,
+    "spectral_angle": 0.7495,
+    "sqrt_cosine": 0.9674,
+    "n_pred_pos": 40,
+    "n_matched": 21,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 1.0,
+        "obs_int": 311846.2,
+        "ppm": -0.12
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1095.6045,
+        "pred_int": 0.9278,
+        "obs_int": 71961.8,
+        "ppm": 1.79
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.8938,
+        "obs_int": 187935.4,
+        "ppm": 2.3
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.8294,
+        "obs_int": 259201.0,
+        "ppm": 0.79
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.8159,
+        "obs_int": 375309.1,
+        "ppm": 0.76
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.7455,
+        "obs_int": 227803.8,
+        "ppm": 1.27
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.6101,
+        "obs_int": 152273.8,
+        "ppm": 1.58
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.5172,
+        "obs_int": 166191.9,
+        "ppm": 0.58
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.4688,
+        "obs_int": 109318.0,
+        "ppm": 0.01
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 980.5775,
+        "pred_int": 0.4289,
+        "obs_int": 66920.3,
+        "ppm": 0.69
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.3833,
+        "obs_int": 67092.6,
+        "ppm": -2.89
+      },
+      {
+        "ion": "y10+2",
+        "pred_mz": 583.8244,
+        "pred_int": 0.3534,
+        "obs_int": 77636.2,
+        "ppm": 2.29
+      },
+      {
+        "ion": "b8+1",
+        "pred_mz": 923.4105,
+        "pred_int": 0.2385,
+        "obs_int": 36793.2,
+        "ppm": 8.73
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 316.1139,
+        "pred_int": 0.2368,
+        "obs_int": 40777.4,
+        "ppm": -2.13
+      },
+      {
+        "ion": "b9+1",
+        "pred_mz": 1036.4945,
+        "pred_int": 0.1897,
+        "obs_int": 19707.4,
+        "ppm": -2.82
+      }
+    ]
+  },
+  "EADEDLLHILK_z2_nce33": {
+    "cosine": 0.9568,
+    "spectral_angle": 0.8122,
+    "sqrt_cosine": 0.975,
+    "n_pred_pos": 40,
+    "n_matched": 21,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 1.0,
+        "obs_int": 311846.2,
+        "ppm": -0.12
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.8645,
+        "obs_int": 375309.1,
+        "ppm": 0.76
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.7488,
+        "obs_int": 227803.8,
+        "ppm": 1.27
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.7466,
+        "obs_int": 187935.4,
+        "ppm": 2.3
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.7317,
+        "obs_int": 259201.0,
+        "ppm": 0.79
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1095.6045,
+        "pred_int": 0.6684,
+        "obs_int": 71961.8,
+        "ppm": 1.79
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.5224,
+        "obs_int": 152273.8,
+        "ppm": 1.58
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.5172,
+        "obs_int": 166191.9,
+        "ppm": 0.58
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.344,
+        "obs_int": 67092.6,
+        "ppm": -2.89
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 980.5775,
+        "pred_int": 0.341,
+        "obs_int": 66920.3,
+        "ppm": 0.69
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.2251,
+        "obs_int": 109318.0,
+        "ppm": 0.01
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 316.1139,
+        "pred_int": 0.2156,
+        "obs_int": 40777.4,
+        "ppm": -2.13
+      },
+      {
+        "ion": "b8+1",
+        "pred_mz": 923.4105,
+        "pred_int": 0.1912,
+        "obs_int": 36793.2,
+        "ppm": 8.73
+      },
+      {
+        "ion": "y10+2",
+        "pred_mz": 583.8244,
+        "pred_int": 0.1785,
+        "obs_int": 77636.2,
+        "ppm": 2.29
+      },
+      {
+        "ion": "b9+1",
+        "pred_mz": 1036.4945,
+        "pred_int": 0.1118,
+        "obs_int": 19707.4,
+        "ppm": -2.82
+      }
+    ]
+  },
+  "EADEDLLHILK_z2_nce35": {
+    "cosine": 0.9602,
+    "spectral_angle": 0.8197,
+    "sqrt_cosine": 0.9681,
+    "n_pred_pos": 40,
+    "n_matched": 21,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 1.0,
+        "obs_int": 311846.2,
+        "ppm": -0.12
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.7947,
+        "obs_int": 375309.1,
+        "ppm": 0.76
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.7043,
+        "obs_int": 227803.8,
+        "ppm": 1.27
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.6463,
+        "obs_int": 259201.0,
+        "ppm": 0.79
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.6131,
+        "obs_int": 187935.4,
+        "ppm": 2.3
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.5158,
+        "obs_int": 166191.9,
+        "ppm": 0.58
+      },
+      {
+        "ion": "y9+1",
+        "pred_mz": 1095.6045,
+        "pred_int": 0.4673,
+        "obs_int": 71961.8,
+        "ppm": 1.79
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.4482,
+        "obs_int": 152273.8,
+        "ppm": 1.58
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.3225,
+        "obs_int": 67092.6,
+        "ppm": -2.89
+      },
+      {
+        "ion": "y8+1",
+        "pred_mz": 980.5775,
+        "pred_int": 0.2614,
+        "obs_int": 66920.3,
+        "ppm": 0.69
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 316.1139,
+        "pred_int": 0.196,
+        "obs_int": 40777.4,
+        "ppm": -2.13
+      },
+      {
+        "ion": "b8+1",
+        "pred_mz": 923.4105,
+        "pred_int": 0.1493,
+        "obs_int": 36793.2,
+        "ppm": 8.73
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.0813,
+        "obs_int": 109318.0,
+        "ppm": 0.01
+      },
+      {
+        "ion": "b5+1",
+        "pred_mz": 560.1835,
+        "pred_int": 0.0679,
+        "obs_int": 24789.2,
+        "ppm": 2.62
+      },
+      {
+        "ion": "b9+1",
+        "pred_mz": 1036.4945,
+        "pred_int": 0.0605,
+        "obs_int": 19707.4,
+        "ppm": -2.82
+      }
+    ]
+  },
+  "EADEDLLHILK_z3_nce25": {
+    "cosine": 0.682,
+    "spectral_angle": 0.4778,
+    "sqrt_cosine": 0.8638,
+    "n_pred_pos": 60,
+    "n_matched": 14,
+    "top10_matched": 9,
+    "matched_ions": [
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 1.0,
+        "obs_int": 11456.7,
+        "ppm": 3.01
+      },
+      {
+        "ion": "y7+2",
+        "pred_mz": 426.2711,
+        "pred_int": 0.8246,
+        "obs_int": 21026.1,
+        "ppm": 0.92
+      },
+      {
+        "ion": "y8+2",
+        "pred_mz": 490.7924,
+        "pred_int": 0.4936,
+        "obs_int": 5799.5,
+        "ppm": 2.67
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 0.3922,
+        "obs_int": 33506.5,
+        "ppm": 0.84
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.3497,
+        "obs_int": 29372.0,
+        "ppm": -0.29
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 368.7576,
+        "pred_int": 0.2925,
+        "obs_int": 14186.6,
+        "ppm": 0.16
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.2357,
+        "obs_int": 37268.2,
+        "ppm": 1.03
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.1728,
+        "obs_int": 13431.1,
+        "ppm": 5.73
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.1718,
+        "obs_int": 17965.0,
+        "ppm": -0.69
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.1489,
+        "obs_int": 16067.5,
+        "ppm": 1.81
+      },
+      {
+        "ion": "y5+2",
+        "pred_mz": 312.2156,
+        "pred_int": 0.1382,
+        "obs_int": 16457.5,
+        "ppm": -2.36
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.1067,
+        "obs_int": 12900.4,
+        "ppm": 2.98
+      },
+      {
+        "ion": "y4+2",
+        "pred_mz": 255.6736,
+        "pred_int": 0.0998,
+        "obs_int": 10532.4,
+        "ppm": -1.73
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.0712,
+        "obs_int": 2118.4,
+        "ppm": 7.51
+      }
+    ]
+  },
+  "EADEDLLHILK_z3_nce28": {
+    "cosine": 0.8917,
+    "spectral_angle": 0.7009,
+    "sqrt_cosine": 0.9418,
+    "n_pred_pos": 60,
+    "n_matched": 14,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y7+2",
+        "pred_mz": 426.2711,
+        "pred_int": 1.0,
+        "obs_int": 21026.1,
+        "ppm": 0.92
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.9961,
+        "obs_int": 11456.7,
+        "ppm": 3.01
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 0.9703,
+        "obs_int": 33506.5,
+        "ppm": 0.84
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.8483,
+        "obs_int": 29372.0,
+        "ppm": -0.29
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.6292,
+        "obs_int": 37268.2,
+        "ppm": 1.03
+      },
+      {
+        "ion": "y8+2",
+        "pred_mz": 490.7924,
+        "pred_int": 0.5832,
+        "obs_int": 5799.5,
+        "ppm": 2.67
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.4569,
+        "obs_int": 17965.0,
+        "ppm": -0.69
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.4511,
+        "obs_int": 13431.1,
+        "ppm": 5.73
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 368.7576,
+        "pred_int": 0.4411,
+        "obs_int": 14186.6,
+        "ppm": 0.16
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.3883,
+        "obs_int": 16067.5,
+        "ppm": 1.81
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.2919,
+        "obs_int": 12900.4,
+        "ppm": 2.98
+      },
+      {
+        "ion": "y5+2",
+        "pred_mz": 312.2156,
+        "pred_int": 0.2368,
+        "obs_int": 16457.5,
+        "ppm": -2.36
+      },
+      {
+        "ion": "y4+2",
+        "pred_mz": 255.6736,
+        "pred_int": 0.2131,
+        "obs_int": 10532.4,
+        "ppm": -1.73
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.1241,
+        "obs_int": 2118.4,
+        "ppm": 7.51
+      }
+    ]
+  },
+  "EADEDLLHILK_z3_nce30": {
+    "cosine": 0.973,
+    "spectral_angle": 0.8517,
+    "sqrt_cosine": 0.9763,
+    "n_pred_pos": 60,
+    "n_matched": 14,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 1.0,
+        "obs_int": 33506.5,
+        "ppm": 0.84
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.84,
+        "obs_int": 29372.0,
+        "ppm": -0.29
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.7473,
+        "obs_int": 37268.2,
+        "ppm": 1.03
+      },
+      {
+        "ion": "y7+2",
+        "pred_mz": 426.2711,
+        "pred_int": 0.5887,
+        "obs_int": 21026.1,
+        "ppm": 0.92
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.5394,
+        "obs_int": 17965.0,
+        "ppm": -0.69
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.4661,
+        "obs_int": 11456.7,
+        "ppm": 3.01
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.4293,
+        "obs_int": 13431.1,
+        "ppm": 5.73
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.4195,
+        "obs_int": 16067.5,
+        "ppm": 1.81
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 368.7576,
+        "pred_int": 0.3194,
+        "obs_int": 14186.6,
+        "ppm": 0.16
+      },
+      {
+        "ion": "y8+2",
+        "pred_mz": 490.7924,
+        "pred_int": 0.3123,
+        "obs_int": 5799.5,
+        "ppm": 2.67
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.2885,
+        "obs_int": 12900.4,
+        "ppm": 2.98
+      },
+      {
+        "ion": "y4+2",
+        "pred_mz": 255.6736,
+        "pred_int": 0.2142,
+        "obs_int": 10532.4,
+        "ppm": -1.73
+      },
+      {
+        "ion": "y5+2",
+        "pred_mz": 312.2156,
+        "pred_int": 0.2052,
+        "obs_int": 16457.5,
+        "ppm": -2.36
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.1057,
+        "obs_int": 2118.4,
+        "ppm": 7.51
+      }
+    ]
+  },
+  "EADEDLLHILK_z3_nce33": {
+    "cosine": 0.968,
+    "spectral_angle": 0.8385,
+    "sqrt_cosine": 0.9836,
+    "n_pred_pos": 60,
+    "n_matched": 14,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 1.0,
+        "obs_int": 33506.5,
+        "ppm": 0.84
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.8107,
+        "obs_int": 37268.2,
+        "ppm": 1.03
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.7542,
+        "obs_int": 29372.0,
+        "ppm": -0.29
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.6385,
+        "obs_int": 17965.0,
+        "ppm": -0.69
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.4777,
+        "obs_int": 16067.5,
+        "ppm": 1.81
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.3572,
+        "obs_int": 13431.1,
+        "ppm": 5.73
+      },
+      {
+        "ion": "y7+2",
+        "pred_mz": 426.2711,
+        "pred_int": 0.3336,
+        "obs_int": 21026.1,
+        "ppm": 0.92
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.258,
+        "obs_int": 12900.4,
+        "ppm": 2.98
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 368.7576,
+        "pred_int": 0.2227,
+        "obs_int": 14186.6,
+        "ppm": 0.16
+      },
+      {
+        "ion": "y4+2",
+        "pred_mz": 255.6736,
+        "pred_int": 0.2176,
+        "obs_int": 10532.4,
+        "ppm": -1.73
+      },
+      {
+        "ion": "y5+2",
+        "pred_mz": 312.2156,
+        "pred_int": 0.1738,
+        "obs_int": 16457.5,
+        "ppm": -2.36
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.1654,
+        "obs_int": 11456.7,
+        "ppm": 3.01
+      },
+      {
+        "ion": "y8+2",
+        "pred_mz": 490.7924,
+        "pred_int": 0.1408,
+        "obs_int": 5799.5,
+        "ppm": 2.67
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.0973,
+        "obs_int": 2118.4,
+        "ppm": 7.51
+      }
+    ]
+  },
+  "EADEDLLHILK_z3_nce35": {
+    "cosine": 0.9415,
+    "spectral_angle": 0.7812,
+    "sqrt_cosine": 0.9675,
+    "n_pred_pos": 60,
+    "n_matched": 14,
+    "top10_matched": 10,
+    "matched_ions": [
+      {
+        "ion": "y4+1",
+        "pred_mz": 510.3398,
+        "pred_int": 1.0,
+        "obs_int": 33506.5,
+        "ppm": 0.84
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.8807,
+        "obs_int": 37268.2,
+        "ppm": 1.03
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 260.1969,
+        "pred_int": 0.7341,
+        "obs_int": 17965.0,
+        "ppm": -0.69
+      },
+      {
+        "ion": "y5+1",
+        "pred_mz": 623.4239,
+        "pred_int": 0.694,
+        "obs_int": 29372.0,
+        "ppm": -0.29
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 373.2809,
+        "pred_int": 0.5291,
+        "obs_int": 16067.5,
+        "ppm": 1.81
+      },
+      {
+        "ion": "y7+1",
+        "pred_mz": 851.5349,
+        "pred_int": 0.3005,
+        "obs_int": 13431.1,
+        "ppm": 5.73
+      },
+      {
+        "ion": "y6+1",
+        "pred_mz": 736.508,
+        "pred_int": 0.2283,
+        "obs_int": 12900.4,
+        "ppm": 2.98
+      },
+      {
+        "ion": "y7+2",
+        "pred_mz": 426.2711,
+        "pred_int": 0.2177,
+        "obs_int": 21026.1,
+        "ppm": 0.92
+      },
+      {
+        "ion": "y4+2",
+        "pred_mz": 255.6736,
+        "pred_int": 0.2106,
+        "obs_int": 10532.4,
+        "ppm": -1.73
+      },
+      {
+        "ion": "y6+2",
+        "pred_mz": 368.7576,
+        "pred_int": 0.169,
+        "obs_int": 14186.6,
+        "ppm": 0.16
+      },
+      {
+        "ion": "y5+2",
+        "pred_mz": 312.2156,
+        "pred_int": 0.1495,
+        "obs_int": 16457.5,
+        "ppm": -2.36
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.0978,
+        "obs_int": 2118.4,
+        "ppm": 7.51
+      },
+      {
+        "ion": "y8+2",
+        "pred_mz": 490.7924,
+        "pred_int": 0.0703,
+        "obs_int": 5799.5,
+        "ppm": 2.67
+      },
+      {
+        "ion": "y9+2",
+        "pred_mz": 548.3058,
+        "pred_int": 0.0604,
+        "obs_int": 11456.7,
+        "ppm": 3.01
+      }
+    ]
+  },
+  "IIVETDAPFFLPR_z2_NEG_IIVETDAPYFLPR_nce30": {
+    "cosine": 0.5727,
+    "spectral_angle": 0.3882,
+    "sqrt_cosine": 0.565,
+    "n_pred_pos": 48,
+    "n_matched": 8,
+    "top10_matched": 4,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.3065,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.1854,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.1299,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0679,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      },
+      {
+        "ion": "b4+1",
+        "pred_mz": 455.2864,
+        "pred_int": 0.0639,
+        "obs_int": 13158.2,
+        "ppm": 7.23
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 175.119,
+        "pred_int": 0.034,
+        "obs_int": 23742.7,
+        "ppm": 2.81
+      },
+      {
+        "ion": "b6+1",
+        "pred_mz": 671.361,
+        "pred_int": 0.0175,
+        "obs_int": 3283.6,
+        "ppm": -4.64
+      }
+    ]
+  },
+  "IIVETDAPFFLPR_z2_NEG_ILVFTDEAPFIPR_nce30": {
+    "cosine": 0.7818,
+    "spectral_angle": 0.5714,
+    "sqrt_cosine": 0.7318,
+    "n_pred_pos": 48,
+    "n_matched": 8,
+    "top10_matched": 5,
+    "matched_ions": [
+      {
+        "ion": "b2+1",
+        "pred_mz": 227.1754,
+        "pred_int": 1.0,
+        "obs_int": 181698.5,
+        "ppm": 1.76
+      },
+      {
+        "ion": "y10+1",
+        "pred_mz": 1192.5997,
+        "pred_int": 0.6368,
+        "obs_int": 72921.9,
+        "ppm": 4.71
+      },
+      {
+        "ion": "y2+1",
+        "pred_mz": 272.1717,
+        "pred_int": 0.3619,
+        "obs_int": 52253.7,
+        "ppm": 3.04
+      },
+      {
+        "ion": "y11+1",
+        "pred_mz": 1291.6681,
+        "pred_int": 0.2902,
+        "obs_int": 100209.4,
+        "ppm": 4.35
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 326.2438,
+        "pred_int": 0.2877,
+        "obs_int": 32232.2,
+        "ppm": -0.57
+      },
+      {
+        "ion": "y3+1",
+        "pred_mz": 385.2558,
+        "pred_int": 0.0423,
+        "obs_int": 29049.7,
+        "ppm": -0.31
+      },
+      {
+        "ion": "y1+1",
+        "pred_mz": 175.119,
+        "pred_int": 0.0255,
+        "obs_int": 23742.7,
+        "ppm": 2.81
+      },
+      {
+        "ion": "y4+1",
+        "pred_mz": 532.3242,
+        "pred_int": 0.0107,
+        "obs_int": 10006.7,
+        "ppm": -4.81
+      }
+    ]
+  },
+  "EADEDLLHILK_z2_NEG_EADEDLLEIMK_nce30": {
+    "cosine": 0.2492,
+    "spectral_angle": 0.1603,
+    "sqrt_cosine": 0.358,
+    "n_pred_pos": 40,
+    "n_matched": 7,
+    "top10_matched": 2,
+    "matched_ions": [
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.4893,
+        "obs_int": 375309.1,
+        "ppm": 0.76
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.2442,
+        "obs_int": 67092.6,
+        "ppm": -2.89
+      },
+      {
+        "ion": "b3+1",
+        "pred_mz": 316.1139,
+        "pred_int": 0.1155,
+        "obs_int": 40777.4,
+        "ppm": -2.13
+      },
+      {
+        "ion": "b5+1",
+        "pred_mz": 560.1835,
+        "pred_int": 0.0324,
+        "obs_int": 24789.2,
+        "ppm": 2.62
+      },
+      {
+        "ion": "b6+1",
+        "pred_mz": 673.2675,
+        "pred_int": 0.0313,
+        "obs_int": 23928.9,
+        "ppm": -2.0
+      },
+      {
+        "ion": "b7+1",
+        "pred_mz": 786.3516,
+        "pred_int": 0.0053,
+        "obs_int": 17050.0,
+        "ppm": -2.64
+      },
+      {
+        "ion": "b8+2",
+        "pred_mz": 458.2007,
+        "pred_int": 0.0,
+        "obs_int": 7875.7,
+        "ppm": -0.14
+      }
+    ]
+  },
+  "EADEDLLHILK_z3_NEG_EADEDLLEIMK_nce30": {
+    "cosine": 0.4672,
+    "spectral_angle": 0.3095,
+    "sqrt_cosine": 0.4524,
+    "n_pred_pos": 60,
+    "n_matched": 2,
+    "top10_matched": 2,
+    "matched_ions": [
+      {
+        "ion": "y1+1",
+        "pred_mz": 147.1128,
+        "pred_int": 0.785,
+        "obs_int": 37268.2,
+        "ppm": 1.03
+      },
+      {
+        "ion": "b2+1",
+        "pred_mz": 201.087,
+        "pred_int": 0.0898,
+        "obs_int": 2118.4,
+        "ppm": 7.51
+      }
+    ]
+  }
+}

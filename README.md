@@ -98,4 +98,4 @@ Rows marked `*` form a 9-peptide strictly non-overlapping set in which every pep
 - **Transcriptomics & Translation:** GTEx v10, ENCODE adult testis RAMPAGE and ONT (`ENCLB314AJG` / `SRR39821035`), normal testis PacBio Iso-Seq (`PRJNA659632`: `SRR12544673`, `SRR12544672`), normal testis Ribo-seq (`PRJEB28810`, 3 donors).
 - **Constraint & Conservation:** gnomAD v4.1, 61KJPN, TOPMed, HPRC, UCSC 58-mammal PhyloCSF, Zoonomia / RefSeq mammalian assemblies.
 - **`figures/`** — All 8 figures shown above.
-- **`data/`** — Machine-readable summary tables (3-protease Prosit HCD validation, parent/gnomAD variant exclusion, PhyloCSF controls, long-read summaries, mammalian orthologs, chrX constraint, and testis Ribo-seq summaries).
+- **`data/`** — Machine-readable summary tables (3-protease Prosit HCD validation, parent/gnomAD variant exclusion, PhyloCSF controls, long-read summaries, mammalian orthologs, NCBI chrX mammalian orthologs, and testis Ribo-seq summaries).

@@ -1,0 +1,9 @@
+protein_haplotype	haplotype_copies	frame_status	in_frame_indels_or_stops	note
+reference	264	intact_652aa	0	GRCh38/CHM13 reference protein
+H196R	65	intact_652aa	0	rs9887166 (chrX:44,284,874 A>G)
+T137K;H196R;V318A	13	intact_652aa	0	3-missense N-terminal haplotype
+L166I	2	intact_652aa	0	N-terminal conservative substitution
+H196R;Y270C	1	intact_652aa	0	N-terminal haplotype
+T137K;H196R;V318A;R334K	1	intact_652aa	0	4-missense N-terminal haplotype
+T137K;H196R	1	intact_652aa	0	2-missense N-terminal haplotype
+UNREAD_BOTH_FLANKS	117	male_hemizygous_absent_second_chrX	0	Unread across frame AND both flanks (655 left / 859 right sites); 0 individuals missing both copies

@@ -1,0 +1,472 @@
+species	source	state	codons	shared4mers	shared_any_frame	residues_at_H390_H392_E484_H521_H546_E596_D598	N	note	primate	in447	in_boreoeutheria_exact_180
+Acinonyx_jubatus	NCBI LOC106972754	open	607	78	118	HHEHHED	0		0	1	True
+Acomys_cahirinus	447-way AcoCah_scaffold_37275	not readable	461	38	0		386		0	1	False
+Ailuropoda_melanoleuca	genome LNAT01000455.1	open	616	82	123	HHEHHED	0	gap 4618 inside 1528	0	1	True
+Ailurus_fulgens	genome LNAC01000604.1	broken or cut	501	78	121	HHEHHED	1	gap 4625 inside 1532	0	1	True
+Allactaga_bullata	447-way AllBul_scaffold_10946	not readable	413	40	0		482		0	1	False
+Allenopithecus_nigroviridis	447-way k141_430710	open, unknown bases	655	417	0		495		1	1	False
+Allochrocebus_lhoesti	447-way k141_703640	open, unknown bases	653	399	0		478		1	1	False
+Allochrocebus_preussi	447-way k141_4295181	open, unknown bases	652	396	0		475		1	1	False
+Allochrocebus_solatus	447-way k141_3031456	open, unknown bases	655	403	0		450		1	1	False
+Alouatta_belzebul	447-way k141_2900850	open, unknown bases	630	261	0		478		1	1	False
+Alouatta_caraya	447-way k141_1165234	open, unknown bases	632	265	0		456		1	1	False
+Alouatta_discolor	447-way k141_373230	open, unknown bases	630	257	0		473		1	1	False
+Alouatta_juara	447-way k141_1294975	open, unknown bases	630	255	0		449		1	1	False
+Alouatta_macconnelli	447-way k141_2144870	open, unknown bases	630	257	0		431		1	1	False
+Alouatta_nigerrima	447-way k141_2366024	open, unknown bases	630	261	0		431		1	1	False
+Alouatta_palliata	447-way k141_2312058	open, unknown bases	631	256	0		475		1	1	False
+Alouatta_puruensis	447-way k141_932404	open, unknown bases	629	253	0		464		1	1	False
+Alouatta_seniculus	447-way k141_461026	open, unknown bases	629	247	0		480		1	1	False
+Ammotragus_lervia	genome NIVO01014448.1	open	622	78	120	HHEHHEN	0	gap 4813 inside 1479	0	1	True
+Anoura_caudifer	447-way AnoCau_scaffold_9630	not readable	239	9	0		210		0	1	False
+Antilocapra_americana	447-way AntAmePen_scaffold_69727	not readable	539	51	0		414		0	1	False
+Aotus_azarae	447-way k141_1003358	open, unknown bases	626	268	0		460		1	1	False
+Aotus_griseimembra	447-way k141_3117335	not readable	258	127	0		794		1	1	False
+Aotus_nancymaae	genome KZ201190.1	open	654	281	301	HHEHHED	0	gap 2947 inside 2050	1	1	True
+Aotus_trivirgatus	447-way k141_1642691	open, unknown bases	632	266	0		508		1	1	False
+Aotus_vociferans	447-way k141_639229	open, unknown bases	632	267	0		509		1	1	False
+Aplodontia_rufa	447-way AprRuf_scaffold_60541	not readable	528	51	0		378		0	1	False
+Arctocebus_calabarensis	447-way k141_186625	open, unknown bases	557	56	0		454		1	1	False
+Artibeus_jamaicensis	447-way ArtJam_scaffold_9622	open, unknown bases	588	39	0		578		0	1	False
+Ateles_belzebuth	447-way k141_921584	not readable	330	145	0		353		1	1	False
+Ateles_chamek	447-way k141_1539743	open, unknown bases	632	273	0		475		1	1	False
+Ateles_geoffroyi	447-way tarseq_1933	open, unknown bases	584	252	0		470		1	1	False
+Ateles_marginatus	447-way k141_909746	open, unknown bases	633	268	0		475		1	1	False
+Ateles_paniscus	447-way k141_1040540	open, unknown bases	633	276	0		446		1	1	False
+Avahi_laniger	447-way k141_2176131	open, unknown bases	605	81	0		374		1	1	False
+Avahi_peyrierasi	447-way k141_2648885	open, unknown bases	605	81	0		374		1	1	False
+Balaenoptera_acutorostrata	genome KI537699.1	open	610	96	122	HHEHHED	0	gap 4636 inside 1529	0	1	True
+Balaenoptera_bonaerensis	genome DF695449.1	open	610	93	122	HHEHHED	0	gap 4638 inside 1529	0	1	True
+Balaenoptera_borealis	NCBI LOC309620318	open	610	95	195	HHEHHED	0		0	0	True
+Balaenoptera_musculus	NCBI LOC118888904	open	610	91	119	HHEHHED	0		0	0	True
+Balaenoptera_physalus	NCBI LOC309652723	open	610	101	217	HHEHHED	0		0	0	True
+Beatragus_hunteri	447-way BeaHun_scaffold_64193	not readable	538	44	0		408		0	1	False
+Bison_bison	genome KN260036.1	unreadable	520	43	89	H??????	1349	gap 5517 inside 1409	0	1	False
+Bos_indicus	NCBI LOC139181014	open	624	71	150	HHEHHEN	0		0	1	True
+Bos_javanicus	NCBI LOC133243450	open	624	70	148	HHEHHEN	0		0	0	True
+Bos_mutus	NCBI LOC102279628	open	624	71	110	HHEHHEN	0		0	1	True
+Bos_taurus	NCBI LOC100849486	open	624	71	148	HHEHHEN	0		0	1	True
+Bubalus_bubalis	NCBI LOC102407841	open	624	73	141	HHEHHEN	0		0	1	True
+Bubalus_kerabau	NCBI LOC129638675	open	624	72	158	HHEHHEN	0		0	0	True
+Cacajao_ayresi	447-way k141_72253	open, unknown bases	630	246	0		478		1	1	False
+Cacajao_calvus	447-way k141_721844	open, unknown bases	630	245	0		476		1	1	False
+Cacajao_hosomi	447-way k141_853830	open, unknown bases	630	250	0		457		1	1	False
+Cacajao_melanocephalus	447-way k141_640483	open, unknown bases	630	246	0		478		1	1	False
+Callibella_humilis	447-way k141_1423972	open, unknown bases	624	237	0		737		1	1	False
+Callimico_goeldii	447-way k141_953656	open, unknown bases	630	246	0		427		1	1	False
+Callithrix_geoffroyi	447-way k119_32421	open, unknown bases	631	242	0		426		1	1	False
+Callithrix_jacchus	NCBI LOC118150462	open	653	250	276	HHEHHED	0		1	1	True
+Callithrix_kuhlii	447-way k119_508203	open, unknown bases	631	242	0		768		1	1	False
+Callospermophilus_lateralis	NCBI LOC143639293	broken or cut	423	75	136	HHEHH??	0		0	0	True
+Camelus_bactrianus	NCBI LOC105079420	open	614	94	129	HHEHHED	0		0	1	True
+Camelus_dromedarius	NCBI LOC105085271	open	614	94	127	HHEHHED	0		0	1	True
+Camelus_ferus	NCBI LOC102524419	open	614	94	126	HHEHHED	0		0	1	True
+CanFam4	447-way chrX	open, unknown bases	575	50	0		407		0	1	False
+Canis_lupus	NCBI LOC102156222	open	616	92	132	HHEHHED	0		0	1	True
+Capra_aegagrus	genome CM003224.1	open	622	77	123	HHEHHEN	0	gap 4834 inside 1479	0	1	True
+Capra_hircus	NCBI LOC102177606	open	622	77	112	HHEHHEN	0		0	1	True
+Capricornis_sumatraensis	NCBI LOC138071023	open	622	78	121	HHEHHEN	0		0	0	True
+Carlito_syrichta	genome NW_007248684.1	broken or cut	288	83	157	HHEHHED	20	gap 4720 inside 829	1	1	True
+Carollia_perspicillata	447-way CarPer_scaffold_20748	not readable	240	12	0		537		0	1	False
+Castor_canadensis	NCBI LOC141419800	broken or cut	258	71	144	??EHHED	0		0	1	True
+Catagonus_wagneri	447-way CatWag_scaffold_18295	open, unknown bases	612	63	0		408		0	1	False
+Cavia_aperea	genome AVPZ01000267.1	open	586	79	95	HHEHHED	1807	gap 4462 inside 1087	0	1	True
+Cavia_porcellus	genome DS562888.1	open	586	79	102	HHEHHED	0	gap 4305 inside 1301	0	1	True
+Cavia_tschudii	447-way CavTsc_scaffold_728	not readable	538	52	0		417		0	1	False
+Cebuella_niveiventris	447-way k141_1080841	open, unknown bases	631	238	0		427		1	1	False
+Cebuella_pygmaea	447-way k141_435750	open, unknown bases	631	239	0		746		1	1	False
+Cebus_albifrons	447-way Contig269	open, unknown bases	650	263	0		459		1	1	False
+Cebus_olivaceus	447-way k141_1118976	open, unknown bases	650	263	0		459		1	1	False
+Cebus_unicolor	447-way k141_1128821	open, unknown bases	650	262	0		456		1	1	False
+Ceratotherium_simum	genome JH767773.1	open	618	129	170	HHEHHED	3189	gap 8987 inside 1554	0	1	True
+Cercocebus_atys	genome KQ009993.1	open	635	408	420	HHEHHED	0	gap 2896 inside 1990	1	1	True
+Cercocebus_chrysogaster	447-way k141_677706	open, unknown bases	625	385	0		467		1	1	False
+Cercocebus_lunulatus	447-way k141_2758534	open, unknown bases	625	378	0		470		1	1	False
+Cercocebus_torquatus	447-way k141_1357597	open, unknown bases	625	385	0		463		1	1	False
+Cercopithecus_albogularis	447-way ctg162	open, unknown bases	654	411	0		451		1	1	False
+Cercopithecus_ascanius	447-way k141_3558106	open, unknown bases	654	417	0		451		1	1	False
+Cercopithecus_cephus	447-way k141_1879045	open, unknown bases	654	411	0		451		1	1	False
+Cercopithecus_diana	447-way k141_930913	open, unknown bases	654	406	0		888		1	1	False
+Cercopithecus_hamlyni	447-way k141_1452964	open, unknown bases	654	421	0		880		1	1	False
+Cercopithecus_lowei	447-way k141_4055502	open, unknown bases	656	415	0		451		1	1	False
+Cercopithecus_mona	447-way ctg88	open, unknown bases	656	417	0		454		1	1	False
+Cercopithecus_neglectus	447-way k141_433926	open, unknown bases	654	406	0		487		1	1	False
+Cercopithecus_nictitans	447-way k141_2089783	open, unknown bases	654	418	0		451		1	1	False
+Cercopithecus_petaurista	447-way k141_1369592	open, unknown bases	654	417	0		451		1	1	False
+Cercopithecus_pogonias	447-way k141_1517901	open, unknown bases	654	417	0		451		1	1	False
+Cercopithecus_roloway	447-way k141_3069859	open, unknown bases	654	406	0		877		1	1	False
+Cheirogaleus_major	447-way k141_1501554	open, unknown bases	606	96	0		374		1	1	False
+Cheirogaleus_medius	447-way k141_178336	open, unknown bases	606	92	0		374		1	1	False
+Cheracebus_lucifer	447-way k141_1855293	open, unknown bases	633	214	0		494		1	1	False
+Cheracebus_regulus	447-way k141_1620296	open, unknown bases	633	218	0		451		1	1	False
+Cheracebus_torquatus	447-way k141_899980	open, unknown bases	633	210	0		458		1	1	False
+Chinchilla_lanigera	genome JH721976.1	open	591	74	98	HHEHHED	0	gap 4784 inside 849	0	1	True
+Chiropotes_albinasus	447-way k141_1726124	open, unknown bases	624	258	0		431		1	1	False
+Chiropotes_israelita	447-way k141_128533	open, unknown bases	630	246	0		482		1	1	False
+Chiropotes_sagulatus	447-way k141_311230	open, unknown bases	630	243	0		459		1	1	False
+Chlorocebus_aethiops	447-way ctg426	open, unknown bases	624	407	0		401		1	1	False
+Chlorocebus_pygerythrus	447-way k141_1957212	open, unknown bases	624	407	0		365		1	1	False
+Chlorocebus_sabaeus	NCBI LOC103231846	open	634	411	435	HHEHHED	0		1	1	True
+Choloepus_hoffmanni	genome KN181529.1	no copy	0	0	18	-	0	gap 1975 inside 0	0	1	False
+Cnephaeus_nilssonii	NCBI LOC307096063	open	616	66	98	HHEHHED	0		0	0	True
+Colobus_angolensis	genome KN980229.1	open	666	380	394	HHEHHED	0	gap 3003 inside 2149	1	1	True
+Colobus_guereza	447-way LG07	open, unknown bases	654	354	0		485		1	1	False
+Colobus_polykomos	447-way k141_662288	open, unknown bases	656	361	0		485		1	1	False
+Condylura_cristata	genome JH655904.1	open	609	78	116	HHEHHED	0	gap 4254 inside 1507	0	1	True
+Craseonycteris_thonglongyai	447-way CraTho_scaffold_141512	open, unknown bases	589	39	0		407		0	1	False
+Cricetomys_gambianus	447-way CriGam_scaffold_4939	not readable	333	35	0		406		0	1	False
+Cricetulus_griseus	genome LT883692.1	open	770	77	114	HHEHHED	100	gap 5880 inside 1506	0	1	True
+Ctenodactylus_gundi	447-way CteGun_scaffold_2190	not readable	478	39	0		877		0	1	False
+Cynocephalus_volans	NCBI LOC134368010	open	609	105	130	HHEHHED	0		0	0	True
+Dama_dama	NCBI LOC133052120	open	607	76	106	HHEHHED	0		0	0	True
+Dasyprocta_punctata	447-way DasPun_flattened_line_44120	not readable	491	41	0		517		0	1	False
+Dasypus_novemcinctus	genome JH572276.1	no copy	0	0	19	-	0	gap 1904 inside 0	0	1	False
+Daubentonia_madagascariensis	447-way ctg155	open, unknown bases	568	98	0		376		1	1	False
+Delphinapterus_leucas	NCBI LOC111165575	open	610	82	124	HHEHHED	0		0	1	True
+Delphinus_delphis	NCBI LOC132418462	open	609	82	108	HHEHHED	0		0	0	True
+Desmodus_rotundus	NCBI LOC112322385	open	619	89	122	HHEHHED	0		0	1	True
+Dicerorhinus_sumatrensis	genome PEKH010009571.1	unreadable	168	44	142	???HHED	3702	gap 8021 inside 1563	0	1	False
+Diceros_bicornis	NCBI LOC131400647	open	621	128	263	HHEHHED	0		0	1	True
+Dipodomys_ordii	genome KN672480.1	open	821	82	120	HHEHHED	0	gap 6000 inside 1362	0	1	True
+Dolichotis_patagonum	447-way DolPat_scaffold_79232	not readable	475	42	0		506		0	1	False
+Echinops_telfairi	genome JH980304.1	no copy	0	0	42	-	111	gap 6000 inside 566	0	1	False
+Eidolon_helvum	genome KE755044.1	open	609	95	132	HHEHHED	158	gap 4623 inside 1270	0	1	True
+Elaphurus_davidianus	genome JRFZ01174129.1	open	607	78	115	HHEHHED	0	gap 4791 inside 1486	0	1	True
+Elephantulus_edwardii	genome JH947417.1	no copy	131	5	39	???????	0	gap 6000 inside 568	0	1	False
+Ellobius_lutescens	genome LOEQ01023246.1	unreadable	334	64	83	HHEHHED	3371	gap 6000 inside 1018	0	1	False
+Ellobius_talpinus	genome LOJH01028298.1	unreadable	219	42	66	??EHHED	282	gap 6000 inside 912	0	1	False
+Enhydra_lutris	genome KZ291770.1	open	643	91	120	HHEHHED	0	gap 4581 inside 1521	0	1	True
+Eptesicus_fuscus	genome JH977694.1	open	616	67	93	HHEHHED	0	gap 3599 inside 1532	0	1	True
+Equus_asinus	genome JREZ01000324.1	open	640	107	149	HHKHHED	1331	gap 5700 inside 1569	0	1	True
+Equus_caballus	NCBI LOC138921971	open	619	109	154	HHKHHED	0		0	1	True
+Equus_przewalskii	NCBI LOC103544570	open	619	109	152	HHKHHED	0		0	1	True
+Erinaceus_europaeus	NCBI LOC103118052	open	620	100	132	HHEHHED	0		0	1	True
+Erythrocebus_patas	447-way Contig273	open, unknown bases	656	420	0		450		1	1	False
+Eschrichtius_robustus	NCBI LOC137757417	open	611	91	118	HHEHHED	0		0	1	True
+Eubalaena_glacialis	NCBI LOC133082522	open	607	97	119	HHEHHED	0		0	0	True
+Eubalaena_japonica	447-way EubJap_flattened_line_86428	open, unknown bases	607	70	0		407		0	1	False
+Eulemur_albifrons	447-way k141_1095721	open, unknown bases	605	81	0		377		1	1	False
+Eulemur_collaris	447-way k141_566428	open, unknown bases	605	81	0		377		1	1	False
+Eulemur_coronatus	447-way k141_3480819	open, unknown bases	605	81	0		377		1	1	False
+Eulemur_flavifrons	447-way k141_382063	open, unknown bases	605	82	0		377		1	1	False
+Eulemur_fulvus	447-way k141_238800	open, unknown bases	605	81	0		377		1	1	False
+Eulemur_macaco	447-way k141_1630322	open, unknown bases	605	82	0		377		1	1	False
+Eulemur_mongoz	447-way k141_660288	open, unknown bases	605	82	0		377		1	1	False
+Eulemur_rubriventer	447-way k141_1222538	open, unknown bases	604	78	0		377		1	1	False
+Eulemur_rufus	447-way k141_1139963	open, unknown bases	605	81	0		377		1	1	False
+Eulemur_sanfordi	447-way k141_1217472	open, unknown bases	605	81	0		377		1	1	False
+Felis_catus	NCBI LOC102900823	open	607	78	146	HHEHHED	0		0	1	True
+Felis_nigripes	447-way FelNig_flattened_line_6583	not readable	94	30	0		0		0	1	False
+Fukomys_damarensis	genome KN125157.1	open	587	88	122	HHEHHED	6	gap 4585 inside 1480	0	1	True
+Galago_moholi	447-way ctg5279	open, unknown bases	588	71	0		379		1	1	False
+Galago_senegalensis	447-way k141_475168	open, unknown bases	588	67	0		379		1	1	False
+Galagoides_demidoff	447-way k141_407565	open, unknown bases	685	66	0		728		1	1	False
+Galeopterus_variegatus	447-way GalVar_scaffold_82989	open, unknown bases	608	80	0		773		0	1	False
+Giraffa_tippelskirchi	NCBI LOC145536951	open	605	67	135	HHEHHEN	0		0	1	True
+Glis_glis	447-way GliGli_scaffold_202780	not readable	537	64	0		372		0	1	False
+Globicephala_melas	NCBI LOC115841217	open	609	82	105	HHEHHED	0		0	0	True
+Gorilla_beringei	447-way k141_2727176	open, unknown bases	652	543	0		467		1	1	False
+Gorilla_gorilla	NCBI LOC129529709	open	652	588	630	HHEHHED	0		1	1	True
+Grampus_griseus	NCBI LOC309839425	open	609	82	147	HHEHHED	0		0	0	True
+Graphiurus_murinus	447-way GraMur_scaffold_4405	open, unknown bases	648	82	0		507		0	1	False
+Hapalemur_alaotrensis	447-way k141_1021178	open, unknown bases	604	69	0		377		1	1	False
+Hapalemur_gilberti	447-way k141_1273060	open, unknown bases	604	69	0		377		1	1	False
+Hapalemur_griseus	447-way k141_638331	open, unknown bases	604	69	0		377		1	1	False
+Hapalemur_meridionalis	447-way k141_680239	open, unknown bases	604	69	0		377		1	1	False
+Hapalemur_occidentalis	447-way k141_467373	open, unknown bases	604	69	0		377		1	1	False
+Helogale_parvula	447-way HelPar_flattened_line_7818	open, unknown bases	540	35	0		1080		0	1	False
+Hemitragus_hylocrius	447-way HemHyl_scaffold_9992	open, unknown bases	571	48	0		462		0	1	False
+Heterocephalus_glaber	genome JH602200.1	open	591	90	116	HHEHHED	0	gap 4257 inside 1355	0	1	True
+Hippopotamus_amphibius	NCBI LOC130841257	open	609	72	103	HHEHHED	0		0	1	True
+Hipposideros_armiger	genome JXIK01000008.1	open	619	81	114	HHEHHED	0	gap 4448 inside 1581	0	1	True
+Hipposideros_galeritus	447-way HipGal_scaffold_29257	open, unknown bases	948	36	0		1178		0	1	False
+Homo_sapiens	NCBI TATDN2P1	open	652	647	667	HHEHHED	0		0	0	True
+Hoolock_leuconedys	447-way ctg163	not readable	403	238	0		62		1	1	False
+Hyaena_hyaena	447-way HyaHya_flattened_line_69212	not readable	413	30	0		402		0	1	False
+Hydrochoerus_hydrochaeris	447-way HydHyd_scaffold_14459	not readable	537	57	0		509		0	1	False
+Hylobates_abbotti	447-way k141_886593	open, unknown bases	621	448	0		640		1	1	False
+Hylobates_agilis	447-way k141_867528	open, unknown bases	621	445	0		632		1	1	False
+Hylobates_klossii	447-way k141_68530	open, unknown bases	621	481	0		11		1	1	False
+Hylobates_muelleri	447-way k141_50470	open, unknown bases	621	434	0		122		1	1	False
+Hylobates_pileatus	447-way ContigUN	not readable	145	72	0		0		1	1	False
+Hyperoodon_ampullatus	NCBI LOC307069052	open	605	80	109	HHEHHED	0		0	0	True
+Hystrix_cristata	447-way HysCri_scaffold_10309	not readable	181	9	0		51		0	1	False
+Ictidomys_tridecemlineatus	genome JH393312.1	open	1378	116	157	HHEHHED	0	gap 6943 inside 1524	0	1	True
+Indri_indri	447-way k141_4972998	open, unknown bases	606	79	0		374		1	1	False
+Inia_geoffrensis	447-way IniGeo_flattened_line_159230	open, unknown bases	612	52	0		411		0	1	False
+Jaculus_jaculus	NCBI LOC123456515	open	657	40	70	HHEHHED	0		0	1	True
+Kogia_breviceps	NCBI LOC131748536	open	613	90	122	HHEHHED	0		0	1	True
+Lagenorhynchus_albirostris	NCBI LOC132513921	open	609	84	110	HHEHHED	0		0	0	True
+Lagothrix_lagothricha	447-way k141_403297	open, unknown bases	633	259	0		487		1	1	False
+Lasiurus_borealis	447-way LasBor_scaffold_19535	not readable	437	34	0		390		0	1	False
+Lemur_catta	447-way scaffold_2	open, unknown bases	604	72	0		377		1	1	False
+Leontocebus_fuscicollis	447-way k141_981878	open, unknown bases	624	252	0		430		1	1	False
+Leontocebus_illigeri	447-way k141_3158558	open, unknown bases	624	250	0		430		1	1	False
+Leontocebus_nigricollis	447-way k141_2869487	open, unknown bases	624	252	0		429		1	1	False
+Leontopithecus_chrysomelas	447-way k141_183718	open, unknown bases	630	226	0		745		1	1	False
+Leontopithecus_rosalia	447-way k141_286710	open, unknown bases	630	226	0		747		1	1	False
+Leopardus_geoffroyi	NCBI LOC123594520	broken or cut	357	67	125	HHEHHED	0		0	0	True
+Lepilemur_ankaranensis	447-way k141_358991	open, unknown bases	607	80	0		521		1	1	False
+Lepilemur_dorsalis	447-way k141_488043	open, unknown bases	607	89	0		386		1	1	False
+Lepilemur_ruficaudatus	447-way k141_493645	open, unknown bases	607	89	0		386		1	1	False
+Lepilemur_septentrionalis	447-way k141_882822	open, unknown bases	607	79	0		523		1	1	False
+Leptonychotes_weddellii	NCBI LOC102745877	open	604	96	141	HHEHHED	0		0	1	True
+Lepus_americanus	447-way LepAme_scaffold_19915	open, unknown bases	603	43	0		385		0	1	False
+Lepus_europaeus	NCBI LOC133753645	open	603	69	98	HHEHHED	0		0	0	True
+Leucopleurus_acutus	NCBI LOC309977998	open	609	88	116	HHEHHED	0		0	0	True
+Lipotes_vexillifer	genome KE558864.1	open	610	80	112	HHEHHED	0	gap 4623 inside 1529	0	1	True
+Lophocebus_aterrimus	447-way ctg481	open, unknown bases	626	383	0		523		1	1	False
+Loris_lydekkerianus	447-way k141_2078778	open, unknown bases	564	61	0		386		1	1	False
+Loris_tardigradus	447-way ctg473	open, unknown bases	564	60	0		386		1	1	False
+Loxodonta_africana	genome GL010083.1	no copy	0	0	19	-	0	gap 2247 inside 0	0	1	False
+Lutra_lutra	NCBI LOC125092177	open	643	92	126	HHEHHED	0		0	0	True
+Lycaon_pictus	genome CM007575.1	unreadable	616	20	52	???????	771	gap 4675 inside 1291	0	1	False
+Lynx_canadensis	NCBI LOC116737908	open	608	76	115	HHEHHED	0		0	0	True
+Macaca_arctoides	447-way k141_967634	open, unknown bases	626	387	0		467		1	1	False
+Macaca_assamensis	447-way Contig131	open, unknown bases	623	388	0		467		1	1	False
+Macaca_cyclopis	447-way k119_217950	open, unknown bases	623	388	0		458		1	1	False
+Macaca_fascicularis	NCBI LOC102118328	open	634	413	444	HHEHHED	0		1	1	True
+Macaca_fuscata	447-way k119_521390	open, unknown bases	623	392	0		458		1	1	False
+Macaca_leonina	447-way k141_3827351	open, unknown bases	623	384	0		982		1	1	False
+Macaca_maura	447-way k141_2325887	open, unknown bases	625	380	0		467		1	1	False
+Macaca_mulatta	NCBI LOC100426571	open	633	409	452	HHEHHED	0		1	1	True
+Macaca_nemestrina	genome KQ004642.1	open	633	408	423	HHEHHED	0	gap 2890 inside 1991	1	1	True
+Macaca_nigra	447-way k141_1505766	open, unknown bases	623	388	0		463		1	1	False
+Macaca_radiata	447-way k141_3912195	open, unknown bases	623	388	0		467		1	1	False
+Macaca_siberu	447-way k141_1688562	open, unknown bases	620	384	0		902		1	1	False
+Macaca_silenus	447-way Contig487	open, unknown bases	623	384	0		916		1	1	False
+Macaca_thibetana	NCBI LOC126945589	open	633	413	431	HHEHHED	0		1	1	True
+Macaca_tonkeana	447-way k141_2758767	open, unknown bases	623	387	0		463		1	1	False
+Macroglossus_sobrinus	447-way MacSob_scaffold_3268	open, unknown bases	603	61	0		410		0	1	False
+Mandrillus_leucophaeus	447-way scaffold153923	open, unknown bases	625	389	0		464		1	1	False
+Mandrillus_sphinx	447-way Contig86	open, unknown bases	625	385	0		468		1	1	False
+Manis_javanica	NCBI LOC140847518	open	612	39	67	HHKYHEG	0		0	1	True
+Manis_pentadactyla	NCBI LOC130681775	open	612	42	73	HHKYIEG	0		0	1	True
+Marmota_marmota	genome CZRN01000022.1	unreadable	168	48	145	???HHED	3036	gap 9703 inside 1524	0	1	False
+Martes_martes	NCBI LOC308336971	open	615	85	123	HHEHHED	0		0	0	True
+Megaderma_lyra	447-way MegLyr_scaffold_5032	open, unknown bases	555	56	0		401		0	1	False
+Megascapheus_bottae	NCBI LOC150040624	open	1061	78	141	HHEHHED	0		0	0	True
+Meles_meles	NCBI LOC123935217	open	615	91	132	HHEHHED	0		0	0	True
+Mellivora_capensis	447-way MelCap_flattened_line_3042	open, unknown bases	608	61	0		411		0	1	False
+Mesocricetus_auratus	genome APMT01207813.1	broken or cut	168	46	84	???HHED	0	gap 6000 inside 545	0	1	True
+Mesoplodon_bidens	NCBI LOC308608835	open	609	84	116	HHEHHED	0		0	1	True
+Mesoplodon_densirostris	NCBI LOC132482644	open	608	82	112	HHEHHED	0		0	0	True
+Mesoplodon_mirus	NCBI LOC309796958	open	609	82	113	HHEHHED	0		0	0	True
+Mico_argentatus	447-way k141_596860	open, unknown bases	631	243	0		737		1	1	False
+Mico_humeralifer	447-way k141_1464284	open, unknown bases	630	241	0		739		1	1	False
+Mico_schneideri	447-way k141_1138216	open, unknown bases	631	241	0		720		1	1	False
+Microcebus_murinus	NCBI LOC105865455	open	606	129	200	HHEHHED	0		1	1	True
+Micronycteris_hirsuta	447-way MicHir_scaffold_76906	not readable	103	20	0		567		0	1	False
+Microtus_ochrogaster	NCBI LOC150289379	open	928	73	105	HHEHHED	0		0	1	True
+Miniopterus_natalensis	genome LDJU01000059.1	open	618	87	110	HHEHHED	107	gap 3888 inside 1533	0	1	True
+Miniopterus_schreibersii	NCBI LOC308551668	open	619	87	117	HHEHHED	0		0	1	True
+Miopithecus_ogouensis	447-way k141_382288	open, unknown bases	654	408	0		450		1	1	False
+Mirounga_angustirostris	447-way MirAng_flattened_line_29213	not readable	535	64	0		408		0	1	False
+Mirza_zaza	447-way k141_145088	open, unknown bases	606	92	0		374		1	1	False
+Mormoops_blainvillei	447-way MorMeg_scaffold_32909	open, unknown bases	558	41	0		553		0	1	False
+Moschus_berezovskii	NCBI LOC148773270	open	605	65	95	HHVHHEN	0		0	0	True
+Moschus_moschiferus	447-way MosMos_scaffold_95997	open, unknown bases	554	33	0		411		0	1	False
+Mungos_mungo	447-way MunMun_flattened_line_12687	not readable	530	30	0		1092		0	1	False
+Muntiacus_reevesi	NCBI LOC136153804	open	598	75	107	HHEHHED	0		0	0	True
+Murina_feae	447-way MurFea_scaffold_132879	not readable	111	19	0		0		0	1	False
+Mus_caroli	genome LT608230.1	open	812	83	107	HHEHHED	0	gap 4364 inside 1439	0	1	True
+Mus_musculus	GRCm39 Gm14514	open	790	82	100	HHEHHED	0		0	1	True
+Mus_pahari	genome LT608300.1	open	792	84	108	HHEHHED	0	gap 4285 inside 1445	0	1	True
+Mus_spretus	genome CM004104.1	open	791	83	103	HHEHHED	0	gap 4271 inside 1439	0	1	True
+Muscardinus_avellanarius	NCBI LOC308279403	open	605	86	117	HHEHHED	0		0	1	True
+Mustela_erminea	NCBI LOC116583453	open	615	97	183	HHEHHED	0		0	0	True
+Mustela_lutreola	NCBI LOC131822078	open	615	93	126	HHEHHED	0		0	0	True
+Mustela_nigripes	NCBI LOC132007652	open	615	94	121	HHEHHED	0		0	0	True
+Mustela_nivalis	NCBI LOC309856612	open	615	95	123	HHEHHED	0		0	0	True
+Mustela_putorius	genome JH418060.1	open	615	93	123	HHEHHED	0	gap 4578 inside 1521	0	1	True
+Myotis_brandtii	genome KE163168.1	open	615	68	95	HHEHHED	122	gap 3642 inside 1537	0	1	True
+Myotis_daubentonii	NCBI LOC132224127	open	615	72	133	HHEHHED	0		0	0	True
+Myotis_davidii	genome KB101401.1	open	615	65	95	HHEHHED	0	gap 3828 inside 1531	0	1	True
+Myotis_lucifugus	genome GL429843.1	open	615	65	90	HHEHHED	0	gap 3619 inside 1534	0	1	True
+Myotis_myotis	447-way MyoMyo_scaffold_59105	not readable	486	28	0		401		0	1	False
+Myotis_nattereri	NCBI LOC308511994	open	615	66	97	HHEHHED	0		0	0	True
+Nannospalax_galili	genome KL200920.1	open	822	63	90	HHEHHED	0	gap 4787 inside 1080	0	1	True
+Nasalis_larvatus	447-way k141_1086511	open, unknown bases	654	395	0		459		1	1	False
+Neofelis_nebulosa	NCBI LOC131503100	open	608	73	135	HHEHHED	0		0	0	True
+Neogale_vison	NCBI LOC122897495	open	615	94	122	HHEHHED	0		0	0	True
+Neomonachus_schauinslandi	NCBI LOC110572787	open	605	98	135	HHEHHED	0		0	1	True
+Neophocaena_asiaeorientalis	genome KZ688651.1	open	609	78	105	HHEHHED	0	gap 4601 inside 1529	0	1	True
+Noctilio_leporinus	447-way NocLep_scaffold_23501	open, unknown bases	587	44	0		463		0	1	False
+Nomascus_annamensis	447-way k141_1817654	open, unknown bases	599	409	0		171		1	1	False
+Nomascus_concolor	447-way k141_953451	open, unknown bases	621	431	0		134		1	1	False
+Nomascus_gabriellae	447-way k141_636830	open, unknown bases	621	423	0		171		1	1	False
+Nomascus_siki	447-way tarseq_374	not readable	219	154	0		29		1	1	False
+Nyctereutes_procyonoides	genome CAJHUB010000754.1	open	616	89	131	HHEHHED	0	gap 4685 inside 1528	0	1	True
+Nycticebus_bengalensis	447-way LG02	open, unknown bases	564	59	0		386		1	1	False
+Nycticebus_coucang	447-way k141_3932454	open, unknown bases	572	59	0		386		1	1	False
+Nycticebus_pygmaeus	447-way lh.2rd_polish_hic_scaffold_14	open, unknown bases	565	56	0		386		1	1	False
+Ochotona_princeps	genome JH803274.1	open	585	75	103	HHEHHED	0	gap 6000 inside 1459	0	1	True
+Octodon_degus	genome JH651738.1	open	585	65	112	HHEHHED	100	gap 5544 inside 708	0	1	True
+Odobenus_rosmarus	genome KB229438.1	open	609	83	118	HHEHHED	0	gap 4615 inside 1493	0	1	True
+Odocoileus_virginianus	NCBI LOC110138862	open	609	74	136	HHEHHED	0		0	1	True
+Okapia_johnstoni	447-way LVCL01S0030464.1	open, unknown bases	553	47	0		411		0	1	False
+Ondatra_zibethicus	447-way OndZib_scaffold_20125	not readable	327	37	0		392		0	1	False
+Onychomys_torridus	447-way OnyTor_scaffold_94827	not readable	482	50	0		406		0	1	False
+Orcinus_orca	genome KB317023.1	open	609	87	117	HHEHHED	0	gap 4595 inside 1529	0	1	True
+Oryctolagus_cuniculus	NCBI LOC138847740	open	603	74	105	HHEHHED	0		0	1	True
+Otocyon_megalotis	genome JAEUCK010001649.1	open	616	89	134	HHEHHED	0	gap 4696 inside 1561	0	1	True
+Otolemur_crassicaudatus	447-way k141_118430	open, unknown bases	564	68	0		379		1	1	False
+Otolemur_garnettii	genome GL873528.1	open	567	99	128	HHEHHED	0	gap 4445 inside 1513	1	1	True
+Ovis_aries	NCBI LOC114111394	open	622	76	120	HHEHHEN	0		0	1	True
+Ovis_canadensis	447-way OviCan_scaffold_76946	not readable	522	47	0		462		0	1	False
+Pan_paniscus	NCBI LOC117977590	open	652	596	648	HHEHHED	0		1	1	True
+Pan_troglodytes	NCBI LOC107971170	open	652	596	619	HHEHHED	0		1	1	True
+Panthera_onca	NCBI LOC145714498	open	608	74	146	HHEHHED	0		0	1	True
+Panthera_pardus	genome KV860341.1	open	608	75	123	HHEHHED	371	gap 5247 inside 1544	0	1	True
+Panthera_tigris	NCBI LOC122235544	open	608	75	124	HHEHHED	0		0	1	True
+Panthera_uncia	NCBI LOC125932139	open	608	76	153	HHEHHED	0		0	0	True
+Pantholops_hodgsonii	genome KE112516.1	open	621	77	118	HHEHHEN	0	gap 4743 inside 1479	0	1	True
+Papio_anubis	NCBI LOC103880717	open	636	407	421	HHEHHED	0		1	1	True
+Papio_cynocephalus	447-way k141_2403340	open, unknown bases	626	381	0		523		1	1	False
+Papio_hamadryas	447-way Contig98	open, unknown bases	625	381	0		924		1	1	False
+Papio_kindae	447-way k141_314880	open, unknown bases	626	385	0		495		1	1	False
+Papio_papio	447-way k141_3527256	open, unknown bases	626	381	0		523		1	1	False
+Papio_ursinus	447-way k141_1844079	open, unknown bases	626	381	0		523		1	1	False
+Perodicticus_ibeanus	447-way k141_366501	not readable	239	8	0		113		1	1	False
+Perodicticus_potto	447-way k141_1356199	not readable	211	9	0		107		1	1	False
+Perognathus_longimembris	447-way PerPac_flattened_line_2613	open, unknown bases	643	48	0		767		0	1	False
+Peromyscus_maniculatus	genome KI615399.1	open	550	79	122	HHEHHED	245	gap 5320 inside 1508	0	1	True
+Petromus_typicus	447-way PetTyp_scaffold_1174	not readable	137	45	0		0		0	1	False
+Phacochoerus_africanus	NCBI LOC125118825	open	634	105	139	HHEHHED	0		0	0	True
+Phoca_vitulina	NCBI LOC116645975	open	602	91	120	HHEHHED	0		0	0	True
+Phocoena_phocoena	NCBI LOC136142705	open	609	78	99	HHEHHED	0		0	1	True
+Phocoena_sinus	NCBI LOC116747486	open	609	78	102	HHEHHED	0		0	0	True
+Phyllostomus_discolor	NCBI LOC114505428	broken or cut	304	50	95	HHEHHED	0		0	0	True
+Piliocolobus_badius	447-way k141_1206894	open, unknown bases	655	361	0		914		1	1	False
+Piliocolobus_gordonorum	447-way k141_1229241	open, unknown bases	654	358	0		474		1	1	False
+Piliocolobus_kirkii	447-way k141_188589	open, unknown bases	654	351	0		474		1	1	False
+Piliocolobus_tephrosceles	genome PDMG02031256.1	open	654	383	398	HHEHHED	0	gap 2986 inside 2117	1	1	True
+Pipistrellus_hanaki	NCBI LOC311615371	open	646	65	94	HHEHHED	0		0	0	True
+Pipistrellus_pipistrellus	447-way PipPip_scaffold_5473	open, unknown bases	625	31	0		491		0	1	False
+Pithecia_albicans	447-way k141_200975	open, unknown bases	632	241	0		475		1	1	False
+Pithecia_chrysocephala	447-way k141_668298	open, unknown bases	632	227	0		461		1	1	False
+Pithecia_hirsuta	447-way k141_1658234	open, unknown bases	628	231	0		501		1	1	False
+Pithecia_mittermeieri	447-way k141_868284	open, unknown bases	631	231	0		464		1	1	False
+Pithecia_pissinattii	447-way k141_1124204	open, unknown bases	631	238	0		453		1	1	False
+Pithecia_pithecia	447-way tarseq_23	open, unknown bases	632	231	0		504		1	1	False
+Pithecia_vanzolinii	447-way k141_1429987	open, unknown bases	631	233	0		487		1	1	False
+Platanista_gangetica	447-way PlaMin_flattened_line_154534	not readable	124	41	0		406		0	1	False
+Plecotus_auritus	NCBI LOC308239460	open	616	72	99	HHEHHED	0		0	0	True
+Plecturocebus_bernhardi	447-way k141_2094883	open, unknown bases	624	206	0		523		1	1	False
+Plecturocebus_brunneus	447-way k141_1929	open, unknown bases	623	219	0		486		1	1	False
+Plecturocebus_caligatus	447-way k141_704948	open, unknown bases	624	211	0		523		1	1	False
+Plecturocebus_cinerascens	447-way k141_1329713	open, unknown bases	624	223	0		486		1	1	False
+Plecturocebus_cupreus	447-way k141_181819	open, unknown bases	626	219	0		486		1	1	False
+Plecturocebus_dubius	447-way k141_3632394	open, unknown bases	623	211	0		523		1	1	False
+Plecturocebus_grovesi	447-way k141_2763861	open, unknown bases	624	209	0		523		1	1	False
+Plecturocebus_hoffmannsi	447-way k141_12078	open, unknown bases	624	214	0		488		1	1	False
+Plecturocebus_miltoni	447-way k141_1594014	open, unknown bases	624	217	0		486		1	1	False
+Plecturocebus_moloch	447-way k141_1279465	open, unknown bases	624	216	0		486		1	1	False
+Pongo_abelii	NCBI LOC129052914	open	652	498	517	HHEHHED	0		1	1	True
+Pongo_pygmaeus	NCBI LOC129025344	open	652	494	536	HHEHHED	0		1	1	True
+Presbytis_comata	447-way k141_495854	open, unknown bases	617	380	0		846		1	1	False
+Presbytis_mitrata	447-way k141_2010264	open, unknown bases	617	376	0		820		1	1	False
+Prionailurus_bengalensis	NCBI LOC122476915	open	607	73	117	HHEHHED	0		0	0	True
+Prionailurus_viverrinus	NCBI LOC125157887	open	608	75	131	HHEHHED	0		0	0	True
+Prolemur_simus	genome MPIZ01001136.1	open	604	110	150	HHEHHED	0	gap 4836 inside 1553	1	1	True
+Propithecus_coquerelli	genome NW_012143634.1	open	606	126	161	HHEHHED	505	gap 6000 inside 1563	1	1	True
+Propithecus_coronatus	447-way k141_985983	open, unknown bases	606	84	0		418		1	1	False
+Propithecus_diadema	447-way k141_267112	open, unknown bases	606	85	0		374		1	1	False
+Propithecus_edwardsi	447-way k141_1189343	open, unknown bases	606	85	0		374		1	1	False
+Propithecus_perrieri	447-way k141_867208	open, unknown bases	606	83	0		374		1	1	False
+Propithecus_tattersalli	447-way k141_1039288	open, unknown bases	606	87	0		373		1	1	False
+Propithecus_verreauxi	447-way k141_827926	open, unknown bases	606	87	0		373		1	1	False
+Psammomys_obesus	genome NESX01035412.1	no copy	0	0	12	-	0	gap 845 inside 198	0	1	True
+Pseudorca_crassidens	NCBI LOC137217163	open	609	82	108	HHEHHED	0		0	0	True
+Pteronotus_parnellii	genome KE840027.1	open	619	82	104	HHEHHED	57	gap 4659 inside 1272	0	1	True
+Pteronura_brasiliensis	447-way PteBra_flattened_line_23787	not readable	333	49	0		411		0	1	False
+Pteropus_alecto	genome KB030969.1	open	603	107	146	HHEHHED	0	gap 4719 inside 1477	0	1	True
+Pteropus_vampyrus	genome KN526104.1	open	603	108	148	HHEHHED	0	gap 4742 inside 1477	0	1	True
+Puma_concolor	genome QAVW01001103.1	open	608	70	114	HHEHHED	0	gap 4877 inside 1544	0	1	True
+Pygathrix_cinerea	447-way k141_111091	open, unknown bases	654	393	0		458		1	1	False
+Pygathrix_nigripes	447-way k141_1054534	open, unknown bases	654	389	0		458		1	1	False
+Rangifer_tarandus	447-way RanTarSib_scaffold_2012	open, unknown bases	555	44	0		414		0	1	False
+Rattus_norvegicus	NCBI Tatdn2l1	open	1018	77	97	HHEHHED	0		0	1	True
+Rhinolophus_ferrumequinum	NCBI LOC117024761	open	616	100	131	HHEHHED	0		0	0	True
+Rhinolophus_hipposideros	NCBI LOC308494457	open	616	91	116	HHEHHED	0		0	0	True
+Rhinolophus_sinicus	genome LVEH01000807.1	open	617	103	130	HHEHHED	0	gap 4505 inside 1561	0	1	True
+Rhinopithecus_bieti	447-way k119_507734	open, unknown bases	654	399	0		461		1	1	False
+Rhinopithecus_roxellana	genome NC_044555.1	open	664	419	433	HHEHHED	0	gap 2985 inside 2141	1	1	True
+Rhinopithecus_strykeri	447-way ctg54	open, unknown bases	654	399	0		461		1	1	False
+Rousettus_aegyptiacus	447-way RouAeg_scaffold_65597	not readable	292	12	0		62		0	1	False
+Saccopteryx_bilineata	NCBI LOC136317281	open	611	87	171	HHEHHED	0		0	0	True
+Saccopteryx_leptura	NCBI LOC136385968	open	611	84	151	HHEHHED	0		0	0	True
+Saguinus_bicolor	447-way k141_1277037	open, unknown bases	624	258	0		431		1	1	False
+Saguinus_geoffroyi	447-way k141_534911	open, unknown bases	624	262	0		431		1	1	False
+Saguinus_imperator	447-way k141_2273903	open, unknown bases	624	257	0		426		1	1	False
+Saguinus_inustus	447-way k141_98656	open, unknown bases	624	253	0		426		1	1	False
+Saguinus_labiatus	447-way k141_323196	open, unknown bases	624	250	0		426		1	1	False
+Saguinus_midas	447-way LG08	open, unknown bases	624	257	0		431		1	1	False
+Saguinus_mystax	447-way k141_8626911	open, unknown bases	624	254	0		426		1	1	False
+Saguinus_oedipus	447-way k141_1598802	open, unknown bases	624	262	0		431		1	1	False
+Saimiri_boliviensis	genome NW_024100929.1	open	650	226	241	HHEHHED	0	gap 2939 inside 2045	1	1	True
+Saimiri_cassiquiarensis	447-way k141_591685	open, unknown bases	580	198	0		798		1	1	False
+Saimiri_macrodon	447-way k141_1800957	open, unknown bases	580	197	0		795		1	1	False
+Saimiri_oerstedii	447-way k141_1953433	open, unknown bases	580	198	0		795		1	1	False
+Saimiri_sciureus	447-way k141_1983552	open, unknown bases	580	198	0		796		1	1	False
+Saimiri_ustus	447-way k141_1157896	open, unknown bases	580	198	0		796		1	1	False
+Sapajus_apella	447-way ctg364	open, unknown bases	653	252	0		501		1	1	False
+Sapajus_macrocephalus	447-way k141_313614	open, unknown bases	652	258	0		475		1	1	False
+Scalopus_aquaticus	447-way ScaAqu_scaffold_46728	open, unknown bases	588	50	0		428		0	1	False
+Sciurus_carolinensis	NCBI LOC124972189	open	849	116	149	HHEHHED	0		0	0	True
+Semnopithecus_entellus	447-way k141_150	open, unknown bases	652	380	0		490		1	1	False
+Semnopithecus_hypoleucos	447-way k141_2174515	open, unknown bases	652	375	0		518		1	1	False
+Semnopithecus_johnii	447-way k141_1597073	open, unknown bases	652	381	0		494		1	1	False
+Semnopithecus_priam	447-way k141_811110	open, unknown bases	652	379	0		518		1	1	False
+Semnopithecus_schistaceus	447-way k141_433799	open, unknown bases	652	380	0		490		1	1	False
+Semnopithecus_vetulus	447-way k141_484100	open, unknown bases	652	377	0		490		1	1	False
+Sigmodon_hispidus	447-way SigHis_scaffold_42381	not readable	475	41	0		395		0	1	False
+Solenodon_paradoxus	447-way SolPar_flattened_line_13730	open, unknown bases	559	49	0		410		0	1	False
+Sorex_araneus	genome JH798205.1	open	600	58	93	HHEHHED	100	gap 6000 inside 1473	0	1	True
+Spermophilus_dauricus	genome KZ295503.1	open	1378	115	153	HHEHHED	0	gap 6938 inside 1524	0	1	True
+Spilogale_gracilis	447-way SpiGra_flattened_line_246	open, unknown bases	545	63	0		410		0	1	False
+Stenella_coeruleoalba	NCBI LOC307179881	open	609	82	131	HHEHHED	0		0	0	True
+Suricata_suricatta	447-way SurSur_flattened_line_8601	not readable	356	37	0		408		0	1	False
+Sus_scrofa	NCBI LOC102164967	open	635	107	160	HHEHHED	0		0	1	True
+Symphalangus_syndactylus	NCBI LOC134736062	open	631	492	511	HHEHHED	0		1	1	True
+Tadarida_brasiliensis	447-way TadBra_scaffold_10867	open, unknown bases	619	50	0		785		0	1	False
+Talpa_europaea	NCBI LOC311186929	open	606	77	104	HHEHHED	0		0	0	True
+Tapirus_indicus	447-way TapInd_scaffold_6655	open, unknown bases	620	72	0		410		0	1	False
+Tapirus_terrestris	447-way TapTer_scaffold_27092	open, unknown bases	620	71	0		410		0	1	False
+Tarsius_lariang	447-way k141_1271604	open, unknown bases	580	75	0		509		1	1	False
+Tarsius_wallacei	447-way k141_123396	open, unknown bases	580	74	0		509		1	1	False
+Theropithecus_gelada	genome CM009971.1	open	637	414	425	HHEHHED	0	gap 2903 inside 1976	1	1	True
+Thryonomys_swinderianus	447-way ThrSwi_scaffold_241767	not readable	118	12	0		163		0	1	False
+Tonatia_saurophila	447-way TonSau_scaffold_38832	not readable	120	20	0		516		0	1	False
+Trachypithecus_auratus	447-way k141_668513	open, unknown bases	652	372	0		494		1	1	False
+Trachypithecus_crepusculus	447-way k141_974317	open, unknown bases	652	374	0		899		1	1	False
+Trachypithecus_cristatus	447-way k141_1043726	open, unknown bases	652	369	0		490		1	1	False
+Trachypithecus_francoisi	447-way k141_1027566	not readable	323	212	0		490		1	1	False
+Trachypithecus_geei	447-way k141_1597293	open, unknown bases	652	387	0		518		1	1	False
+Trachypithecus_germaini	447-way k141_414376	open, unknown bases	652	373	0		490		1	1	False
+Trachypithecus_hatinhensis	447-way k141_230086	open, unknown bases	651	377	0		490		1	1	False
+Trachypithecus_laotum	447-way k141_417086	open, unknown bases	651	376	0		496		1	1	False
+Trachypithecus_leucocephalus	447-way k141_191122	open, unknown bases	651	376	0		490		1	1	False
+Trachypithecus_melamera	447-way k141_747346	open, unknown bases	652	373	0		492		1	1	False
+Trachypithecus_obscurus	447-way k141_850960	open, unknown bases	652	374	0		494		1	1	False
+Trachypithecus_phayrei	447-way ctg48	open, unknown bases	652	375	0		521		1	1	False
+Trachypithecus_pileatus	447-way k141_1066466	open, unknown bases	652	384	0		490		1	1	False
+Tragulus_javanicus	447-way TraJav_scaffold_18509	open, unknown bases	602	46	0		409		0	1	False
+Trichechus_manatus	genome JH594652.1	no copy	0	0	21	-	0	gap 2379 inside 0	0	1	False
+Tupaia_chinensis	genome KB320673.1	open	591	109	130	HHEHHED	88	gap 3819 inside 1491	0	1	True
+Tupaia_tana	447-way TupTan_flattened_line_293564	open, unknown bases	594	68	0		400		0	1	False
+Tursiops_truncatus	NCBI LOC109551256	open	609	82	111	HHEHHED	0		0	1	True
+Urocitellus_parryii	NCBI LOC113181876	open	1068	117	152	HHEHHED	0		0	0	True
+Uropsilus_gracilis	447-way UroGra_scaffold_3972	open, unknown bases	626	45	0		545		0	1	False
+Ursus_americanus	NCBI LOC123791095	open	616	95	128	HHEHHED	0		0	0	True
+Ursus_arctos	NCBI LOC113265795	open	616	95	134	HHEHHED	0		0	0	True
+Ursus_maritimus	NCBI LOC103679211	open	616	95	129	HHEHHED	1		0	1	True
+Varecia_rubra	447-way k141_671430	open, unknown bases	605	69	0		377		1	1	False
+Varecia_variegata	447-way k141_792030	open, unknown bases	605	69	0		377		1	1	False
+Vicugna_pacos	NCBI LOC140692000	open	614	89	155	HHEHHED	0		0	1	True
+Vulpes_lagopus	NCBI LOC121483020	open	615	91	130	HHEHHED	0		0	1	True
+Vulpes_vulpes	NCBI LOC140596306	open	615	92	170	HHEHHED	0		0	0	True
+Xerus_inauris	447-way XerIna_scaffold_73743	open, unknown bases	570	73	0		378		0	1	False
+Zalophus_californianus	NCBI LOC118356557	open	611	85	144	HHEHHED	0		0	1	True
+Zapus_hudsonius	447-way ZapHud_scaffold_13840	not readable	160	7	0		7		0	1	False
+hg38	447-way chrX	open, unknown bases	652	647	0		355		1	1	False

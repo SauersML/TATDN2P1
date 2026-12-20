@@ -1,0 +1,38 @@
+species	clade_group	in_29_unambiguous_panel	is_simian	contig	strand	pos	best_score	second_score	stop_free_codons	from_atg_codons	pairwise_dnds_vs_human	status
+Pan_troglodytes	simian	True	True	NC_072421.2	+	44736817	3669	0	664	652	1.91	whole_>=90pct_652aa
+Pan_paniscus	simian	True	True	NC_073272.2	+	45934078	3669	0	664	652	1.27	whole_>=90pct_652aa
+Gorilla_gorilla_gorilla	simian	True	True	NC_073247.2	+	54682268	3633	0	664	652	0.54	whole_>=90pct_652aa
+Pongo_abelii	simian	True	True	NC_072008.2	+	44581265	3407	0	664	652	0.52	whole_>=90pct_652aa
+Pongo_pygmaeus	simian	True	True	NC_072396.2	+	44942063	3398	0	664	652	0.55	whole_>=90pct_652aa
+Symphalangus_syndactylus	simian	True	True	NC_072447.2	+	57996868	3365	0	633	631	0.4	whole_>=90pct_652aa
+Nomascus_leucogenys	simian	True	True	NC_143705.1	-	45987435	3289	0	633	631	0.42	whole_>=90pct_652aa
+Macaca_mulatta	simian	True	True	NC_133426.1	+	44258754	3154	0	635	633	0.47	whole_>=90pct_652aa
+Macaca_nemestrina	simian	True	True	NC_092145.1	-	116197145	3132	0	635	633	0.42	whole_>=90pct_652aa
+Papio_anubis	simian	True	True	NC_044996.1	-	101148722	3147	0	638	636	0.48	whole_>=90pct_652aa
+Chlorocebus_sabaeus	simian	True	True	NC_132933.1	-	108511735	3158	0	636	634	0.48	whole_>=90pct_652aa
+Piliocolobus_tephrosceles	no_hit	False	False									absent_or_unplaced
+Callithrix_jacchus	simian	True	True	NC_133524.1	+	45270008	2456	0	672	653	0.55	whole_>=90pct_652aa
+Saimiri_boliviensis	simian	True	True	NC_133470.1	+	40932314	2354	0	669	650	0.61	whole_>=90pct_652aa
+Microcebus_murinus	non_simian_boreoeutherian	True	False	NC_134136.1	+	118314996	1506	0	618	606	0.63	whole_>=90pct_652aa
+Lemur_catta	no_hit	False	False									absent_or_unplaced
+Nycticebus_coucang	non_simian_boreoeutherian	True	False	NC_069804.1	+	47516380	1145	0	583	572	0.51	shorter_or_broken
+Cynocephalus_volans	non_simian_boreoeutherian	False	False	NC_084478.1	+	61113003	1233	1207	629	609	0.7	ambiguous_second_hit_excluded_from_29panel
+Oryctolagus_cuniculus	non_simian_boreoeutherian	True	False	NC_142888.1	+	29734714	910	0	633	603	0.55	whole_>=90pct_652aa
+Mus_musculus	non_simian_boreoeutherian	True	False	NC_000086.8	+	17119832	572	53	639	627	0.49	whole_>=90pct_652aa
+Rattus_norvegicus	non_simian_boreoeutherian	True	False	NC_086039.1	-	8001551	590	0	622	622	0.49	whole_>=90pct_652aa
+Castor_canadensis	non_simian_boreoeutherian	True	False	NC_133405.1	-	102521816	1137	0	364	322	0.57	shorter_or_broken
+Marmota_flaviventris	non_simian_boreoeutherian	True	False	NC_092518.1	+	36620441	1048	0	425	408	0.51	shorter_or_broken
+Canis_lupus_familiaris	non_simian_boreoeutherian	True	False	NC_049260.1	+	38474898	780	0	618	616	0.48	whole_>=90pct_652aa
+Felis_catus	non_simian_boreoeutherian	True	False	NC_058386.1	+	39007203	626	0	625	607	0.5	whole_>=90pct_652aa
+Equus_caballus	non_simian_boreoeutherian	True	False	NC_091715.1	+	36737033	1229	0	642	619	0.57	whole_>=90pct_652aa
+Bos_taurus	non_simian_boreoeutherian	True	False	NC_037357.1	-	99332106	771	0	646	624	0.59	whole_>=90pct_652aa
+Sus_scrofa	non_simian_boreoeutherian	True	False	NC_139401.1	+	43159456	1061	0	660	635	0.53	whole_>=90pct_652aa
+Hippopotamus_amphibius_kiboko	non_simian_boreoeutherian	True	False	NC_080203.1	-	97319709	972	0	633	609	0.69	whole_>=90pct_652aa
+Rhinolophus_ferrumequinum	non_simian_boreoeutherian	True	False	NC_046284.1	-	89300198	1060	0	640	616	0.55	whole_>=90pct_652aa
+Phyllostomus_discolor	non_simian_boreoeutherian	True	False	NC_050198.1	+	28445335	854	0	344	316	0.55	shorter_or_broken
+Manis_pentadactyla	non_simian_boreoeutherian	False	False	NC_080038.1	+	31564383	762	761	614	612	0.83	ambiguous_second_hit_excluded_from_29panel
+Erinaceus_europaeus	non_simian_boreoeutherian	True	False	NC_080185.1	-	93326632	781	0	643	620	0.46	whole_>=90pct_652aa
+Loxodonta_africana	outgroup_absent	False	False									absent_or_unplaced
+Dasypus_novemcinctus	outgroup_absent	False	False									absent_or_unplaced
+Choloepus_didactylus	outgroup_absent	False	False									absent_or_unplaced
+Monodelphis_domestica	outgroup_absent	False	False									absent_or_unplaced

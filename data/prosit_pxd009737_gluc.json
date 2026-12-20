@@ -24,7 +24,8 @@
     "p3_nonIL_diffs": 9,
     "p3_sub": "KSSPPLNFLGDYNPHSIIQKRLSNQSSHL*K",
     "prosit_note": "len=31 exceeds Prosit 30-aa limit; verified via direct b/y ion series",
-    "n_unexplained_gnomad_exact": 17
+    "n_unexplained_gnomad_exact": 17,
+    "passes_pep_fdr_1pct": true
   },
   {
     "enzyme": "GluC",
@@ -55,7 +56,8 @@
     "prosit_sa": 0.7523,
     "top10_matched": "10/10",
     "wt_prosit_cos": 0.9123,
-    "n_unexplained_gnomad_exact": 2
+    "n_unexplained_gnomad_exact": 2,
+    "passes_pep_fdr_1pct": true
   },
   {
     "enzyme": "GluC",
@@ -86,7 +88,8 @@
     "prosit_sa": 0.8153,
     "top10_matched": "10/10",
     "wt_prosit_cos": 0.1675,
-    "n_unexplained_gnomad_exact": 7
+    "n_unexplained_gnomad_exact": 7,
+    "passes_pep_fdr_1pct": true
   },
   {
     "enzyme": "GluC",
@@ -117,7 +120,8 @@
     "prosit_sa": 0.9257,
     "top10_matched": "10/10",
     "wt_prosit_cos": 0.4849,
-    "n_unexplained_gnomad_exact": 4
+    "n_unexplained_gnomad_exact": 4,
+    "passes_pep_fdr_1pct": true
   },
   {
     "enzyme": "GluC",
@@ -148,6 +152,8 @@
     "prosit_sa": 0.9135,
     "top10_matched": "10/10",
     "wt_prosit_cos": 0.1831,
-    "n_unexplained_gnomad_exact": 5
+    "n_unexplained_gnomad_exact": 5,
+    "passes_pep_fdr_1pct": false,
+    "note": "Passes 1% spectrum FDR (spec_q=0.0089, Prosit cos=0.991) but above 1% peptide FDR (pep_q=0.0256); excluded from the primary 17-peptide 1% peptide-FDR count."
   }
 ]

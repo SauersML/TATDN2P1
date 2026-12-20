@@ -1,0 +1,13 @@
+##gtf-version 2.2
+##assembly GRCh38
+##description Proposed protein-coding gene model for human TATDN2P1 (ENSG00000198414, HGNC:39254, NCBI Gene 100131103)
+##evidence TSS=chrX:44283673-44283758 (ENCODE testis RAMPAGE + fetal testis cDNA); CDS=chrX:44284288-44286246 (+, 652 aa + TAA stop, single exon); canonical AATAAA=chrX:44289158-44289163; 3-prime end=chrX:44289176 (PacBio Iso-Seq SRR12544672.304632)
+##caveat Alternative in-frame ATG at codon 23 (chrX:44284354-44284356) cannot be excluded by current short-read Ribo-seq or MS (first MS peptide begins at aa 48).
+chrX	SauersML_TATDN2P1	gene	44283673	44289176	.	+	.	gene_id "ENSG00000198414"; gene_name "TATDN2P1"; gene_biotype "protein_coding"; hgnc_id "HGNC:39254";
+chrX	SauersML_TATDN2P1	transcript	44283673	44289176	.	+	.	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; gene_name "TATDN2P1"; transcript_biotype "protein_coding";
+chrX	SauersML_TATDN2P1	exon	44283673	44289176	.	+	.	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; exon_number "1"; gene_name "TATDN2P1";
+chrX	SauersML_TATDN2P1	five_prime_utr	44283673	44284287	.	+	.	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; gene_name "TATDN2P1";
+chrX	SauersML_TATDN2P1	start_codon	44284288	44284290	.	+	0	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; gene_name "TATDN2P1";
+chrX	SauersML_TATDN2P1	CDS	44284288	44286243	.	+	0	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; exon_number "1"; gene_name "TATDN2P1";
+chrX	SauersML_TATDN2P1	stop_codon	44286244	44286246	.	+	0	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; gene_name "TATDN2P1";
+chrX	SauersML_TATDN2P1	three_prime_utr	44286247	44289176	.	+	.	gene_id "ENSG00000198414"; transcript_id "TATDN2P1_proposed_001"; gene_name "TATDN2P1";

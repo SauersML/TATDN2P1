@@ -1,0 +1,9 @@
+analysis	dataset	region	n_taxa	omega	ci_or_bound	lrt_2dl_vs_1	p_vs_1	note
+blind_check_codeml_X27	X copies (27 mammals, protein-guided)	1-652 (625 aligned)	27	0.7355	<0.80 (LRT vs 0.8 p=0.027)	63.41	1.68e-15	LRT vs omega=1 (xw_free vs xw_one); passes blind-check bar (<0.8).
+blind_check_codeml_combined_X	X crown in 66-seq X+parent tree	1-652 (602 aligned)	66	0.7509		57.4	3.56e-14	Parent TATDN2 omega=0.2080, X-copy stem omega=0.4839 (comb_c vs comb_c1).
+blind_check_codeml_simians	Simian primates (14 taxa)	1-652 (652 aligned)	14	0.7537		8.1	0.00442	s_free vs s_one.
+blind_check_codeml_human_branch	Human terminal branch (in 14 simians)	1-652 (652 aligned)	14	2.0657	uninformative (few changes)	0.48	0.486	s_hum vs s_hum1: NOT significantly different from 1 (or background 0.746; p=0.317 vs M0).
+posel_v2_X27_full_occ50	X copies (27 mammals, >=50% occ)	1-652 (623 codons)	27	0.7363		62.97	2.10335828264482e-15	M2a vs M1a 2dL=75.14 (p=4.8e-17); M8 vs M7 2dL=86.36 (p=1.8e-19); consistent with heterogeneous/episodic site rates in N-term.
+posel_v3_PRIM16_Nterm	Primate X copies (16 taxa), N-terminal half	1-383 (352 codons)	16	1.2604		5.19	0.02275088866345456	Rapidly evolving disordered N-terminal half; M8 vs M8a 2dL=28.77 (p=4.1e-8).
+posel_v3_PRIM16_Cterm	Primate X copies (16 taxa), nuclease domain	384-652 (269 codons)	16	0.3639		77.75	1.1687449734216974e-18	Strongly constrained C-terminal TatD nuclease domain.
+curation_66_primate_genera_whole	66 primate genera (whole ORF)	1-652	66	0.98				Whole-frame primate average reflects rapid N-term (1.42) + constrained C-term nuclease (0.54; independent branches 0.385 [0.277-0.536]; non-primate mammals 0.37).

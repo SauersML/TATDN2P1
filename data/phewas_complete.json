@@ -1,0 +1,802 @@
+{
+  "H196R": {
+    "name": "H196R",
+    "rsid": "rs9887166",
+    "pos": 44284874,
+    "ref": "A",
+    "alt": "G",
+    "aa": 196,
+    "domain": "N-term",
+    "fg12": {
+      "n_traits": 135,
+      "af": 0.0499247,
+      "min_p": 0.00018075486703167618,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.00018075486703167618,
+          "beta": 0.367214,
+          "se": 0.0980676,
+          "cases": 527,
+          "code": "CD2_BENIGN_PERIPH_AUTO_NEURO",
+          "str": "Benign neoplasm: Peripheral nerves and autonomic nervous system"
+        },
+        {
+          "p": 0.0003012312333777606,
+          "beta": 0.329799,
+          "se": 0.0912498,
+          "cases": 537,
+          "code": "F5_PERSBEHORG",
+          "str": "Personality and behavioural disorders due to brain disease, damage and dysfunction"
+        },
+        {
+          "p": 0.0006410471887937955,
+          "beta": 0.411429,
+          "se": 0.120526,
+          "cases": 281,
+          "code": "D3_ANAEMIA_FOLATEDEF",
+          "str": "Folate deficiency anaemia"
+        },
+        {
+          "p": 0.0008609937521846007,
+          "beta": 0.276516,
+          "se": 0.082978,
+          "cases": 765,
+          "code": "H7_PARASTRA4",
+          "str": "Fourth [trochlear] nerve palsy"
+        },
+        {
+          "p": 0.0008814750009255184,
+          "beta": 0.0873455,
+          "se": 0.0262625,
+          "cases": 12733,
+          "code": "K11_ABRASION",
+          "str": "Abrasion of teeth"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.012329060962291527,
+          "beta": -0.0852379,
+          "cases": 9628,
+          "code": "O15_PREG_MATERN_CARE",
+          "str": "Maternal care for other conditions predominantly related to pregnancy"
+        },
+        {
+          "p": 0.014245247527324232,
+          "beta": -0.117396,
+          "cases": 4810,
+          "code": "E4_PCOS_BROAD",
+          "str": "Polycystic ovarian syndrome, broad definition"
+        },
+        {
+          "p": 0.014325177106937523,
+          "beta": 0.104532,
+          "cases": 3014,
+          "code": "N14_SPERMATOCELE",
+          "str": "Spermatocele"
+        }
+      ]
+    },
+    "ukb_topmed": {
+      "n_traits": 1419,
+      "af": 0.083,
+      "min_p": 0.0012,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.0012,
+          "beta": -0.14,
+          "se": 0.043,
+          "cases": 3802,
+          "code": "626.14",
+          "str": "Irregular menstrual bleeding"
+        },
+        {
+          "p": 0.003,
+          "beta": 0.33,
+          "se": 0.11,
+          "cases": 361,
+          "code": "686.4",
+          "str": "Pyogenic granuloma"
+        },
+        {
+          "p": 0.0049,
+          "beta": 0.52,
+          "se": 0.19,
+          "cases": 144,
+          "code": "448",
+          "str": "Disease of capillaries"
+        },
+        {
+          "p": 0.0055,
+          "beta": 0.52,
+          "se": 0.19,
+          "cases": 142,
+          "code": "252.2",
+          "str": "Hypoparathyroidism"
+        },
+        {
+          "p": 0.0058,
+          "beta": 0.18,
+          "se": 0.066,
+          "cases": 1053,
+          "code": "476",
+          "str": "Allergic rhinitis"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.0012,
+          "beta": -0.14,
+          "cases": 3802,
+          "code": "626.14",
+          "str": "Irregular menstrual bleeding"
+        },
+        {
+          "p": 0.0091,
+          "beta": -0.44,
+          "cases": 238,
+          "code": "256",
+          "str": "Ovarian dysfunction"
+        },
+        {
+          "p": 0.019,
+          "beta": -0.055,
+          "cases": 14224,
+          "code": "626.1",
+          "str": "Irregular menstrual cycle/bleeding"
+        }
+      ]
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "T137K": {
+    "name": "T137K",
+    "rsid": "rs9887031",
+    "pos": 44284697,
+    "ref": "C",
+    "alt": "A",
+    "aa": 137,
+    "domain": "N-term",
+    "fg12": {
+      "n_traits": 143,
+      "af": 0.00161074,
+      "min_p": 0.00010757466442700949,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.00010757466442700949,
+          "beta": 0.946095,
+          "se": 0.24429,
+          "cases": 1307,
+          "code": "THROMBOCYTAEMIA",
+          "str": "Essential (haemorrhagic) thrombocythaemia"
+        },
+        {
+          "p": 0.00028019475408763104,
+          "beta": 0.615039,
+          "se": 0.169294,
+          "cases": 11333,
+          "code": "O15_DELIV_FORCEP_VAC",
+          "str": "Single delivery by forceps and vacuum extractor"
+        },
+        {
+          "p": 0.0002994332333867267,
+          "beta": 1.06109,
+          "se": 0.29346,
+          "cases": 691,
+          "code": "K11_DISOESINOTH",
+          "str": "Disorders of oesophagus in diseases classified elsewhere"
+        },
+        {
+          "p": 0.0016378721562979365,
+          "beta": 1.94196,
+          "se": 0.616674,
+          "cases": 76,
+          "code": "F5_SLEEPTERRORS",
+          "str": "Sleep terrors [night terrors]"
+        },
+        {
+          "p": 0.001842128832216948,
+          "beta": -0.388073,
+          "se": 0.124599,
+          "cases": 22972,
+          "code": "K11_OTHFUNC",
+          "str": "Other functional intestinal disorders"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.010513322820519923,
+          "beta": 1.87155,
+          "cases": 655,
+          "code": "E4_OVARFAIL",
+          "str": "Primary ovarian failure"
+        },
+        {
+          "p": 0.04665411977592289,
+          "beta": -0.62163,
+          "cases": 3491,
+          "code": "O15_GESTAT_OEDEM_PREINUR",
+          "str": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension"
+        }
+      ]
+    },
+    "ukb_topmed": {
+      "n_traits": 1419,
+      "af": 0.00025,
+      "min_p": 0.0027,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.0027,
+          "beta": 29.0,
+          "se": 9.7,
+          "cases": 105,
+          "code": "145.3",
+          "str": "Cancer of major salivary glands"
+        },
+        {
+          "p": 0.0052,
+          "beta": 21.0,
+          "se": 7.5,
+          "cases": 207,
+          "code": "613.9",
+          "str": "Breast disorder NOS"
+        },
+        {
+          "p": 0.0063,
+          "beta": 35.0,
+          "se": 13.0,
+          "cases": 66,
+          "code": "189.12",
+          "str": "Malignant neoplasm of renal pelvis"
+        },
+        {
+          "p": 0.0068,
+          "beta": 3.9,
+          "se": 1.4,
+          "cases": 2263,
+          "code": "661",
+          "str": "Fetal distress and abnormal forces of labor"
+        },
+        {
+          "p": 0.0084,
+          "beta": 12.0,
+          "se": 4.4,
+          "cases": 309,
+          "code": "383",
+          "str": "Otosclerosis"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.033,
+          "beta": 3.0,
+          "cases": 2345,
+          "code": "636",
+          "str": "Early or threatened labor; hemorrhage in early pregnancy"
+        },
+        {
+          "p": 0.034,
+          "beta": 8.2,
+          "cases": 274,
+          "code": "647.1",
+          "str": "Infections of genitourinary tract during pregnancy"
+        },
+        {
+          "p": 0.071,
+          "beta": 2.0,
+          "cases": 910,
+          "code": "601.12",
+          "str": "Chronic prostatitis"
+        }
+      ]
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "V318A": {
+    "name": "V318A",
+    "rsid": "rs9887281",
+    "pos": 44285240,
+    "ref": "T",
+    "alt": "C",
+    "aa": 318,
+    "domain": "N-term",
+    "fg12": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "ukb_topmed": {
+      "n_traits": 1419,
+      "af": 0.00017,
+      "min_p": 0.0013,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.0013,
+          "beta": 47.0,
+          "se": 15.0,
+          "cases": 105,
+          "code": "145.3",
+          "str": "Cancer of major salivary glands"
+        },
+        {
+          "p": 0.0016,
+          "beta": 5.3,
+          "se": 1.7,
+          "cases": 2164,
+          "code": "153.3",
+          "str": "Malignant neoplasm of rectum, rectosigmoid junction, and anus"
+        },
+        {
+          "p": 0.0028,
+          "beta": 66.0,
+          "se": 22.0,
+          "cases": 66,
+          "code": "189.12",
+          "str": "Malignant neoplasm of renal pelvis"
+        },
+        {
+          "p": 0.004,
+          "beta": 18.0,
+          "se": 6.3,
+          "cases": 309,
+          "code": "383",
+          "str": "Otosclerosis"
+        },
+        {
+          "p": 0.0043,
+          "beta": 23.0,
+          "se": 8.0,
+          "cases": 209,
+          "code": "279.1",
+          "str": "Immunity deficiency"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.025,
+          "beta": 11.0,
+          "cases": 274,
+          "code": "647.1",
+          "str": "Infections of genitourinary tract during pregnancy"
+        },
+        {
+          "p": 0.2,
+          "beta": 1.8,
+          "cases": 2226,
+          "code": "646",
+          "str": "Other complications of pregnancy NEC"
+        },
+        {
+          "p": 0.25,
+          "beta": 2.5,
+          "cases": 1081,
+          "code": "636.3",
+          "str": "Hemorrhage in early pregnancy"
+        }
+      ]
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "L166I": {
+    "name": "L166I",
+    "rsid": "rs61737263",
+    "pos": 44284783,
+    "ref": "C",
+    "alt": "A",
+    "aa": 166,
+    "domain": "N-term",
+    "fg12": {
+      "n_traits": 96,
+      "af": 0.0237171,
+      "min_p": 0.00037686863962432457,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.00037686863962432457,
+          "beta": 0.162255,
+          "se": 0.0456314,
+          "cases": 5826,
+          "code": "G6_ULLNLE",
+          "str": "Lesion of ulnar nerve"
+        },
+        {
+          "p": 0.0005292245715600727,
+          "beta": -0.0538414,
+          "se": 0.0155363,
+          "cases": 101454,
+          "code": "M13_ARTHROSIS",
+          "str": "Arthrosis"
+        },
+        {
+          "p": 0.0016780697168292625,
+          "beta": 0.190264,
+          "se": 0.0605555,
+          "cases": 3063,
+          "code": "AB1_TUBERCULOSIS",
+          "str": "Tuberculosis, wide"
+        },
+        {
+          "p": 0.0017805328884782567,
+          "beta": 0.214051,
+          "se": 0.0685054,
+          "cases": 2226,
+          "code": "TBC_RESP",
+          "str": "Respiratory tuberculosis"
+        },
+        {
+          "p": 0.0017984153469564966,
+          "beta": -0.0743041,
+          "se": 0.0238028,
+          "cases": 38467,
+          "code": "I9_VARICVE",
+          "str": "Varicose veins"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.02271276461017812,
+          "beta": -0.154886,
+          "cases": 4810,
+          "code": "E4_PCOS_BROAD",
+          "str": "Polycystic ovarian syndrome, broad definition"
+        },
+        {
+          "p": 0.042078475793156316,
+          "beta": 0.0986197,
+          "cases": 9628,
+          "code": "O15_PREG_MATERN_CARE",
+          "str": "Maternal care for other conditions predominantly related to pregnancy"
+        },
+        {
+          "p": 0.04574988429084086,
+          "beta": -0.159235,
+          "cases": 3617,
+          "code": "N14_FIANOV",
+          "str": "Female infertility, associated with anovulation"
+        }
+      ]
+    },
+    "ukb_topmed": {
+      "n_traits": 1419,
+      "af": 0.019,
+      "min_p": 0.0037,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.0037,
+          "beta": 0.68,
+          "se": 0.23,
+          "cases": 456,
+          "code": "242.1",
+          "str": "Graves' disease"
+        },
+        {
+          "p": 0.0039,
+          "beta": 0.72,
+          "se": 0.25,
+          "cases": 341,
+          "code": "349",
+          "str": "Other and unspecified disorders of the nervous system"
+        },
+        {
+          "p": 0.0042,
+          "beta": 0.27,
+          "se": 0.094,
+          "cases": 2377,
+          "code": "695",
+          "str": "Erythematous conditions"
+        },
+        {
+          "p": 0.005,
+          "beta": 0.71,
+          "se": 0.25,
+          "cases": 308,
+          "code": "695.3",
+          "str": "Rosacea"
+        },
+        {
+          "p": 0.0074,
+          "beta": 0.3,
+          "se": 0.11,
+          "cases": 1775,
+          "code": "733",
+          "str": "Other disorders of bone and cartilage"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.028,
+          "beta": -1.1,
+          "cases": 113,
+          "code": "649",
+          "str": "Other conditions or status of the mother complicating pregnancy, childbirth, or the puerperium"
+        },
+        {
+          "p": 0.03,
+          "beta": -0.32,
+          "cases": 1363,
+          "code": "626.8",
+          "str": "Infertility, female"
+        },
+        {
+          "p": 0.054,
+          "beta": 0.59,
+          "cases": 152,
+          "code": "257.1",
+          "str": "Testicular hypofunction"
+        }
+      ]
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "P184L": {
+    "name": "P184L",
+    "rsid": "rs182596134",
+    "pos": 44284838,
+    "ref": "C",
+    "alt": "T",
+    "aa": 184,
+    "domain": "N-term",
+    "fg12": {
+      "n_traits": 141,
+      "af": 0.0219645,
+      "min_p": 0.00039377668630763884,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.00039377668630763884,
+          "beta": 0.337141,
+          "se": 0.0951241,
+          "cases": 1186,
+          "code": "N14_DISIMPAIRRENTUB",
+          "str": "Disorders resulting from impaired renal tubular function"
+        },
+        {
+          "p": 0.00045446453720950894,
+          "beta": -0.278377,
+          "se": 0.0793944,
+          "cases": 4378,
+          "code": "O15_LABOUR_ABNORM_FORCES",
+          "str": "Abnormalities of forces of labour"
+        },
+        {
+          "p": 0.0006003990549825927,
+          "beta": 0.0541028,
+          "se": 0.0157668,
+          "cases": 145409,
+          "code": "EVER_SMOKER",
+          "str": "Ever smoker"
+        },
+        {
+          "p": 0.0008122131189875943,
+          "beta": 0.0663944,
+          "se": 0.0198275,
+          "cases": 56552,
+          "code": "KRA_PSY_ANXIETY_EXMORE",
+          "str": "Anxiety disorders (more control exclusions)"
+        },
+        {
+          "p": 0.0009444304913072614,
+          "beta": 0.346765,
+          "se": 0.104871,
+          "cases": 1163,
+          "code": "AB1_GONOCOCCAL",
+          "str": "Gonococcal infection"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.04099019647592738,
+          "beta": -0.367017,
+          "cases": 743,
+          "code": "O15_MATERN_INFECT_ELSEWHERE",
+          "str": "Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and  the puerperium"
+        },
+        {
+          "p": 0.048885493077424014,
+          "beta": -0.0685462,
+          "cases": 20405,
+          "code": "O15_HYPTENSPREG",
+          "str": "Pregnancy hypertension"
+        }
+      ]
+    },
+    "ukb_topmed": {
+      "n_traits": 1419,
+      "af": 0.016,
+      "min_p": 3e-05,
+      "n_lt_1e4": 1,
+      "top5": [
+        {
+          "p": 3e-05,
+          "beta": 2.5,
+          "se": 0.6,
+          "cases": 104,
+          "code": "250.21",
+          "str": "Type 2 diabetes with ketoacidosis"
+        },
+        {
+          "p": 0.00067,
+          "beta": -0.41,
+          "se": 0.12,
+          "cases": 1679,
+          "code": "523",
+          "str": "Gingival and periodontal diseases"
+        },
+        {
+          "p": 0.0012,
+          "beta": -0.35,
+          "se": 0.11,
+          "cases": 2205,
+          "code": "375",
+          "str": "Disorders of lacrimal system"
+        },
+        {
+          "p": 0.0016,
+          "beta": -0.46,
+          "se": 0.14,
+          "cases": 1163,
+          "code": "523.3",
+          "str": "Periodontitis (acute or chronic)"
+        },
+        {
+          "p": 0.003,
+          "beta": 0.32,
+          "se": 0.11,
+          "cases": 2865,
+          "code": "619.3",
+          "str": "Noninflammatory disorders of cervix"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.024,
+          "beta": 0.83,
+          "cases": 238,
+          "code": "256",
+          "str": "Ovarian dysfunction"
+        },
+        {
+          "p": 0.091,
+          "beta": -0.1,
+          "cases": 9788,
+          "code": "626.12",
+          "str": "Excessive or frequent menstruation"
+        },
+        {
+          "p": 0.13,
+          "beta": -0.13,
+          "cases": 2152,
+          "code": "603",
+          "str": "Other disorders of testis"
+        }
+      ]
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "N415S": {
+    "name": "N415S",
+    "rsid": "rs184503540",
+    "pos": 44285531,
+    "ref": "A",
+    "alt": "G",
+    "aa": 415,
+    "domain": "Nuclease",
+    "fg12": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "ukb_topmed": {
+      "error": "'NoneType' object has no attribute 'get'"
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "R643Q": {
+    "name": "R643Q",
+    "rsid": "rs782192363",
+    "pos": 44286215,
+    "ref": "G",
+    "alt": "A",
+    "aa": 643,
+    "domain": "Nuclease",
+    "fg12": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "ukb_topmed": {
+      "n_traits": 1058,
+      "af": 5.1e-05,
+      "min_p": 0.002,
+      "n_lt_1e4": 0,
+      "top5": [
+        {
+          "p": 0.002,
+          "beta": 33.0,
+          "se": 11.0,
+          "cases": 614,
+          "code": "441",
+          "str": "Vascular insufficiency of intestine"
+        },
+        {
+          "p": 0.003,
+          "beta": 29.0,
+          "se": 9.9,
+          "cases": 568,
+          "code": "151",
+          "str": "Cancer of stomach"
+        },
+        {
+          "p": 0.0035,
+          "beta": 23.0,
+          "se": 8.0,
+          "cases": 656,
+          "code": "501",
+          "str": "Pneumonitis due to inhalation of food or vomitus"
+        },
+        {
+          "p": 0.0056,
+          "beta": 18.0,
+          "se": 6.6,
+          "cases": 759,
+          "code": "150",
+          "str": "Cancer of esophagus"
+        },
+        {
+          "p": 0.0069,
+          "beta": 13.0,
+          "se": 5.0,
+          "cases": 1444,
+          "code": "1005",
+          "str": "Other symptoms"
+        }
+      ],
+      "repro_top3": [
+        {
+          "p": 0.11,
+          "beta": 1.8,
+          "cases": 5993,
+          "code": "185",
+          "str": "Cancer of prostate"
+        },
+        {
+          "p": 0.69,
+          "beta": -0.76,
+          "cases": 2082,
+          "code": "601",
+          "str": "Inflammatory diseases of prostate"
+        },
+        {
+          "p": 0.73,
+          "beta": -0.76,
+          "cases": 1565,
+          "code": "601.1",
+          "str": "Prostatitis"
+        }
+      ]
+    },
+    "gwas_cat": {
+      "n": 0,
+      "sample": []
+    }
+  },
+  "gwas_cat_locus_50kb": 20
+}

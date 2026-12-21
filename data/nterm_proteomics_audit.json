@@ -1,0 +1,3045 @@
+{
+  "date_audited_utc": "2026-12-20",
+  "search_engine": "Sage v0.14.6 / v0.14.7 with protein N-terminal acetylation ([+42.010565]) and explicit initiator-Met-cleaved FASTA entries (20,662 UniProt reviewed human proteins + TATDN2P1 M1 652aa / M23 630aa / upstream-ext 664aa + 92 chr13 TATDN2P3 6-frame ORFs >=30aa)",
+  "totals_unique_raw_files_and_spectra": {
+    "n_datasets_protease_arms": 5,
+    "n_sage_runs_enzymatic_plus_semi": 10,
+    "total_ms_fractions_searched": 158,
+    "total_failed_fractions": 0,
+    "total_ms2_spectra_searched": 7705099,
+    "total_pos_ctrl_prot_nterm_ac_psms_enzymatic_q01": 31038,
+    "total_pos_ctrl_prot_nterm_ac_psms_semi_q01": 26818
+  },
+  "key_findings": {
+    "m1_nterm_acetylated_peptide_detected": {
+      "peptide": "[+42.010567]-ASLEEGIYSLK",
+      "aa_range": "2-12 (M1 initiator Met cleaved by MetAP + A2 acetylated by NatA)",
+      "grch38_chrX_1based": [
+        44284291,
+        44284323
+      ],
+      "dataset_file_scan": "PXD009737 Trypsin12.mzML scan=45740 (z=2, pmz=626.32801, +1.63 ppm)",
+      "enzymatic_qvalues": {
+        "spectrum_q": 6.9594507e-06,
+        "peptide_q": 2.361638e-05
+      },
+      "semi_enzymatic_qvalues": {
+        "spectrum_q": 9.097002e-06,
+        "peptide_q": 3.7073984e-05
+      },
+      "ms2_validation": {
+        "dataset": "PXD009737",
+        "file": "Trypsin12.mzML",
+        "scan": "scan=45740",
+        "peptide": "[+42.010567]-ASLEEGIYSLK",
+        "unimod_peptide": "[UNIMOD:1]-ASLEEGIYSLK",
+        "aa_start": 2,
+        "aa_end": 12,
+        "grch38_chrX_1based": [
+          44284291,
+          44284323
+        ],
+        "charge": 2,
+        "precursor_mz_obs": 626.32801,
+        "precursor_mz_calc": 626.32699,
+        "precursor_ppm_error": 1.63,
+        "sage_spectrum_q": 6.9594507e-06,
+        "sage_peptide_q": 2.361638e-05,
+        "sage_matched_peaks": 14,
+        "sage_hyperscore": 47.978,
+        "full_by_matched_ions": 17,
+        "b_ions_with_acetyl": [
+          "b1+1",
+          "b2+1",
+          "b3+1",
+          "b4+1",
+          "b5+1",
+          "b6+1"
+        ],
+        "y_ions": [
+          "y1+1",
+          "y2+1",
+          "y3+1",
+          "y4+1",
+          "y5+1",
+          "y6+1",
+          "y7+1",
+          "y7+2",
+          "y8+1",
+          "y9+1",
+          "y10+1"
+        ],
+        "tic_explained_by_ions": 0.241,
+        "top10_peaks_matched_by_ions": "6/10 (plus #7 b3-H2O 296.161 and #9 a3-H2O 268.166)",
+        "koina_AlphaPeptDeep_ms2_generic_QE": {
+          "best_nce": 28,
+          "cos": 0.994,
+          "sa": 0.9302,
+          "n_matched": 17,
+          "top10_obs": "10/10",
+          "by_nce": {
+            "25": [
+              0.99,
+              0.9098
+            ],
+            "28": [
+              0.994,
+              0.9302
+            ],
+            "30": [
+              0.9931,
+              0.9253
+            ],
+            "32": [
+              0.9931,
+              0.9251
+            ]
+          }
+        },
+        "koina_ms2pip_HCD2021": {
+          "cos": 0.9692,
+          "sa": 0.8416,
+          "n_matched": 16,
+          "top10_obs": "10/10"
+        },
+        "carbamylation_control_comparison": "Carbamyl (+43.0058) loses b1, b2, b3, b5 (including #10 peak b3+1 and #12 peak b2+1) and drops TIC explained from 24.1% to 19.2%",
+        "paralog_specificity": {
+          "nonIL_diffs_vs_TATDN2": 3,
+          "nonIL_diffs_vs_TATDN2P2_chr6": 5,
+          "nonIL_diffs_vs_TATDN2P3_chr13": 0,
+          "exact_IL_matches_in_UniProt_20662": 0,
+          "attribution_caveat": "ASLEEGIYSLK (aa 2-12) is sequence-identical between TATDN2P1 (chrX, 652 aa ORF) and the truncated 45-aa N-terminal ORF of TATDN2P3 (chr13, premature stop at codon 46). However, in PXD009737 TATDN2P1 is supported by 18+ unique downstream peptides including Glu-C TEEPNKFQSRKGRPQDSGSSLSLSVLQE (aa 37-64, spanning across the TATDN2P3 codon-46 stop), whereas TATDN2P3_fwd_f0_44 has 0 unique peptides."
+        }
+      }
+    },
+    "upstream_boundary_extended_to_aa37_gluc": {
+      "peptide": "TEEPNKFQSRKGRPQDSGSSLSLSVLQE",
+      "aa_range": "37-64 (pushes endogenous MS/MS evidence 11 aa upstream from aa 48 to aa 37; spans directly across chr13 TATDN2P3 premature stop at codon 46)",
+      "grch38_chrX_1based": [
+        44284396,
+        44284479
+      ],
+      "dataset_file_scans": "PXD009737 GluC16.mzML scan=24285 (z=3, spec_q=8.27e-5, pep_q=4.17e-4) and scan=24230 (z=4, spec_q=1.77e-3, pep_q=4.17e-4)",
+      "nonIL_diffs_vs_TATDN2_HUMAN": "18/28",
+      "exact_IL_matches_in_UniProt_20662": 0,
+      "prosit_hcd_verification": {
+        "scan=24230": {
+          "pmz": 776.900962,
+          "z": 4,
+          "n_peaks": 335,
+          "best": {
+            "nce": 30,
+            "cos": 0.9202,
+            "sa": 0.744,
+            "n_matched": 21,
+            "top10_obs": "9/10",
+            "top_matched": [
+              [
+                "b24+3",
+                873.1037,
+                1.0,
+                117163.3
+              ],
+              [
+                "y2+1",
+                276.119,
+                0.6462,
+                100410.6
+              ],
+              [
+                "b22+3",
+                806.3983,
+                0.5778,
+                111265.9
+              ],
+              [
+                "y1+1",
+                148.0604,
+                0.5132,
+                47151.2
+              ],
+              [
+                "b23+3",
+                844.093,
+                0.4906,
+                33406.6
+              ],
+              [
+                "b25+3",
+                906.1265,
+                0.3741,
+                22404.6
+              ],
+              [
+                "y3+1",
+                389.2031,
+                0.2861,
+                46470.7
+              ],
+              [
+                "b2+1",
+                231.0975,
+                0.2687,
+                38854.8
+              ]
+            ]
+          },
+          "by_nce": [
+            [
+              25,
+              0.8091,
+              0.6,
+              21,
+              "9/10"
+            ],
+            [
+              28,
+              0.8901,
+              0.6987,
+              21,
+              "9/10"
+            ],
+            [
+              30,
+              0.9202,
+              0.744,
+              21,
+              "9/10"
+            ],
+            [
+              32,
+              0.9144,
+              0.7347,
+              21,
+              "9/10"
+            ],
+            [
+              35,
+              0.8101,
+              0.6012,
+              21,
+              "9/10"
+            ]
+          ]
+        },
+        "scan=24285": {
+          "pmz": 1035.530533,
+          "z": 3,
+          "n_peaks": 258,
+          "best": {
+            "nce": 28,
+            "cos": 0.8224,
+            "sa": 0.6148,
+            "n_matched": 25,
+            "top10_obs": "10/10",
+            "top_matched": [
+              [
+                "b24+3",
+                873.1037,
+                1.0,
+                41669.1
+              ],
+              [
+                "y2+1",
+                276.119,
+                0.9253,
+                55579.1
+              ],
+              [
+                "b25+2",
+                1358.686,
+                0.8363,
+                67100.1
+              ],
+              [
+                "y3+1",
+                389.2031,
+                0.731,
+                32770.5
+              ],
+              [
+                "b25+3",
+                906.1265,
+                0.7113,
+                18042.5
+              ],
+              [
+                "b23+3",
+                844.093,
+                0.6213,
+                13585.1
+              ],
+              [
+                "b26+3",
+                943.8212,
+                0.6019,
+                23966.0
+              ],
+              [
+                "b24+2",
+                1309.1519,
+                0.5605,
+                23043.3
+              ]
+            ]
+          },
+          "by_nce": [
+            [
+              25,
+              0.8047,
+              0.5953,
+              25,
+              "10/10"
+            ],
+            [
+              28,
+              0.8224,
+              0.6148,
+              25,
+              "10/10"
+            ],
+            [
+              30,
+              0.7866,
+              0.5763,
+              25,
+              "10/10"
+            ],
+            [
+              32,
+              0.7238,
+              0.5152,
+              25,
+              "9/10"
+            ],
+            [
+              35,
+              0.602,
+              0.4113,
+              25,
+              "9/10"
+            ]
+          ]
+        }
+      }
+    },
+    "m23_initiation_null": "0 passing M23 N-terminal peptides (unmodified or N-terminally acetylated, Met-retained or Met-cleaved, enzymatic or semi-enzymatic) across all 10 searches (158 fractions, 7,705,099 MS2 spectra), despite every M23 enzymatic peptide being uniquely identifying (dP3>=1, dP2=5-37) and >31,000 enzymatic / >26,800 semi-enzymatic positive-control protein N-term acetylated PSMs.",
+    "upstream_extension_spvhsaspvfk_refuted": {
+      "biological_impossibility": "Codon -12 (chrX:44284252) is TCC (Ser) immediately downstream of an in-frame stop codon TGA at codon -13 (chrX:44284249); not a translation initiation site.",
+      "pxd010154_N10_scan20300_prosit": {
+        "peptide": "SPVHSASPVFK",
+        "protein": "TATDN2P1_UPSTREAM_EXT_664aa",
+        "file": "01280_B02_P013164_S00_N10_R1.mzML.gz",
+        "scan": 20300,
+        "charge": 3,
+        "precursor_mz": 385.87744140625,
+        "actual_hcd_nce": 25.0,
+        "filter": "FTMS + c NSI d Full ms2 385.88@hcd25.00 [80.00-1200.00]",
+        "n_peaks": 169,
+        "full_spectrum_20ppm_matched_ions": {
+          "b2+1": [
+            185.09213,
+            3068.74,
+            0.33
+          ],
+          "b6+1": [
+            579.28693,
+            19195.66,
+            2.77
+          ],
+          "b7+1": [
+            666.32135,
+            5788.46,
+            1.18
+          ],
+          "b7+2": [
+            333.66476,
+            2492.66,
+            2.52
+          ],
+          "y1+1": [
+            147.11295,
+            33390.87,
+            0.99
+          ],
+          "y3+2": [
+            197.12891,
+            6720.83,
+            2.31
+          ],
+          "y4+1": [
+            490.30405,
+            15129.94,
+            3.37
+          ],
+          "y4+2": [
+            245.65308,
+            1693.52,
+            7.15
+          ],
+          "y5+1": [
+            577.33533,
+            18442.1,
+            1.57
+          ],
+          "y5+2": [
+            289.17065,
+            2149.82,
+            0.69
+          ]
+        },
+        "n_matched_ions": 10,
+        "explained_tic_fraction": 0.0541,
+        "top25_matched_peaks": 2,
+        "top10_matched_peaks": 0,
+        "prosit_checks": {
+          "NCE_25": {
+            "cosine_all_peaks": 0.3674,
+            "spectral_angle": 0.2395,
+            "sqrt_cosine": 0.5096,
+            "top10_predicted_ions_observed": "4/10",
+            "top5_predicted": [
+              [
+                "y10+3",
+                356.8661,
+                1.0
+              ],
+              [
+                "y4+1",
+                490.3024,
+                0.9527
+              ],
+              [
+                "y10+2",
+                534.7955,
+                0.8163
+              ],
+              [
+                "y4+2",
+                245.6548,
+                0.7214
+              ],
+              [
+                "y8+2",
+                436.7349,
+                0.7108
+              ]
+            ]
+          },
+          "NCE_28": {
+            "cosine_all_peaks": 0.4404,
+            "spectral_angle": 0.2903,
+            "sqrt_cosine": 0.5337,
+            "top10_predicted_ions_observed": "4/10",
+            "top5_predicted": [
+              [
+                "y4+1",
+                490.3024,
+                1.0
+              ],
+              [
+                "y2+1",
+                294.1812,
+                0.9278
+              ],
+              [
+                "y8+2",
+                436.7349,
+                0.8746
+              ],
+              [
+                "y4+2",
+                245.6548,
+                0.6936
+              ],
+              [
+                "y7+1",
+                735.4036,
+                0.6721
+              ]
+            ]
+          },
+          "NCE_30": {
+            "cosine_all_peaks": 0.4732,
+            "spectral_angle": 0.3138,
+            "sqrt_cosine": 0.5519,
+            "top10_predicted_ions_observed": "4/10",
+            "top5_predicted": [
+              [
+                "y2+1",
+                294.1812,
+                1.0
+              ],
+              [
+                "y4+1",
+                490.3024,
+                0.7826
+              ],
+              [
+                "y8+2",
+                436.7349,
+                0.6224
+              ],
+              [
+                "y1+1",
+                147.1128,
+                0.5699
+              ],
+              [
+                "y7+1",
+                735.4036,
+                0.5356
+              ]
+            ]
+          },
+          "NCE_33": {
+            "cosine_all_peaks": 0.4856,
+            "spectral_angle": 0.3228,
+            "sqrt_cosine": 0.5656,
+            "top10_predicted_ions_observed": "5/10",
+            "top5_predicted": [
+              [
+                "y2+1",
+                294.1812,
+                1.0
+              ],
+              [
+                "y4+1",
+                490.3024,
+                0.5916
+              ],
+              [
+                "y1+1",
+                147.1128,
+                0.5597
+              ],
+              [
+                "y7+1",
+                735.4036,
+                0.3651
+              ],
+              [
+                "y8+2",
+                436.7349,
+                0.3533
+              ]
+            ]
+          }
+        }
+      },
+      "pxd009737_Trypsin16_scan21604_prosit": {
+        "dataset": "PXD009737",
+        "file": "Trypsin16.mzML",
+        "scan": "scan=21604",
+        "charge": 3,
+        "precursor_mz_obs": 385.877736,
+        "n_peaks": 287,
+        "matched_ions": 12,
+        "tic_explained": 0.072,
+        "top10_peaks_matched": "1/10",
+        "koina_Prosit_2020_intensity_HCD_by_nce": {
+          "25": [
+            0.3327,
+            0.2159
+          ],
+          "28": [
+            0.4087,
+            0.2681
+          ],
+          "30": [
+            0.4476,
+            0.2955
+          ],
+          "32": [
+            0.462,
+            0.3057
+          ]
+        },
+        "verdict": "REFUTED_ARTIFACT (low Prosit cos 0.33-0.46, 7.2% TIC, 1/10 top-10 peaks; biologically invalid codon -12 TCC Ser after in-frame stop TGA at codon -13)"
+      }
+    },
+    "pxd006291_zhu2018_additional_peptide": {
+      "peptide": "[+229.16293]-NVEAEAK[+229.16293]EER",
+      "aa_range": "346-355",
+      "file_scan": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr14.mzML scan=6267 (z=3, spec_q=5.69e-5, pep_q=8.31e-5, 14 matched peaks, hyperscore=44.03)",
+      "note": "Unique to TATDN2P1 across 20,662 UniProt reviewed proteins + TATDN2P3; recovered alongside Zhu et al. synthetic-validated EADEDLLHILK (fr10 scan=19638).",
+      "grch38_chrX_1based": [
+        44285323,
+        44285352
+      ]
+    }
+  },
+  "per_run_results": [
+    {
+      "pride_accession": "PXD010154",
+      "study": "Wang_2019_human_testis",
+      "protease": "Trypsin",
+      "specificity": "enzymatic",
+      "n_files": 34,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 1626303,
+      "n_target_psms_q01": 345152,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 2778,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 2089,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 689,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 992,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 801,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 1,
+      "tatdn2p1_internal_psms_q01": 3,
+      "tatdn2p1_internal_unique_peptides_q01": 2,
+      "tatdn2_parent_psms_q01": 0,
+      "tatdn2p3_chr13_psms_q01": 1,
+      "best_subthreshold_m1_m23_candidate": "MNPQFTAGSEGQNETEEPNK (sq=0.2093, pq=0.4527)",
+      "notes": "Label-free, 34 fractions",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "IIVETDAPFFLPR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_E02_P013164_S00_N13_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=39864",
+          "charge": "2",
+          "sage_discriminant_score": "0.7941133",
+          "spectrum_q": "0.0000068043873",
+          "peptide_q": "0.000025604688",
+          "protein_q": "0.00011176845",
+          "matched_peaks": "15",
+          "hyperscore": "48.70438432218211",
+          "expmass": "1516.8365",
+          "calcmass": "1516.8289"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_G03_P013164_S00_N23_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=33086",
+          "charge": "2",
+          "sage_discriminant_score": "0.7817729",
+          "spectrum_q": "0.0000068043873",
+          "peptide_q": "0.000025604688",
+          "protein_q": "0.00011176845",
+          "matched_peaks": "17",
+          "hyperscore": "52.45627837978938",
+          "expmass": "1294.6788",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_G03_P013164_S00_N23_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=33040",
+          "charge": "3",
+          "sage_discriminant_score": "0.6962435",
+          "spectrum_q": "0.000012365219",
+          "peptide_q": "0.000025604688",
+          "protein_q": "0.00011176845",
+          "matched_peaks": "9",
+          "hyperscore": "31.354924272492248",
+          "expmass": "1295.6805",
+          "calcmass": "1294.6769"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_B02_P013164_S00_N10_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=20300",
+          "charge": "3",
+          "sage_discriminant_score": "0.31710973",
+          "spectrum_q": "0.0012221765",
+          "peptide_q": "0.002595266",
+          "protein_q": "0.009881235",
+          "matched_peaks": "9",
+          "hyperscore": "30.629425495435708",
+          "expmass": "1154.6106",
+          "calcmass": "1154.6084"
+        }
+      ],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_B02_P013164_S00_N10_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=20300",
+          "charge": "3",
+          "sage_discriminant_score": "0.31710973",
+          "spectrum_q": "0.0012221765",
+          "peptide_q": "0.002595266",
+          "matched_peaks": "9",
+          "hyperscore": "30.629425495435708"
+        },
+        {
+          "peptide": "MNPQFTAGSEGQNETEEPNK",
+          "proteins": "TATDN2P1_M23_START_630aa",
+          "filename": "01280_G03_P013164_S00_N23_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=25602",
+          "charge": "2",
+          "sage_discriminant_score": "-0.27010784",
+          "spectrum_q": "0.20928586",
+          "peptide_q": "0.45266056",
+          "matched_peaks": "6",
+          "hyperscore": "26.30292336847363"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P62328|TYB4_HUMAN_METCLEAVED",
+          94
+        ],
+        [
+          "sp|P62258|1433E_HUMAN",
+          77
+        ],
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          76
+        ],
+        [
+          "sp|P63313|TYB10_HUMAN_METCLEAVED",
+          59
+        ],
+        [
+          "sp|P63261|ACTG_HUMAN_METCLEAVED",
+          46
+        ],
+        [
+          "sp|P0DP23|CALM1_HUMAN_METCLEAVED",
+          43
+        ],
+        [
+          "sp|P0DP24|CALM2_HUMAN_METCLEAVED",
+          43
+        ],
+        [
+          "sp|P0DP25|CALM3_HUMAN_METCLEAVED",
+          43
+        ],
+        [
+          "sp|A6NMY6|AXA2L_HUMAN_METCLEAVED",
+          40
+        ],
+        [
+          "sp|P07355|ANXA2_HUMAN_METCLEAVED",
+          40
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD010154",
+      "study": "Wang_2019_human_testis",
+      "protease": "Trypsin",
+      "specificity": "semi_enzymatic",
+      "n_files": 34,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 1626303,
+      "n_target_psms_q01": 483982,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 2905,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 2245,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 660,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 1010,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 758,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 1,
+      "tatdn2p1_internal_psms_q01": 7,
+      "tatdn2p1_internal_unique_peptides_q01": 5,
+      "tatdn2_parent_psms_q01": 2,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "[+42.010567]-MNPQFTAGSEGQNETEEPN (sq=0.0798, pq=0.1940)",
+      "notes": "Label-free, 34 fractions",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_G03_P013164_S00_N23_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=33086",
+          "charge": "2",
+          "sage_discriminant_score": "1.1626601",
+          "spectrum_q": "0.0000045911997",
+          "peptide_q": "0.000015861984",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "17",
+          "hyperscore": "52.45627837978938",
+          "expmass": "1294.6788",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "IIVETDAPFFLPR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_E02_P013164_S00_N13_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=39864",
+          "charge": "2",
+          "sage_discriminant_score": "1.0926389",
+          "spectrum_q": "0.0000045911997",
+          "peptide_q": "0.000015861984",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "15",
+          "hyperscore": "48.70438432218211",
+          "expmass": "1516.8365",
+          "calcmass": "1516.8289"
+        },
+        {
+          "peptide": "TIWQPEQPGFIDTHC[+57.021465]HLD",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_D04_P013164_S00_N28_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=30155",
+          "charge": "3",
+          "sage_discriminant_score": "1.0741619",
+          "spectrum_q": "0.0000045911997",
+          "peptide_q": "0.000015861984",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "16",
+          "hyperscore": "48.54617076379924",
+          "expmass": "2193.0027",
+          "calcmass": "2192.995"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_G03_P013164_S00_N23_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=33040",
+          "charge": "3",
+          "sage_discriminant_score": "1.0275087",
+          "spectrum_q": "0.0000045911997",
+          "peptide_q": "0.000015861984",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "9",
+          "hyperscore": "31.354924272492248",
+          "expmass": "1295.6805",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "VYQEETLGHPY",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_D04_P013164_S00_N28_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=17158",
+          "charge": "2",
+          "sage_discriminant_score": "0.9858043",
+          "spectrum_q": "0.000011723329",
+          "peptide_q": "0.00003103048",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "11",
+          "hyperscore": "36.73449388991493",
+          "expmass": "1334.6161",
+          "calcmass": "1334.6143"
+        },
+        {
+          "peptide": "TIWQPEQPGFIDTHC[+57.021465]HLD",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_C04_P013164_S00_N27_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=31663",
+          "charge": "3",
+          "sage_discriminant_score": "0.7272815",
+          "spectrum_q": "0.0009307236",
+          "peptide_q": "0.000015861984",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "10",
+          "hyperscore": "33.884260142450785",
+          "expmass": "2194.0066",
+          "calcmass": "2192.995"
+        },
+        {
+          "peptide": "TIWQPEQPGFIDTHC[+57.021465]HLDL",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_F04_P013164_S00_N30_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=36602",
+          "charge": "3",
+          "sage_discriminant_score": "0.65744853",
+          "spectrum_q": "0.0025496904",
+          "peptide_q": "0.005961617",
+          "protein_q": "0.00009887021",
+          "matched_peaks": "10",
+          "hyperscore": "33.71408228227409",
+          "expmass": "2307.0928",
+          "calcmass": "2306.079"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_B02_P013164_S00_N10_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=20300",
+          "charge": "3",
+          "sage_discriminant_score": "0.7016214",
+          "spectrum_q": "0.0013782552",
+          "peptide_q": "0.0030614142",
+          "protein_q": "0.01680212",
+          "matched_peaks": "9",
+          "hyperscore": "30.629425495435708",
+          "expmass": "1154.6106",
+          "calcmass": "1154.6084"
+        }
+      ],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "01280_B02_P013164_S00_N10_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=20300",
+          "charge": "3",
+          "sage_discriminant_score": "0.7016214",
+          "spectrum_q": "0.0013782552",
+          "peptide_q": "0.0030614142",
+          "matched_peaks": "9",
+          "hyperscore": "30.629425495435708"
+        },
+        {
+          "peptide": "[+42.010567]-MNPQFTAGSEGQNETEEPN",
+          "proteins": "TATDN2P1_M23_START_630aa",
+          "filename": "01280_H03_P013164_S00_N24_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=2016",
+          "charge": "3",
+          "sage_discriminant_score": "0.3571678",
+          "spectrum_q": "0.07982018",
+          "peptide_q": "0.1939847",
+          "matched_peaks": "7",
+          "hyperscore": "31.08261896208737"
+        },
+        {
+          "peptide": "[+42.010567]-NPQFTAGSEGQNETEEPNKFQS",
+          "proteins": "TATDN2P1_M23_START_630aa_METCLEAVED",
+          "filename": "01280_E02_P013164_S00_N13_R1.mzML.gz",
+          "scannr": "controllerType=0 controllerNumber=1 scan=19908",
+          "charge": "2",
+          "sage_discriminant_score": "0.23404053",
+          "spectrum_q": "0.17646524",
+          "peptide_q": "0.38283682",
+          "matched_peaks": "6",
+          "hyperscore": "25.02461925338215"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P62328|TYB4_HUMAN_METCLEAVED",
+          110
+        ],
+        [
+          "sp|P14618|KPYM_HUMAN_METCLEAVED",
+          92
+        ],
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          76
+        ],
+        [
+          "sp|P62258|1433E_HUMAN",
+          75
+        ],
+        [
+          "sp|P63313|TYB10_HUMAN_METCLEAVED",
+          61
+        ],
+        [
+          "sp|P61970|NTF2_HUMAN_METCLEAVED",
+          50
+        ],
+        [
+          "sp|P63261|ACTG_HUMAN_METCLEAVED",
+          46
+        ],
+        [
+          "sp|Q15717|ELAV1_HUMAN_METCLEAVED",
+          40
+        ],
+        [
+          "sp|A6NMY6|AXA2L_HUMAN_METCLEAVED",
+          40
+        ],
+        [
+          "sp|P07355|ANXA2_HUMAN_METCLEAVED",
+          40
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD009737",
+      "study": "Wang_2019_human_testis_multiprotease",
+      "protease": "Trypsin",
+      "specificity": "enzymatic",
+      "n_files": 36,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 2112317,
+      "n_target_psms_q01": 526600,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 8514,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 6030,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 2484,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 2515,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 2281,
+      "tatdn2p1_m1_nterm_psms_q01": 1,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 9,
+      "tatdn2p1_internal_psms_q01": 12,
+      "tatdn2p1_internal_unique_peptides_q01": 7,
+      "tatdn2_parent_psms_q01": 2,
+      "tatdn2p3_chr13_psms_q01": 2,
+      "best_subthreshold_m1_m23_candidate": "none",
+      "notes": "Label-free, 36/36 fractions",
+      "m1_nterm_hits_q01": [
+        {
+          "peptide": "[+42.010567]-ASLEEGIYSLK",
+          "proteins": "TATDN2P1_M1_START_652aa_METCLEAVED",
+          "filename": "Trypsin12.mzML",
+          "scannr": "scan=45740",
+          "charge": "2",
+          "sage_discriminant_score": "2.6622846",
+          "spectrum_q": "0.0000069594507",
+          "peptide_q": "0.00002361638",
+          "protein_q": "0.000079384095",
+          "matched_peaks": "14",
+          "hyperscore": "47.97832542434806",
+          "expmass": "1250.6415",
+          "calcmass": "1250.6395"
+        }
+      ],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "GRPQDSGSSLSLSVLQEILGDDIPK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin19.mzML",
+          "scannr": "scan=60316",
+          "charge": "3",
+          "sage_discriminant_score": "3.1426654",
+          "spectrum_q": "0.0000038810235",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "23",
+          "hyperscore": "68.33239567934119",
+          "expmass": "2610.3623",
+          "calcmass": "2610.3499"
+        },
+        {
+          "peptide": "SYC[+57.021465]QYAHPGLALHTVR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin21.mzML",
+          "scannr": "scan=16215",
+          "charge": "3",
+          "sage_discriminant_score": "3.0417633",
+          "spectrum_q": "0.0000038810235",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "20",
+          "hyperscore": "66.95851382651074",
+          "expmass": "1871.9183",
+          "calcmass": "1871.9102"
+        },
+        {
+          "peptide": "IIVETDAPFFLPR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin22.mzML",
+          "scannr": "scan=48682",
+          "charge": "2",
+          "sage_discriminant_score": "2.9631677",
+          "spectrum_q": "0.0000038810235",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "17",
+          "hyperscore": "55.63512259443877",
+          "expmass": "1516.8309",
+          "calcmass": "1516.8289"
+        },
+        {
+          "peptide": "GVSLSHTLTVLR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin26.mzML",
+          "scannr": "scan=25934",
+          "charge": "2",
+          "sage_discriminant_score": "2.919065",
+          "spectrum_q": "0.0000038810235",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "19",
+          "hyperscore": "59.251724351283244",
+          "expmass": "1281.7434",
+          "calcmass": "1281.7404"
+        },
+        {
+          "peptide": "VYQEETLGHPYGGR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin10.mzML",
+          "scannr": "scan=11166",
+          "charge": "2",
+          "sage_discriminant_score": "2.7941113",
+          "spectrum_q": "0.0000038810235",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "16",
+          "hyperscore": "51.945233863846695",
+          "expmass": "1604.7648",
+          "calcmass": "1604.7583"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin8.mzML",
+          "scannr": "scan=38201",
+          "charge": "3",
+          "sage_discriminant_score": "2.6652815",
+          "spectrum_q": "0.0000069594507",
+          "peptide_q": "0.000022738433",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "14",
+          "hyperscore": "45.19562210492083",
+          "expmass": "1294.6803",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "GVSLSHTLTVLR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin26.mzML",
+          "scannr": "scan=25903",
+          "charge": "3",
+          "sage_discriminant_score": "2.6535711",
+          "spectrum_q": "0.0000069594507",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "15",
+          "hyperscore": "51.28266047430569",
+          "expmass": "1281.7477",
+          "calcmass": "1281.7404"
+        },
+        {
+          "peptide": "AVAFGEMGLDYSSK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin14.mzML",
+          "scannr": "scan=34149",
+          "charge": "2",
+          "sage_discriminant_score": "2.6242359",
+          "spectrum_q": "0.0000069594507",
+          "peptide_q": "0.000035193247",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "13",
+          "hyperscore": "46.72418477641745",
+          "expmass": "1473.6848",
+          "calcmass": "1473.6809"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin7.mzML",
+          "scannr": "scan=37916",
+          "charge": "2",
+          "sage_discriminant_score": "2.6129904",
+          "spectrum_q": "0.0000069594507",
+          "peptide_q": "0.000022738433",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "14",
+          "hyperscore": "44.91463294364736",
+          "expmass": "1294.6793",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "GVSLSHTLTVLR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin27.mzML",
+          "scannr": "scan=25881",
+          "charge": "3",
+          "sage_discriminant_score": "2.5908163",
+          "spectrum_q": "0.000013687755",
+          "peptide_q": "0.00001310235",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "14",
+          "hyperscore": "45.93027982301531",
+          "expmass": "1281.7449",
+          "calcmass": "1281.7404"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin7.mzML",
+          "scannr": "scan=37897",
+          "charge": "3",
+          "sage_discriminant_score": "2.5623226",
+          "spectrum_q": "0.000016381411",
+          "peptide_q": "0.000022738433",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "13",
+          "hyperscore": "42.87772402756106",
+          "expmass": "1294.6788",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin8.mzML",
+          "scannr": "scan=38234",
+          "charge": "2",
+          "sage_discriminant_score": "2.3995533",
+          "spectrum_q": "0.000063414685",
+          "peptide_q": "0.000022738433",
+          "protein_q": "0.000078992336",
+          "matched_peaks": "11",
+          "hyperscore": "42.26781282578963",
+          "expmass": "1295.6849",
+          "calcmass": "1294.6769"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin16.mzML",
+          "scannr": "scan=21604",
+          "charge": "3",
+          "sage_discriminant_score": "2.1734474",
+          "spectrum_q": "0.0006242835",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "11",
+          "hyperscore": "41.39184881993827",
+          "expmass": "1154.6115",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin17.mzML",
+          "scannr": "scan=22833",
+          "charge": "3",
+          "sage_discriminant_score": "2.0811942",
+          "spectrum_q": "0.0017391857",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "10",
+          "hyperscore": "37.97189826217419",
+          "expmass": "1154.6118",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin29.mzML",
+          "scannr": "scan=23595",
+          "charge": "3",
+          "sage_discriminant_score": "1.9866982",
+          "spectrum_q": "0.0047674314",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "33.513657018444015",
+          "expmass": "1154.6113",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin36.mzML",
+          "scannr": "scan=22769",
+          "charge": "3",
+          "sage_discriminant_score": "1.9766805",
+          "spectrum_q": "0.005205764",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "30.708270220652732",
+          "expmass": "1154.6097",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin16.mzML",
+          "scannr": "scan=19478",
+          "charge": "3",
+          "sage_discriminant_score": "1.9731189",
+          "spectrum_q": "0.0054212706",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "34.99075744569464",
+          "expmass": "1154.6128",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin31.mzML",
+          "scannr": "scan=23111",
+          "charge": "3",
+          "sage_discriminant_score": "1.9658307",
+          "spectrum_q": "0.0058379746",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "31.512037316763234",
+          "expmass": "1154.6111",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin18.mzML",
+          "scannr": "scan=22418",
+          "charge": "3",
+          "sage_discriminant_score": "1.9434068",
+          "spectrum_q": "0.0072838",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "34.743114454523756",
+          "expmass": "1154.6135",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin19.mzML",
+          "scannr": "scan=22376",
+          "charge": "3",
+          "sage_discriminant_score": "1.9428848",
+          "spectrum_q": "0.007311156",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "35.21745258360541",
+          "expmass": "1154.6116",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin15.mzML",
+          "scannr": "scan=22078",
+          "charge": "3",
+          "sage_discriminant_score": "1.9244403",
+          "spectrum_q": "0.008884658",
+          "peptide_q": "0.0017513322",
+          "protein_q": "0.006191128",
+          "matched_peaks": "9",
+          "hyperscore": "37.3545487509797",
+          "expmass": "1154.6118",
+          "calcmass": "1154.6084"
+        }
+      ],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "[+42.010567]-ASLEEGIYSLK",
+          "proteins": "TATDN2P1_M1_START_652aa_METCLEAVED",
+          "filename": "Trypsin12.mzML",
+          "scannr": "scan=45740",
+          "charge": "2",
+          "sage_discriminant_score": "2.6622846",
+          "spectrum_q": "0.0000069594507",
+          "peptide_q": "0.00002361638",
+          "matched_peaks": "14",
+          "hyperscore": "47.97832542434806"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin16.mzML",
+          "scannr": "scan=21604",
+          "charge": "3",
+          "sage_discriminant_score": "2.1734474",
+          "spectrum_q": "0.0006242835",
+          "peptide_q": "0.0017513322",
+          "matched_peaks": "11",
+          "hyperscore": "41.39184881993827"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin17.mzML",
+          "scannr": "scan=22833",
+          "charge": "3",
+          "sage_discriminant_score": "2.0811942",
+          "spectrum_q": "0.0017391857",
+          "peptide_q": "0.0017513322",
+          "matched_peaks": "10",
+          "hyperscore": "37.97189826217419"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin29.mzML",
+          "scannr": "scan=23595",
+          "charge": "3",
+          "sage_discriminant_score": "1.9866982",
+          "spectrum_q": "0.0047674314",
+          "peptide_q": "0.0017513322",
+          "matched_peaks": "9",
+          "hyperscore": "33.513657018444015"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin36.mzML",
+          "scannr": "scan=22769",
+          "charge": "3",
+          "sage_discriminant_score": "1.9766805",
+          "spectrum_q": "0.005205764",
+          "peptide_q": "0.0017513322",
+          "matched_peaks": "9",
+          "hyperscore": "30.708270220652732"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          218
+        ],
+        [
+          "sp|P63261|ACTG_HUMAN_METCLEAVED",
+          99
+        ],
+        [
+          "sp|P62258|1433E_HUMAN",
+          83
+        ],
+        [
+          "sp|P21980|TGM2_HUMAN_METCLEAVED",
+          79
+        ],
+        [
+          "sp|P0DP23|CALM1_HUMAN_METCLEAVED",
+          75
+        ],
+        [
+          "sp|P0DP24|CALM2_HUMAN_METCLEAVED",
+          75
+        ],
+        [
+          "sp|P0DP25|CALM3_HUMAN_METCLEAVED",
+          75
+        ],
+        [
+          "sp|P07737|PROF1_HUMAN_METCLEAVED",
+          75
+        ],
+        [
+          "sp|P06454|PTMA_HUMAN_METCLEAVED",
+          66
+        ],
+        [
+          "sp|P62328|TYB4_HUMAN_METCLEAVED",
+          61
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD009737",
+      "study": "Wang_2019_human_testis_multiprotease",
+      "protease": "Trypsin",
+      "specificity": "semi_enzymatic",
+      "n_files": 36,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 2112317,
+      "n_target_psms_q01": 602093,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 8505,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 6107,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 2398,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 2676,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 2079,
+      "tatdn2p1_m1_nterm_psms_q01": 1,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 2,
+      "tatdn2p1_internal_psms_q01": 12,
+      "tatdn2p1_internal_unique_peptides_q01": 7,
+      "tatdn2_parent_psms_q01": 2,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "none",
+      "notes": "Label-free, 36/36 fractions",
+      "m1_nterm_hits_q01": [
+        {
+          "peptide": "[+42.010567]-ASLEEGIYSLK",
+          "proteins": "TATDN2P1_M1_START_652aa_METCLEAVED",
+          "filename": "Trypsin12.mzML",
+          "scannr": "scan=45740",
+          "charge": "2",
+          "sage_discriminant_score": "2.681558",
+          "spectrum_q": "0.000009097002",
+          "peptide_q": "0.000037073984",
+          "protein_q": "0.0000871382",
+          "matched_peaks": "14",
+          "hyperscore": "47.97832542434806",
+          "expmass": "1250.6415",
+          "calcmass": "1250.6395"
+        }
+      ],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "GRPQDSGSSLSLSVLQEILGDDIPK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin19.mzML",
+          "scannr": "scan=60316",
+          "charge": "3",
+          "sage_discriminant_score": "3.126528",
+          "spectrum_q": "0.0000035036455",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "23",
+          "hyperscore": "68.33239567934119",
+          "expmass": "2610.3623",
+          "calcmass": "2610.3499"
+        },
+        {
+          "peptide": "SYC[+57.021465]QYAHPGLALHTVR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin21.mzML",
+          "scannr": "scan=16215",
+          "charge": "3",
+          "sage_discriminant_score": "3.0578108",
+          "spectrum_q": "0.0000035036455",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "20",
+          "hyperscore": "66.95851382651074",
+          "expmass": "1871.9183",
+          "calcmass": "1871.9102"
+        },
+        {
+          "peptide": "GVSLSHTLTVLR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin26.mzML",
+          "scannr": "scan=25934",
+          "charge": "2",
+          "sage_discriminant_score": "2.9506967",
+          "spectrum_q": "0.0000035036455",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "19",
+          "hyperscore": "59.251724351283244",
+          "expmass": "1281.7434",
+          "calcmass": "1281.7404"
+        },
+        {
+          "peptide": "IIVETDAPFFLPR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin22.mzML",
+          "scannr": "scan=48682",
+          "charge": "2",
+          "sage_discriminant_score": "2.9496303",
+          "spectrum_q": "0.0000035036455",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "17",
+          "hyperscore": "55.63512259443877",
+          "expmass": "1516.8309",
+          "calcmass": "1516.8289"
+        },
+        {
+          "peptide": "VYQEETLGHPYGGR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin10.mzML",
+          "scannr": "scan=11166",
+          "charge": "2",
+          "sage_discriminant_score": "2.818957",
+          "spectrum_q": "0.0000035036455",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "16",
+          "hyperscore": "51.945233863846695",
+          "expmass": "1604.7648",
+          "calcmass": "1604.7583"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin8.mzML",
+          "scannr": "scan=38201",
+          "charge": "3",
+          "sage_discriminant_score": "2.6773047",
+          "spectrum_q": "0.000009097002",
+          "peptide_q": "0.000039109484",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "14",
+          "hyperscore": "45.19562210492083",
+          "expmass": "1294.6803",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "GVSLSHTLTVLR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin26.mzML",
+          "scannr": "scan=25903",
+          "charge": "3",
+          "sage_discriminant_score": "2.6655142",
+          "spectrum_q": "0.000009097002",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "15",
+          "hyperscore": "51.28266047430569",
+          "expmass": "1281.7477",
+          "calcmass": "1281.7404"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin7.mzML",
+          "scannr": "scan=37916",
+          "charge": "2",
+          "sage_discriminant_score": "2.643782",
+          "spectrum_q": "0.000009097002",
+          "peptide_q": "0.000039109484",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "14",
+          "hyperscore": "44.91463294364736",
+          "expmass": "1294.6793",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "AVAFGEMGLDYSSK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin14.mzML",
+          "scannr": "scan=34149",
+          "charge": "2",
+          "sage_discriminant_score": "2.6319256",
+          "spectrum_q": "0.000009097002",
+          "peptide_q": "0.0000601966",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "13",
+          "hyperscore": "46.72418477641745",
+          "expmass": "1473.6848",
+          "calcmass": "1473.6809"
+        },
+        {
+          "peptide": "GVSLSHTLTVLR",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin27.mzML",
+          "scannr": "scan=25881",
+          "charge": "3",
+          "sage_discriminant_score": "2.5919917",
+          "spectrum_q": "0.00002599158",
+          "peptide_q": "0.000010702487",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "14",
+          "hyperscore": "45.93027982301531",
+          "expmass": "1281.7449",
+          "calcmass": "1281.7404"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin7.mzML",
+          "scannr": "scan=37897",
+          "charge": "3",
+          "sage_discriminant_score": "2.5877154",
+          "spectrum_q": "0.000028744471",
+          "peptide_q": "0.000039109484",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "13",
+          "hyperscore": "42.87772402756106",
+          "expmass": "1294.6788",
+          "calcmass": "1294.6769"
+        },
+        {
+          "peptide": "EADEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin8.mzML",
+          "scannr": "scan=38234",
+          "charge": "2",
+          "sage_discriminant_score": "2.406077",
+          "spectrum_q": "0.00029126302",
+          "peptide_q": "0.000039109484",
+          "protein_q": "0.000079454105",
+          "matched_peaks": "11",
+          "hyperscore": "42.26781282578963",
+          "expmass": "1295.6849",
+          "calcmass": "1294.6769"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin16.mzML",
+          "scannr": "scan=21604",
+          "charge": "3",
+          "sage_discriminant_score": "2.1801093",
+          "spectrum_q": "0.0032744866",
+          "peptide_q": "0.007995259",
+          "protein_q": "0.041555945",
+          "matched_peaks": "11",
+          "hyperscore": "41.39184881993827",
+          "expmass": "1154.6115",
+          "calcmass": "1154.6084"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin17.mzML",
+          "scannr": "scan=22833",
+          "charge": "3",
+          "sage_discriminant_score": "2.0812984",
+          "spectrum_q": "0.008788137",
+          "peptide_q": "0.007995259",
+          "protein_q": "0.041555945",
+          "matched_peaks": "10",
+          "hyperscore": "37.97189826217419",
+          "expmass": "1154.6118",
+          "calcmass": "1154.6084"
+        }
+      ],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "[+42.010567]-ASLEEGIYSLK",
+          "proteins": "TATDN2P1_M1_START_652aa_METCLEAVED",
+          "filename": "Trypsin12.mzML",
+          "scannr": "scan=45740",
+          "charge": "2",
+          "sage_discriminant_score": "2.681558",
+          "spectrum_q": "0.000009097002",
+          "peptide_q": "0.000037073984",
+          "matched_peaks": "14",
+          "hyperscore": "47.97832542434806"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin16.mzML",
+          "scannr": "scan=21604",
+          "charge": "3",
+          "sage_discriminant_score": "2.1801093",
+          "spectrum_q": "0.0032744866",
+          "peptide_q": "0.007995259",
+          "matched_peaks": "11",
+          "hyperscore": "41.39184881993827"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin17.mzML",
+          "scannr": "scan=22833",
+          "charge": "3",
+          "sage_discriminant_score": "2.0812984",
+          "spectrum_q": "0.008788137",
+          "peptide_q": "0.007995259",
+          "matched_peaks": "10",
+          "hyperscore": "37.97189826217419"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin36.mzML",
+          "scannr": "scan=22769",
+          "charge": "3",
+          "sage_discriminant_score": "2.0027802",
+          "spectrum_q": "0.01877676",
+          "peptide_q": "0.007995259",
+          "matched_peaks": "9",
+          "hyperscore": "30.708270220652732"
+        },
+        {
+          "peptide": "SPVHSASPVFK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "Trypsin16.mzML",
+          "scannr": "scan=19478",
+          "charge": "3",
+          "sage_discriminant_score": "1.9714729",
+          "spectrum_q": "0.024406828",
+          "peptide_q": "0.007995259",
+          "matched_peaks": "9",
+          "hyperscore": "34.99075744569464"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          278
+        ],
+        [
+          "sp|P63261|ACTG_HUMAN_METCLEAVED",
+          126
+        ],
+        [
+          "sp|P14618|KPYM_HUMAN_METCLEAVED",
+          124
+        ],
+        [
+          "sp|P07737|PROF1_HUMAN_METCLEAVED",
+          78
+        ],
+        [
+          "sp|P0DP23|CALM1_HUMAN_METCLEAVED",
+          73
+        ],
+        [
+          "sp|P0DP24|CALM2_HUMAN_METCLEAVED",
+          73
+        ],
+        [
+          "sp|P0DP25|CALM3_HUMAN_METCLEAVED",
+          73
+        ],
+        [
+          "sp|P62258|1433E_HUMAN",
+          73
+        ],
+        [
+          "sp|P21980|TGM2_HUMAN_METCLEAVED",
+          69
+        ],
+        [
+          "sp|P06454|PTMA_HUMAN_METCLEAVED",
+          65
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD009737",
+      "study": "Wang_2019_human_testis_multiprotease",
+      "protease": "LysC",
+      "specificity": "enzymatic",
+      "n_files": 36,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 1722139,
+      "n_target_psms_q01": 421436,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 9012,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 6287,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 2725,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 2532,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 1983,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 0,
+      "tatdn2p1_internal_psms_q01": 14,
+      "tatdn2p1_internal_unique_peptides_q01": 10,
+      "tatdn2_parent_psms_q01": 0,
+      "tatdn2p3_chr13_psms_q01": 2,
+      "best_subthreshold_m1_m23_candidate": "none",
+      "notes": "Label-free, 36/36 fractions",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "GRPQDSGSSLSLSVLQEILGDDIPK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC21.mzML",
+          "scannr": "scan=54329",
+          "charge": "3",
+          "sage_discriminant_score": "3.3833807",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018297123",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "28",
+          "hyperscore": "78.2875461704917",
+          "expmass": "2610.3687",
+          "calcmass": "2610.3499"
+        },
+        {
+          "peptide": "GRPQDSGSSLSLSVLQEILGDDIPK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC22.mzML",
+          "scannr": "scan=55754",
+          "charge": "3",
+          "sage_discriminant_score": "3.3657649",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018297123",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "28",
+          "hyperscore": "79.06659433066244",
+          "expmass": "2610.3496",
+          "calcmass": "2610.3499"
+        },
+        {
+          "peptide": "NSSLFYYSRNVEAEAK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC15.mzML",
+          "scannr": "scan=24723",
+          "charge": "2",
+          "sage_discriminant_score": "3.0122285",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018297123",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "21",
+          "hyperscore": "58.94299610440143",
+          "expmass": "1876.9061",
+          "calcmass": "1876.8956"
+        },
+        {
+          "peptide": "SSC[+57.021465]YPSLGSSSNTLQAGK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC16.mzML",
+          "scannr": "scan=18311",
+          "charge": "2",
+          "sage_discriminant_score": "2.9317615",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018297123",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "17",
+          "hyperscore": "54.894370866562156",
+          "expmass": "1842.8601",
+          "calcmass": "1842.842"
+        },
+        {
+          "peptide": "AVAFGEMGLDYSSK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC16.mzML",
+          "scannr": "scan=32806",
+          "charge": "2",
+          "sage_discriminant_score": "2.8132856",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018297123",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "16",
+          "hyperscore": "52.356313321895286",
+          "expmass": "1473.6812",
+          "calcmass": "1473.6809"
+        },
+        {
+          "peptide": "NSSLFYYSRNVEAEAK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC15.mzML",
+          "scannr": "scan=24697",
+          "charge": "3",
+          "sage_discriminant_score": "2.6521044",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018297123",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "16",
+          "hyperscore": "50.55016018041188",
+          "expmass": "1876.9072",
+          "calcmass": "1876.8956"
+        },
+        {
+          "peptide": "SSPPLNVPDNYNSHSVIQK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC17.mzML",
+          "scannr": "scan=21721",
+          "charge": "3",
+          "sage_discriminant_score": "2.51831",
+          "spectrum_q": "0.000005095957",
+          "peptide_q": "0.000018404064",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "15",
+          "hyperscore": "47.5546822753631",
+          "expmass": "2095.058",
+          "calcmass": "2095.0334"
+        },
+        {
+          "peptide": "RLSNQSRVIC[+57.021465]EK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC16.mzML",
+          "scannr": "scan=5463",
+          "charge": "3",
+          "sage_discriminant_score": "2.4648669",
+          "spectrum_q": "0.000009832358",
+          "peptide_q": "0.000044106226",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "15",
+          "hyperscore": "52.41536944776035",
+          "expmass": "1488.7849",
+          "calcmass": "1488.7831"
+        },
+        {
+          "peptide": "KPMMIHC[+57.021465]READEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC19.mzML",
+          "scannr": "scan=25692",
+          "charge": "4",
+          "sage_discriminant_score": "2.405559",
+          "spectrum_q": "0.000022764005",
+          "peptide_q": "0.00008896806",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "14",
+          "hyperscore": "44.15798249169629",
+          "expmass": "2348.195",
+          "calcmass": "2348.1804"
+        },
+        {
+          "peptide": "GVSLSHTLTVLRENTHRLYHL",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC32.mzML",
+          "scannr": "scan=33704",
+          "charge": "4",
+          "sage_discriminant_score": "1.8599355",
+          "spectrum_q": "0.0028252522",
+          "peptide_q": "0.009093458",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "9",
+          "hyperscore": "36.414636781937766",
+          "expmass": "2445.3398",
+          "calcmass": "2445.324"
+        },
+        {
+          "peptide": "GVSLSHTLTVLRENTHRLYHL",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC31.mzML",
+          "scannr": "scan=34116",
+          "charge": "4",
+          "sage_discriminant_score": "1.848037",
+          "spectrum_q": "0.003149315",
+          "peptide_q": "0.009093458",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "9",
+          "hyperscore": "36.818725907311816",
+          "expmass": "2445.3406",
+          "calcmass": "2445.324"
+        },
+        {
+          "peptide": "SYC[+57.021465]QYAHPGLALHTVREIARIK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC30.mzML",
+          "scannr": "scan=26825",
+          "charge": "5",
+          "sage_discriminant_score": "1.8211341",
+          "spectrum_q": "0.004150467",
+          "peptide_q": "0.013706921",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "8",
+          "hyperscore": "35.50194637620973",
+          "expmass": "2582.3684",
+          "calcmass": "2582.354"
+        },
+        {
+          "peptide": "SYC[+57.021465]QYAHPGLALHTVREIARIK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC30.mzML",
+          "scannr": "scan=26830",
+          "charge": "4",
+          "sage_discriminant_score": "1.7792656",
+          "spectrum_q": "0.00603221",
+          "peptide_q": "0.013706921",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "8",
+          "hyperscore": "35.4153909800538",
+          "expmass": "2582.3687",
+          "calcmass": "2582.354"
+        },
+        {
+          "peptide": "RLSNQSRVIC[+57.021465]EKSSPPLNVPDNYNSHSVIQK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC24.mzML",
+          "scannr": "scan=52400",
+          "charge": "3",
+          "sage_discriminant_score": "1.7670909",
+          "spectrum_q": "0.0066620423",
+          "peptide_q": "0.022295073",
+          "protein_q": "0.00009255091",
+          "matched_peaks": "8",
+          "hyperscore": "29.596060241486377",
+          "expmass": "3566.8206",
+          "calcmass": "3565.8054"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [],
+      "top_subthreshold_nterm_candidates": [],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          89
+        ],
+        [
+          "sp|P08758|ANXA5_HUMAN_METCLEAVED",
+          55
+        ],
+        [
+          "sp|P84103|SRSF3_HUMAN",
+          54
+        ],
+        [
+          "sp|P45880|VDAC2_HUMAN_METCLEAVED",
+          45
+        ],
+        [
+          "sp|P49368|TCPG_HUMAN",
+          45
+        ],
+        [
+          "sp|Q9BZX4|ROP1B_HUMAN_METCLEAVED",
+          43
+        ],
+        [
+          "sp|Q9HAT0|ROP1A_HUMAN_METCLEAVED",
+          43
+        ],
+        [
+          "sp|Q92747|ARC1A_HUMAN_METCLEAVED",
+          42
+        ],
+        [
+          "sp|Q15005|SPCS2_HUMAN_METCLEAVED",
+          41
+        ],
+        [
+          "sp|P60981|DEST_HUMAN_METCLEAVED",
+          40
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD009737",
+      "study": "Wang_2019_human_testis_multiprotease",
+      "protease": "LysC",
+      "specificity": "semi_enzymatic",
+      "n_files": 36,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 1722139,
+      "n_target_psms_q01": 366953,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 7273,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 5056,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 2217,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 2151,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 1653,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 0,
+      "tatdn2p1_internal_psms_q01": 9,
+      "tatdn2p1_internal_unique_peptides_q01": 7,
+      "tatdn2_parent_psms_q01": 0,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "M[+15.994915]NPQFTAGSEGQNETEEPNKFQS (sq=0.2644, pq=0.5786)",
+      "notes": "Label-free, 36/36 fractions",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "GRPQDSGSSLSLSVLQEILGDDIPK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC21.mzML",
+          "scannr": "scan=54329",
+          "charge": "3",
+          "sage_discriminant_score": "3.4014404",
+          "spectrum_q": "0.000008994504",
+          "peptide_q": "0.000027484131",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "28",
+          "hyperscore": "78.2875461704917",
+          "expmass": "2610.3687",
+          "calcmass": "2610.3499"
+        },
+        {
+          "peptide": "GRPQDSGSSLSLSVLQEILGDDIPK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC22.mzML",
+          "scannr": "scan=55754",
+          "charge": "3",
+          "sage_discriminant_score": "3.3778856",
+          "spectrum_q": "0.000008994504",
+          "peptide_q": "0.000027484131",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "28",
+          "hyperscore": "79.06659433066244",
+          "expmass": "2610.3496",
+          "calcmass": "2610.3499"
+        },
+        {
+          "peptide": "NSSLFYYSRNVEAEAK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC15.mzML",
+          "scannr": "scan=24723",
+          "charge": "2",
+          "sage_discriminant_score": "3.0459154",
+          "spectrum_q": "0.000008994504",
+          "peptide_q": "0.000027484131",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "21",
+          "hyperscore": "58.94299610440143",
+          "expmass": "1876.9061",
+          "calcmass": "1876.8956"
+        },
+        {
+          "peptide": "SSC[+57.021465]YPSLGSSSNTLQAGK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC16.mzML",
+          "scannr": "scan=18311",
+          "charge": "2",
+          "sage_discriminant_score": "2.974187",
+          "spectrum_q": "0.000008994504",
+          "peptide_q": "0.000027484131",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "17",
+          "hyperscore": "54.894370866562156",
+          "expmass": "1842.8601",
+          "calcmass": "1842.842"
+        },
+        {
+          "peptide": "AVAFGEMGLDYSSK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC16.mzML",
+          "scannr": "scan=32806",
+          "charge": "2",
+          "sage_discriminant_score": "2.8736773",
+          "spectrum_q": "0.000008994504",
+          "peptide_q": "0.000027484131",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "16",
+          "hyperscore": "52.356313321895286",
+          "expmass": "1473.6812",
+          "calcmass": "1473.6809"
+        },
+        {
+          "peptide": "NSSLFYYSRNVEAEAK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC15.mzML",
+          "scannr": "scan=24697",
+          "charge": "3",
+          "sage_discriminant_score": "2.6488924",
+          "spectrum_q": "0.000011781408",
+          "peptide_q": "0.000027484131",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "16",
+          "hyperscore": "50.55016018041188",
+          "expmass": "1876.9072",
+          "calcmass": "1876.8956"
+        },
+        {
+          "peptide": "SSPPLNVPDNYNSHSVIQK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC17.mzML",
+          "scannr": "scan=21721",
+          "charge": "3",
+          "sage_discriminant_score": "2.5214443",
+          "spectrum_q": "0.000050361596",
+          "peptide_q": "0.00026238634",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "15",
+          "hyperscore": "47.5546822753631",
+          "expmass": "2095.058",
+          "calcmass": "2095.0334"
+        },
+        {
+          "peptide": "RLSNQSRVIC[+57.021465]EK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC16.mzML",
+          "scannr": "scan=5463",
+          "charge": "3",
+          "sage_discriminant_score": "2.501213",
+          "spectrum_q": "0.00006880384",
+          "peptide_q": "0.00029891118",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "15",
+          "hyperscore": "52.41536944776035",
+          "expmass": "1488.7849",
+          "calcmass": "1488.7831"
+        },
+        {
+          "peptide": "KPMMIHC[+57.021465]READEDLLHILK",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC19.mzML",
+          "scannr": "scan=25692",
+          "charge": "4",
+          "sage_discriminant_score": "2.4159932",
+          "spectrum_q": "0.00016051155",
+          "peptide_q": "0.00054859347",
+          "protein_q": "0.000106283485",
+          "matched_peaks": "14",
+          "hyperscore": "44.15798249169629",
+          "expmass": "2348.195",
+          "calcmass": "2348.1804"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "ASPVFKEM[+15.994915]ASLEEGIYSLK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC14.mzML",
+          "scannr": "scan=34975",
+          "charge": "3",
+          "sage_discriminant_score": "1.89213",
+          "spectrum_q": "0.023907457",
+          "peptide_q": "0.06999334",
+          "matched_peaks": "9",
+          "hyperscore": "31.282448413719415"
+        },
+        {
+          "peptide": "ASPVFKEM[+15.994915]ASLEEGIYSLK",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "LysC31.mzML",
+          "scannr": "scan=42944",
+          "charge": "2",
+          "sage_discriminant_score": "1.4968568",
+          "spectrum_q": "0.20768647",
+          "peptide_q": "0.06999334",
+          "matched_peaks": "6",
+          "hyperscore": "25.938278265740585"
+        },
+        {
+          "peptide": "M[+15.994915]NPQFTAGSEGQNETEEPNKFQS",
+          "proteins": "TATDN2P1_M23_START_630aa",
+          "filename": "LysC11.mzML",
+          "scannr": "scan=18415",
+          "charge": "3",
+          "sage_discriminant_score": "1.4001538",
+          "spectrum_q": "0.2644391",
+          "peptide_q": "0.57859653",
+          "matched_peaks": "6",
+          "hyperscore": "28.52027598316113"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          93
+        ],
+        [
+          "sp|P08758|ANXA5_HUMAN_METCLEAVED",
+          58
+        ],
+        [
+          "sp|P84103|SRSF3_HUMAN",
+          53
+        ],
+        [
+          "sp|P45880|VDAC2_HUMAN_METCLEAVED",
+          52
+        ],
+        [
+          "sp|P49368|TCPG_HUMAN",
+          44
+        ],
+        [
+          "sp|P38919|IF4A3_HUMAN_METCLEAVED",
+          37
+        ],
+        [
+          "sp|P54652|HSP72_HUMAN_METCLEAVED",
+          36
+        ],
+        [
+          "sp|P29401|TKT_HUMAN",
+          36
+        ],
+        [
+          "sp|P60981|DEST_HUMAN_METCLEAVED",
+          35
+        ],
+        [
+          "sp|O94760|DDAH1_HUMAN_METCLEAVED",
+          35
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD009737",
+      "study": "Wang_2019_human_testis_multiprotease",
+      "protease": "GluC",
+      "specificity": "enzymatic",
+      "n_files": 36,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 1917930,
+      "n_target_psms_q01": 309350,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 8919,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 6348,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 2571,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 2711,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 2097,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 0,
+      "tatdn2p1_internal_psms_q01": 14,
+      "tatdn2p1_internal_unique_peptides_q01": 8,
+      "tatdn2_parent_psms_q01": 1,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "none",
+      "notes": "Label-free, 36/36 fractions",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "ILGDDIPKVKEE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC13.mzML",
+          "scannr": "scan=22499",
+          "charge": "2",
+          "sage_discriminant_score": "2.7915943",
+          "spectrum_q": "0.000077981225",
+          "peptide_q": "0.000073945244",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "16",
+          "hyperscore": "49.356677785183436",
+          "expmass": "1354.7426",
+          "calcmass": "1354.7344"
+        },
+        {
+          "peptide": "KC[+57.021465]SQPSNFLDDYNPHVIIQKRLSNQSRVIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC25.mzML",
+          "scannr": "scan=30590",
+          "charge": "4",
+          "sage_discriminant_score": "2.7849321",
+          "spectrum_q": "0.000077981225",
+          "peptide_q": "0.00008584124",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "17",
+          "hyperscore": "49.776916098559354",
+          "expmass": "3744.878",
+          "calcmass": "3744.8462"
+        },
+        {
+          "peptide": "AVISSQSDLGEC[+57.021465]PYC[+57.021465]GERPARNATIFAPQKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC17.mzML",
+          "scannr": "scan=29359",
+          "charge": "3",
+          "sage_discriminant_score": "2.6922479",
+          "spectrum_q": "0.0000799034",
+          "peptide_q": "0.00023115637",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "16",
+          "hyperscore": "46.79831159773495",
+          "expmass": "3450.6543",
+          "calcmass": "3450.6294"
+        },
+        {
+          "peptide": "TEEPNKFQSRKGRPQDSGSSLSLSVLQE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC16.mzML",
+          "scannr": "scan=24285",
+          "charge": "3",
+          "sage_discriminant_score": "2.5083127",
+          "spectrum_q": "0.00008269999",
+          "peptide_q": "0.00041694028",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "15",
+          "hyperscore": "46.23816559213685",
+          "expmass": "3103.5696",
+          "calcmass": "3103.5527"
+        },
+        {
+          "peptide": "ILGDDIPKVKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC14.mzML",
+          "scannr": "scan=21869",
+          "charge": "3",
+          "sage_discriminant_score": "2.4069693",
+          "spectrum_q": "0.0000982801",
+          "peptide_q": "0.00048420872",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "13",
+          "hyperscore": "42.53989576075051",
+          "expmass": "1225.6993",
+          "calcmass": "1225.6918"
+        },
+        {
+          "peptide": "ILGDDIPKVKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC14.mzML",
+          "scannr": "scan=21899",
+          "charge": "2",
+          "sage_discriminant_score": "2.391639",
+          "spectrum_q": "0.00011621865",
+          "peptide_q": "0.00048420872",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "13",
+          "hyperscore": "43.144892084967395",
+          "expmass": "1225.6978",
+          "calcmass": "1225.6918"
+        },
+        {
+          "peptide": "KC[+57.021465]SQPSNFLDDYNPHVIIQKRLSNQSRVIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC25.mzML",
+          "scannr": "scan=30678",
+          "charge": "4",
+          "sage_discriminant_score": "2.3834677",
+          "spectrum_q": "0.000120179466",
+          "peptide_q": "0.00008584124",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "13",
+          "hyperscore": "40.31204276478802",
+          "expmass": "3744.8716",
+          "calcmass": "3744.8462"
+        },
+        {
+          "peptide": "KC[+57.021465]SQPSNFLDDYNPHVIIQKRLSNQSRVIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC25.mzML",
+          "scannr": "scan=30581",
+          "charge": "5",
+          "sage_discriminant_score": "2.2840872",
+          "spectrum_q": "0.0001665604",
+          "peptide_q": "0.00008584124",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "12",
+          "hyperscore": "41.75362673807928",
+          "expmass": "3744.878",
+          "calcmass": "3744.8462"
+        },
+        {
+          "peptide": "NTSRDLKMTEE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC7.mzML",
+          "scannr": "scan=9089",
+          "charge": "2",
+          "sage_discriminant_score": "2.2668388",
+          "spectrum_q": "0.00019533867",
+          "peptide_q": "0.0006151191",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "12",
+          "hyperscore": "40.28622621115505",
+          "expmass": "1322.6174",
+          "calcmass": "1322.6136"
+        },
+        {
+          "peptide": "AVISSQSDLGEC[+57.021465]PYC[+57.021465]GERPARNATIFAPQKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC17.mzML",
+          "scannr": "scan=29338",
+          "charge": "4",
+          "sage_discriminant_score": "2.2412078",
+          "spectrum_q": "0.00021070147",
+          "peptide_q": "0.00023115637",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "12",
+          "hyperscore": "40.1910089579102",
+          "expmass": "3450.6482",
+          "calcmass": "3450.6294"
+        },
+        {
+          "peptide": "GRPKTQNTLIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC13.mzML",
+          "scannr": "scan=9814",
+          "charge": "2",
+          "sage_discriminant_score": "2.0701227",
+          "spectrum_q": "0.0006893964",
+          "peptide_q": "0.0016644447",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "10",
+          "hyperscore": "42.5395727129578",
+          "expmass": "1415.7277",
+          "calcmass": "1415.719"
+        },
+        {
+          "peptide": "ILGDDIPKVKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC15.mzML",
+          "scannr": "scan=20870",
+          "charge": "3",
+          "sage_discriminant_score": "2.0403214",
+          "spectrum_q": "0.00091163476",
+          "peptide_q": "0.00048420872",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "10",
+          "hyperscore": "29.690235180469998",
+          "expmass": "1225.6986",
+          "calcmass": "1225.6918"
+        },
+        {
+          "peptide": "TDAPFFLPRWVPKSYC[+57.021465]QYAHPGLALHTVRE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC30.mzML",
+          "scannr": "scan=38826",
+          "charge": "5",
+          "sage_discriminant_score": "1.969528",
+          "spectrum_q": "0.0015640802",
+          "peptide_q": "0.0041151308",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "10",
+          "hyperscore": "35.65600636858217",
+          "expmass": "3555.7969",
+          "calcmass": "3555.7866"
+        },
+        {
+          "peptide": "TEEPNKFQSRKGRPQDSGSSLSLSVLQE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC16.mzML",
+          "scannr": "scan=24230",
+          "charge": "4",
+          "sage_discriminant_score": "1.9583322",
+          "spectrum_q": "0.0017698841",
+          "peptide_q": "0.00041694028",
+          "protein_q": "0.00014664361",
+          "matched_peaks": "10",
+          "hyperscore": "35.589943224575094",
+          "expmass": "3103.5747",
+          "calcmass": "3103.5527"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [],
+      "top_subthreshold_nterm_candidates": [],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P09493|TPM1_HUMAN",
+          146
+        ],
+        [
+          "sp|P07951|TPM2_HUMAN",
+          142
+        ],
+        [
+          "sp|P08263|GSTA1_HUMAN_METCLEAVED",
+          100
+        ],
+        [
+          "sp|P49368|TCPG_HUMAN",
+          77
+        ],
+        [
+          "sp|Q99497|PARK7_HUMAN_METCLEAVED",
+          73
+        ],
+        [
+          "sp|P08758|ANXA5_HUMAN_METCLEAVED",
+          72
+        ],
+        [
+          "sp|P38919|IF4A3_HUMAN_METCLEAVED",
+          57
+        ],
+        [
+          "sp|Q13185|CBX3_HUMAN_METCLEAVED",
+          56
+        ],
+        [
+          "sp|P84103|SRSF3_HUMAN",
+          55
+        ],
+        [
+          "sp|P06733|ENOA_HUMAN_METCLEAVED",
+          49
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD009737",
+      "study": "Wang_2019_human_testis_multiprotease",
+      "protease": "GluC",
+      "specificity": "semi_enzymatic",
+      "n_files": 36,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 1917930,
+      "n_target_psms_q01": 292212,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 7116,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 5108,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 2008,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 2366,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 1693,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 0,
+      "tatdn2p1_internal_psms_q01": 9,
+      "tatdn2p1_internal_unique_peptides_q01": 5,
+      "tatdn2_parent_psms_q01": 0,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "none",
+      "notes": "Label-free, 36/36 fractions",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "ILGDDIPKVKEE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC13.mzML",
+          "scannr": "scan=22499",
+          "charge": "2",
+          "sage_discriminant_score": "2.835109",
+          "spectrum_q": "0.000044541444",
+          "peptide_q": "0.00019325364",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "16",
+          "hyperscore": "49.356677785183436",
+          "expmass": "1354.7426",
+          "calcmass": "1354.7344"
+        },
+        {
+          "peptide": "KC[+57.021465]SQPSNFLDDYNPHVIIQKRLSNQSRVIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC25.mzML",
+          "scannr": "scan=30590",
+          "charge": "4",
+          "sage_discriminant_score": "2.805684",
+          "spectrum_q": "0.000052566287",
+          "peptide_q": "0.00022966639",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "17",
+          "hyperscore": "49.776916098559354",
+          "expmass": "3744.878",
+          "calcmass": "3744.8462"
+        },
+        {
+          "peptide": "ILGDDIPKVKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC14.mzML",
+          "scannr": "scan=21869",
+          "charge": "3",
+          "sage_discriminant_score": "2.563414",
+          "spectrum_q": "0.00008547938",
+          "peptide_q": "0.000499861",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "13",
+          "hyperscore": "42.53989576075051",
+          "expmass": "1225.6993",
+          "calcmass": "1225.6918"
+        },
+        {
+          "peptide": "ILGDDIPKVKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC14.mzML",
+          "scannr": "scan=21899",
+          "charge": "2",
+          "sage_discriminant_score": "2.4687138",
+          "spectrum_q": "0.00016105446",
+          "peptide_q": "0.000499861",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "13",
+          "hyperscore": "43.144892084967395",
+          "expmass": "1225.6978",
+          "calcmass": "1225.6918"
+        },
+        {
+          "peptide": "KC[+57.021465]SQPSNFLDDYNPHVIIQKRLSNQSRVIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC25.mzML",
+          "scannr": "scan=30678",
+          "charge": "4",
+          "sage_discriminant_score": "2.3884351",
+          "spectrum_q": "0.00031761336",
+          "peptide_q": "0.00022966639",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "13",
+          "hyperscore": "40.31204276478802",
+          "expmass": "3744.8716",
+          "calcmass": "3744.8462"
+        },
+        {
+          "peptide": "NTSRDLKMTEE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC7.mzML",
+          "scannr": "scan=9089",
+          "charge": "2",
+          "sage_discriminant_score": "2.2914016",
+          "spectrum_q": "0.00078517053",
+          "peptide_q": "0.0020078914",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "12",
+          "hyperscore": "40.28622621115505",
+          "expmass": "1322.6174",
+          "calcmass": "1322.6136"
+        },
+        {
+          "peptide": "KC[+57.021465]SQPSNFLDDYNPHVIIQKRLSNQSRVIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC25.mzML",
+          "scannr": "scan=30581",
+          "charge": "5",
+          "sage_discriminant_score": "2.284039",
+          "spectrum_q": "0.0008233068",
+          "peptide_q": "0.00022966639",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "12",
+          "hyperscore": "41.75362673807928",
+          "expmass": "3744.878",
+          "calcmass": "3744.8462"
+        },
+        {
+          "peptide": "GRPKTQNTLIC[+57.021465]E",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC13.mzML",
+          "scannr": "scan=9814",
+          "charge": "2",
+          "sage_discriminant_score": "2.107872",
+          "spectrum_q": "0.004236493",
+          "peptide_q": "0.010507332",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "10",
+          "hyperscore": "42.5395727129578",
+          "expmass": "1415.7277",
+          "calcmass": "1415.719"
+        },
+        {
+          "peptide": "ILGDDIPKVKE",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC15.mzML",
+          "scannr": "scan=20870",
+          "charge": "3",
+          "sage_discriminant_score": "2.0836873",
+          "spectrum_q": "0.005159759",
+          "peptide_q": "0.000499861",
+          "protein_q": "0.00042985278",
+          "matched_peaks": "10",
+          "hyperscore": "29.690235180469998",
+          "expmass": "1225.6986",
+          "calcmass": "1225.6918"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "SASPVFKEM[+15.994915]ASLE",
+          "proteins": "TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "GluC4.mzML",
+          "scannr": "scan=29487",
+          "charge": "2",
+          "sage_discriminant_score": "1.5211066",
+          "spectrum_q": "0.23078863",
+          "peptide_q": "0.4696239",
+          "matched_peaks": "6",
+          "hyperscore": "26.623212720200844"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P07951|TPM2_HUMAN",
+          159
+        ],
+        [
+          "sp|P09493|TPM1_HUMAN",
+          159
+        ],
+        [
+          "sp|P08263|GSTA1_HUMAN_METCLEAVED",
+          94
+        ],
+        [
+          "sp|P08758|ANXA5_HUMAN_METCLEAVED",
+          80
+        ],
+        [
+          "sp|P49368|TCPG_HUMAN",
+          76
+        ],
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          57
+        ],
+        [
+          "sp|P84103|SRSF3_HUMAN",
+          54
+        ],
+        [
+          "sp|P06733|ENOA_HUMAN_METCLEAVED",
+          51
+        ],
+        [
+          "sp|P15121|ALDR_HUMAN_METCLEAVED",
+          47
+        ],
+        [
+          "sp|P61221|ABCE1_HUMAN_METCLEAVED",
+          40
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD006291",
+      "study": "Zhu_2018_human_testis_Set2_HiRIEF",
+      "protease": "Trypsin",
+      "specificity": "enzymatic",
+      "n_files": 16,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 326410,
+      "n_target_psms_q01": 109181,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 1815,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 1364,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 451,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 1007,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 842,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 0,
+      "tatdn2p1_internal_psms_q01": 2,
+      "tatdn2p1_internal_unique_peptides_q01": 2,
+      "tatdn2_parent_psms_q01": 0,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "MASLEEGIYSLK[+229.16293] (sq=0.0488, pq=0.0790)",
+      "notes": "TMT10, 16 acidic pI 3-10 fractions (fr03-fr18)",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "[+229.16293]-EADEDLLHILK[+229.16293]",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr10.mzML",
+          "scannr": "controllerType=0 controllerNumber=1 scan=19638",
+          "charge": "3",
+          "sage_discriminant_score": "1.5366237",
+          "spectrum_q": "0.0000125122",
+          "peptide_q": "0.000027116464",
+          "protein_q": "0.000116770134",
+          "matched_peaks": "14",
+          "hyperscore": "45.98646366924201",
+          "expmass": "1753.0002",
+          "calcmass": "1753.0027"
+        },
+        {
+          "peptide": "[+229.16293]-NVEAEAK[+229.16293]EER",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr14.mzML",
+          "scannr": "controllerType=0 controllerNumber=1 scan=6267",
+          "charge": "3",
+          "sage_discriminant_score": "1.3404942",
+          "spectrum_q": "0.00005687182",
+          "peptide_q": "0.00008307765",
+          "protein_q": "0.000116770134",
+          "matched_peaks": "14",
+          "hyperscore": "44.02699092712365",
+          "expmass": "1631.8843",
+          "calcmass": "1631.8884"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "MASLEEGIYSLK[+229.16293]",
+          "proteins": "TATDN2P1_M1_START_652aa",
+          "filename": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr09.mzML",
+          "scannr": "controllerType=0 controllerNumber=1 scan=16510",
+          "charge": "2",
+          "sage_discriminant_score": "0.8832949",
+          "spectrum_q": "0.04880256",
+          "peptide_q": "0.079022",
+          "matched_peaks": "6",
+          "hyperscore": "27.657905603146773"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P62328|TYB4_HUMAN_METCLEAVED",
+          33
+        ],
+        [
+          "sp|P62258|1433E_HUMAN",
+          25
+        ],
+        [
+          "sp|P60709|ACTB_HUMAN_METCLEAVED",
+          25
+        ],
+        [
+          "sp|P10412|H14_HUMAN_METCLEAVED",
+          23
+        ],
+        [
+          "sp|P16403|H12_HUMAN_METCLEAVED",
+          20
+        ],
+        [
+          "sp|P23528|COF1_HUMAN_METCLEAVED",
+          19
+        ],
+        [
+          "sp|P63104|1433Z_HUMAN",
+          18
+        ],
+        [
+          "sp|P06454|PTMA_HUMAN_METCLEAVED",
+          14
+        ],
+        [
+          "sp|P63313|TYB10_HUMAN_METCLEAVED",
+          14
+        ],
+        [
+          "sp|P61981|1433G_HUMAN_METCLEAVED",
+          13
+        ]
+      ]
+    },
+    {
+      "pride_accession": "PXD006291",
+      "study": "Zhu_2018_human_testis_Set2_HiRIEF",
+      "protease": "Trypsin",
+      "specificity": "semi_enzymatic",
+      "n_files": 16,
+      "failed_fractions": 0,
+      "n_ms2_spectra": 326410,
+      "n_target_psms_q01": 88509,
+      "pos_ctrl_prot_nterm_ac_psms_q01": 1019,
+      "pos_ctrl_prot_nterm_ac_metcleaved_q01": 958,
+      "pos_ctrl_prot_nterm_ac_intact_q01": 61,
+      "pos_ctrl_prot_nterm_ac_unique_peptides_q01": 559,
+      "pos_ctrl_prot_nterm_ac_unique_proteins_q01": 533,
+      "tatdn2p1_m1_nterm_psms_q01": 0,
+      "tatdn2p1_m23_nterm_psms_q01": 0,
+      "tatdn2p1_refuted_upstream_artifact_psms_q01": 0,
+      "tatdn2p1_internal_psms_q01": 2,
+      "tatdn2p1_internal_unique_peptides_q01": 2,
+      "tatdn2_parent_psms_q01": 0,
+      "tatdn2p3_chr13_psms_q01": 0,
+      "best_subthreshold_m1_m23_candidate": "MASLEEGIYSLK[+229.16293] (sq=0.2090, pq=0.3182)",
+      "notes": "TMT10, 16 acidic pI 3-10 fractions (fr03-fr18)",
+      "m1_nterm_hits_q01": [],
+      "m23_nterm_hits_q01": [],
+      "internal_hits_q01": [
+        {
+          "peptide": "[+229.16293]-EADEDLLHILK[+229.16293]",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr10.mzML",
+          "scannr": "controllerType=0 controllerNumber=1 scan=19638",
+          "charge": "3",
+          "sage_discriminant_score": "1.5067109",
+          "spectrum_q": "0.00003532196",
+          "peptide_q": "0.00008828402",
+          "protein_q": "0.0002562182",
+          "matched_peaks": "14",
+          "hyperscore": "45.98646366924201",
+          "expmass": "1753.0002",
+          "calcmass": "1753.0027"
+        },
+        {
+          "peptide": "[+229.16293]-NVEAEAK[+229.16293]EER",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_M1_START_652aa_METCLEAVED;TATDN2P1_M23_START_630aa;TATDN2P1_M23_START_630aa_METCLEAVED;TATDN2P1_UPSTREAM_EXT_664aa",
+          "filename": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr14.mzML",
+          "scannr": "controllerType=0 controllerNumber=1 scan=6267",
+          "charge": "3",
+          "sage_discriminant_score": "1.3063737",
+          "spectrum_q": "0.0005013958",
+          "peptide_q": "0.00087328046",
+          "protein_q": "0.0002562182",
+          "matched_peaks": "14",
+          "hyperscore": "44.02699092712365",
+          "expmass": "1631.8843",
+          "calcmass": "1631.8884"
+        }
+      ],
+      "refuted_upstream_artifact_hits_q01": [],
+      "top_subthreshold_nterm_candidates": [
+        {
+          "peptide": "MASLEEGIYSLK[+229.16293]",
+          "proteins": "TATDN2P1_M1_START_652aa;TATDN2P1_UPSTREAM_EXT_664aa;TATDN2P3_fwd_f0_44",
+          "filename": "HJ_UU-tissue_TMT10_set2_500ug_IEF_3-10_65min_fr09.mzML",
+          "scannr": "controllerType=0 controllerNumber=1 scan=16510",
+          "charge": "2",
+          "sage_discriminant_score": "0.7295622",
+          "spectrum_q": "0.20903634",
+          "peptide_q": "0.31820378",
+          "matched_peaks": "6",
+          "hyperscore": "27.657905603146773"
+        }
+      ],
+      "top10_pos_ctrl_nterm_ac_proteins": [
+        [
+          "sp|P10412|H14_HUMAN_METCLEAVED",
+          20
+        ],
+        [
+          "sp|P16403|H12_HUMAN_METCLEAVED",
+          17
+        ],
+        [
+          "sp|P23528|COF1_HUMAN_METCLEAVED",
+          15
+        ],
+        [
+          "sp|Q96DG6|CMBL_HUMAN_METCLEAVED",
+          14
+        ],
+        [
+          "sp|P61981|1433G_HUMAN_METCLEAVED",
+          13
+        ],
+        [
+          "sp|P00352|AL1A1_HUMAN_METCLEAVED",
+          12
+        ],
+        [
+          "sp|P05141|ADT2_HUMAN_METCLEAVED",
+          11
+        ],
+        [
+          "sp|P06454|PTMA_HUMAN_METCLEAVED",
+          10
+        ],
+        [
+          "sp|P07108|ACBP_HUMAN_METCLEAVED",
+          10
+        ],
+        [
+          "sp|Q03154|ACY1_HUMAN_METCLEAVED",
+          10
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+peptide_clean	role	aa_start	aa_end	proteases_observed	massive_kb_2_0_15_synthetic_substr	massive_kb_2_0_15_synthetic_exact	massive_kb_2_0_15_full_substr	massive_kb_2_0_15_full_exact	massive_kb_proteometools_hcd_substr	massive_kb_proteometools_hcd_exact	nist_kuster_synthetic_2017_exact	nist_human_hcd_tryp_best_2020_exact	nist_human_hcd_tryp_good_2020_exact	nist_human_hcd_semitryp_2020_exact	nist_human_hcd_tmt_cptac3_2022_exact	srmatlas_human_build146_exact	peptideatlas_human_build607_found	proteomicsdb_v2_count	panorama_public_allfolders_count	zhu2018_pxd006291_synthetic_mirror	zhu2018_supp_data3_pdf_page
+AGFAGDDAPR	positive_control_ACTB_HUMAN	20	29	Control	8	1	928	2	5	1	3	2	1	0	3	4	True	1	2248	False	
+GRPQDSGSSLSLSVLQEILGDDIPK	primary_pxd009737_1pct_pep_fdr	48	72	Lys-C;Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+ILGDDIPKVKE	primary_pxd009737_1pct_pep_fdr	65	75	Glu-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+GRPKTQNTLICE	supporting_pxd009737_spec_fdr_only	133	144	Glu-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+KCSQPSNFLDDYNPHVIIQKRLSNQSRVICE	primary_pxd009737_1pct_pep_fdr	145	175	Glu-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+RLSNQSRVICEK	primary_pxd009737_1pct_pep_fdr	165	176	Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+SSCYPSLGSSSNTLQAGK	primary_pxd009737_1pct_pep_fdr	267	284	Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+NTSRDLKMTEE	primary_pxd009737_1pct_pep_fdr	322	332	Glu-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+NSSLFYYSRNVEAEAK	primary_pxd009737_1pct_pep_fdr	337	352	Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+VYQEETLGHPYGGR	primary_pxd009737_1pct_pep_fdr	356	369	Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+AVAFGEMGLDYSSK	primary_pxd009737_1pct_pep_fdr	479	492	Lys-C;Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+KPMMIHCREADEDLLHILK	primary_pxd009737_1pct_pep_fdr	516	534	Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+EADEDLLHILK	primary_pxd009737_1pct_pep_fdr	524	534	Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	True	40
+IIVETDAPFFLPR	primary_pxd009737_1pct_pep_fdr	593	605	Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	True	13
+TDAPFFLPRWVPKSYCQYAHPGLALHTVRE	primary_pxd009737_1pct_pep_fdr	597	626	Glu-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+SYCQYAHPGLALHTVREIARIK	primary_pxd009737_1pct_pep_fdr	610	631	Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+SYCQYAHPGLALHTVR	primary_pxd009737_1pct_pep_fdr	610	625	Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+GVSLSHTLTVLRENTHRLYHL	primary_pxd009737_1pct_pep_fdr	632	652	Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+GVSLSHTLTVLR	primary_pxd009737_1pct_pep_fdr	632	643	Trypsin	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+MASLEEGIYSLK	nterm_candidate_M1_intact	1	12	Trypsin/Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+ASLEEGIYSLK	nterm_candidate_M1_metcleaved	2	12	Trypsin/Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	
+MNPQFTAGSEGQNETEEPNK	nterm_candidate_M23_intact	23	42	Trypsin/Lys-C	0	0	0	0	0	0	0	0	0	0	0	0	False	0	0	False	

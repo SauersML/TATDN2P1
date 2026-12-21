@@ -1,0 +1,11 @@
+pride_accession	study	protease	specificity	n_files	failed_fractions	n_ms2_spectra	n_target_psms_q01	pos_ctrl_prot_nterm_ac_psms_q01	pos_ctrl_prot_nterm_ac_metcleaved_q01	pos_ctrl_prot_nterm_ac_intact_q01	pos_ctrl_prot_nterm_ac_unique_peptides_q01	pos_ctrl_prot_nterm_ac_unique_proteins_q01	tatdn2p1_m1_nterm_psms_q01	tatdn2p1_m23_nterm_psms_q01	tatdn2p1_refuted_upstream_artifact_psms_q01	tatdn2p1_internal_psms_q01	tatdn2p1_internal_unique_peptides_q01	tatdn2_parent_psms_q01	tatdn2p3_chr13_psms_q01	best_subthreshold_m1_m23_candidate	notes
+PXD010154	Wang_2019_human_testis	Trypsin	enzymatic	34	0	1626303	345152	2778	2089	689	992	801	0	0	1	3	2	0	1	MNPQFTAGSEGQNETEEPNK (sq=0.2093, pq=0.4527)	Label-free, 34 fractions
+PXD010154	Wang_2019_human_testis	Trypsin	semi_enzymatic	34	0	1626303	483982	2905	2245	660	1010	758	0	0	1	7	5	2	0	[+42.010567]-MNPQFTAGSEGQNETEEPN (sq=0.0798, pq=0.1940)	Label-free, 34 fractions
+PXD009737	Wang_2019_human_testis_multiprotease	Trypsin	enzymatic	36	0	2112317	526600	8514	6030	2484	2515	2281	1	0	9	12	7	2	2	none	Label-free, 36/36 fractions
+PXD009737	Wang_2019_human_testis_multiprotease	Trypsin	semi_enzymatic	36	0	2112317	602093	8505	6107	2398	2676	2079	1	0	2	12	7	2	0	none	Label-free, 36/36 fractions
+PXD009737	Wang_2019_human_testis_multiprotease	LysC	enzymatic	36	0	1722139	421436	9012	6287	2725	2532	1983	0	0	0	14	10	0	2	none	Label-free, 36/36 fractions
+PXD009737	Wang_2019_human_testis_multiprotease	LysC	semi_enzymatic	36	0	1722139	366953	7273	5056	2217	2151	1653	0	0	0	9	7	0	0	M[+15.994915]NPQFTAGSEGQNETEEPNKFQS (sq=0.2644, pq=0.5786)	Label-free, 36/36 fractions
+PXD009737	Wang_2019_human_testis_multiprotease	GluC	enzymatic	36	0	1917930	309350	8919	6348	2571	2711	2097	0	0	0	14	8	1	0	none	Label-free, 36/36 fractions
+PXD009737	Wang_2019_human_testis_multiprotease	GluC	semi_enzymatic	36	0	1917930	292212	7116	5108	2008	2366	1693	0	0	0	9	5	0	0	none	Label-free, 36/36 fractions
+PXD006291	Zhu_2018_human_testis_Set2_HiRIEF	Trypsin	enzymatic	16	0	326410	109181	1815	1364	451	1007	842	0	0	0	2	2	0	0	MASLEEGIYSLK[+229.16293] (sq=0.0488, pq=0.0790)	TMT10, 16 acidic pI 3-10 fractions (fr03-fr18)
+PXD006291	Zhu_2018_human_testis_Set2_HiRIEF	Trypsin	semi_enzymatic	16	0	326410	88509	1019	958	61	559	533	0	0	0	2	2	0	0	MASLEEGIYSLK[+229.16293] (sq=0.2090, pq=0.3182)	TMT10, 16 acidic pI 3-10 fractions (fr03-fr18)

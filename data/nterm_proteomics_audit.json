@@ -108,13 +108,13 @@
           "nonIL_diffs_vs_TATDN2P2_chr6": 5,
           "nonIL_diffs_vs_TATDN2P3_chr13": 0,
           "exact_IL_matches_in_UniProt_20662": 0,
-          "attribution_caveat": "ASLEEGIYSLK (aa 2-12) is sequence-identical between TATDN2P1 (chrX, 652 aa ORF) and the truncated 45-aa N-terminal ORF of TATDN2P3 (chr13, premature stop at codon 46). However, in PXD009737 TATDN2P1 is supported by 18+ unique downstream peptides including Glu-C TEEPNKFQSRKGRPQDSGSSLSLSVLQE (aa 37-64, spanning across the TATDN2P3 codon-46 stop), whereas TATDN2P3_fwd_f0_44 has 0 unique peptides."
+          "attribution_caveat": "ASLEEGIYSLK (aa 2-12) is sequence-identical between TATDN2P1 (chrX, 652 aa ORF) and the truncated 46-aa N-terminal ORF of TATDN2P3 (chr13, premature TAG stop at codon 47, chr13:23,245,358). However, in PXD009737 TATDN2P1 is supported by 18+ unique downstream peptides including Glu-C TEEPNKFQSRKGRPQDSGSSLSLSVLQE (aa 37-64, spanning across the TATDN2P3 codon-47 stop), whereas the homologous TATDN2P3 ORF has 0 unique peptides."
         }
       }
     },
     "upstream_boundary_extended_to_aa37_gluc": {
       "peptide": "TEEPNKFQSRKGRPQDSGSSLSLSVLQE",
-      "aa_range": "37-64 (pushes endogenous MS/MS evidence 11 aa upstream from aa 48 to aa 37; spans directly across chr13 TATDN2P3 premature stop at codon 46)",
+      "aa_range": "37-64 (pushes endogenous MS/MS evidence 11 aa upstream from aa 48 to aa 37; spans directly across chr13 TATDN2P3 premature TAG stop at codon 47)",
       "grch38_chrX_1based": [
         44284396,
         44284479

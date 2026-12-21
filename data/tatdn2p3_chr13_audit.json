@@ -1,0 +1,866 @@
+{
+  "date_audited_utc": "2026-12-21",
+  "codon_46_vs_47_audit_grch38": {
+    "tatdn2p1_chrX_m1_atg_1based": [
+      44284288,
+      44284290
+    ],
+    "tatdn2p3_chr13_homologous_atg_1based": [
+      23245220,
+      23245222
+    ],
+    "tatdn2p3_homologous_orf_length_aa": 46,
+    "tatdn2p3_first_stop_codon_1based": 47,
+    "tatdn2p3_first_stop_grch38_1based": [
+      23245358,
+      23245360
+    ],
+    "tatdn2p3_first_stop_triplet": "TAG",
+    "tatdn2p1_codon_47_triplet": "AAG (Lys)",
+    "nterm_diagnostic_sites_codons_1_to_50": [
+      {
+        "offset_from_ATG_0based": 20,
+        "codon_1based": 7,
+        "chr13_pos": 23245240,
+        "chr13_base": "C",
+        "chrX_pos": 44284308,
+        "chrX_base": "T"
+      },
+      {
+        "offset_from_ATG_0based": 64,
+        "codon_1based": 22,
+        "chr13_pos": 23245284,
+        "chr13_base": "T",
+        "chrX_pos": 44284352,
+        "chrX_base": "C"
+      },
+      {
+        "offset_from_ATG_0based": 81,
+        "codon_1based": 28,
+        "chr13_pos": 23245301,
+        "chr13_base": "G",
+        "chrX_pos": 44284369,
+        "chrX_base": "A"
+      },
+      {
+        "offset_from_ATG_0based": 133,
+        "codon_1based": 45,
+        "chr13_pos": 23245353,
+        "chr13_base": "A",
+        "chrX_pos": 44284421,
+        "chrX_base": "G"
+      },
+      {
+        "offset_from_ATG_0based": 138,
+        "codon_1based": 47,
+        "chr13_pos": 23245358,
+        "chr13_base": "T",
+        "chrX_pos": 44284426,
+        "chrX_base": "A"
+      }
+    ],
+    "n_full_length_diagnostic_sites": 207,
+    "correction_note": "Fixed off-by-one phrasing in data/nterm_proteomics_audit.json from 45-aa / codon 46 to 46-aa / codon 47 (TAG at chr13:23,245,358)."
+  },
+  "tatdn2p3_chr13_psms_q01_audit": {
+    "n_flagged_psms": 5,
+    "n_mapping_to_homologous_tatdn2p3_orf": 0,
+    "n_validated_by_prosit_hcd": 0,
+    "verdict": "ALL_5_REFUTED_UPSTREAM_SGCG_INTRON_ARTIFACTS",
+    "psms": [
+      {
+        "pride_accession": "PXD009737",
+        "protease": "Trypsin",
+        "mzml_file": "Trypsin24.mzML",
+        "scan": 8597,
+        "peptide": "IPQQTQVPR",
+        "charge": 3,
+        "prec_mz": 356.2003,
+        "fasta_orf_id": "TATDN2P3_fwd_f1_34",
+        "grch38_coord": "chr13:23244936-23244962(+)",
+        "offset_from_homologous_atg_nt": -284,
+        "frame_rel_homologous_orf": "+1",
+        "maps_to_homologous_tatdn2p3_orf": false,
+        "orf_context": "59-aa stop-to-stop in 5-prime upstream SGCG intron; zero upstream Met/ATG",
+        "has_upstream_atg": false,
+        "prosit_tic_explained_pct": 7.82,
+        "prosit_cos": 0.8942,
+        "prosit_cos_excl_y1y2": 0.5107,
+        "verdict": "REFUTED_UPSTREAM_SGCG_INTRON_ARTIFACT",
+        "notes": "Cosine driven solely by generic C-term y2(PR, 2.92% TIC) and y1(R, 2.27% TIC); mid-backbone y4/b4/y6/b5/b3 all 0.00% TIC."
+      },
+      {
+        "pride_accession": "PXD009737",
+        "protease": "Trypsin",
+        "mzml_file": "Trypsin27.mzML",
+        "scan": 15418,
+        "peptide": "IPQQTQVPR",
+        "charge": 3,
+        "prec_mz": 356.2095,
+        "fasta_orf_id": "TATDN2P3_fwd_f1_34",
+        "grch38_coord": "chr13:23244936-23244962(+)",
+        "offset_from_homologous_atg_nt": -284,
+        "frame_rel_homologous_orf": "+1",
+        "maps_to_homologous_tatdn2p3_orf": false,
+        "orf_context": "59-aa stop-to-stop in 5-prime upstream SGCG intron; zero upstream Met/ATG",
+        "has_upstream_atg": false,
+        "prosit_tic_explained_pct": 6.43,
+        "prosit_cos": 0.2859,
+        "prosit_cos_excl_y1y2": 0.138,
+        "verdict": "REFUTED_UPSTREAM_SGCG_INTRON_ARTIFACT",
+        "notes": "Fails Prosit HCD spectral match (cos=0.2859, cos_excl_y1y2=0.1380, TIC=6.43%); no upstream ATG."
+      },
+      {
+        "pride_accession": "PXD009737",
+        "protease": "Lys-C",
+        "mzml_file": "LysC20.mzML",
+        "scan": 11742,
+        "peptide": "M[+16]KGSMLNLIDK",
+        "charge": 3,
+        "prec_mz": 422.5541,
+        "fasta_orf_id": "TATDN2P3_fwd_f1_17",
+        "grch38_coord": "chr13:23243826-23243858(+)",
+        "offset_from_homologous_atg_nt": -1394,
+        "frame_rel_homologous_orf": "+1",
+        "maps_to_homologous_tatdn2p3_orf": false,
+        "orf_context": "30-aa Met-to-stop in 5-prime upstream SGCG intron (-1394 nt upstream of homologous ATG)",
+        "has_upstream_atg": true,
+        "prosit_tic_explained_pct": 6.31,
+        "prosit_cos": 0.2207,
+        "prosit_cos_excl_y1y2": 0.0742,
+        "verdict": "REFUTED_UPSTREAM_SGCG_INTRON_ARTIFACT",
+        "notes": "Fails Prosit HCD spectral match (cos=0.2207, cos_excl_y1y2=0.0742, TIC=6.31%)."
+      },
+      {
+        "pride_accession": "PXD009737",
+        "protease": "Lys-C",
+        "mzml_file": "LysC21.mzML",
+        "scan": 12369,
+        "peptide": "M[+16]KGSMLNLIDK",
+        "charge": 3,
+        "prec_mz": 422.5538,
+        "fasta_orf_id": "TATDN2P3_fwd_f1_17",
+        "grch38_coord": "chr13:23243826-23243858(+)",
+        "offset_from_homologous_atg_nt": -1394,
+        "frame_rel_homologous_orf": "+1",
+        "maps_to_homologous_tatdn2p3_orf": false,
+        "orf_context": "30-aa Met-to-stop in 5-prime upstream SGCG intron (-1394 nt upstream of homologous ATG)",
+        "has_upstream_atg": true,
+        "prosit_tic_explained_pct": 11.34,
+        "prosit_cos": 0.1491,
+        "prosit_cos_excl_y1y2": 0.061,
+        "verdict": "REFUTED_UPSTREAM_SGCG_INTRON_ARTIFACT",
+        "notes": "Fails Prosit HCD spectral match (cos=0.1491, cos_excl_y1y2=0.0610, TIC=11.34%)."
+      },
+      {
+        "pride_accession": "PXD010154",
+        "protease": "Trypsin",
+        "mzml_file": "01280_H01_P013164_S00_N08_R1.mzML",
+        "scan": 24733,
+        "peptide": "MLLNSFEIMR",
+        "charge": 3,
+        "prec_mz": 423.889,
+        "fasta_orf_id": "TATDN2P3_fwd_f2_17",
+        "grch38_coord": "chr13:23244364-23244393(+)",
+        "offset_from_homologous_atg_nt": -856,
+        "frame_rel_homologous_orf": "+2",
+        "maps_to_homologous_tatdn2p3_orf": false,
+        "orf_context": "22-aa Met-to-stop in 5-prime upstream SGCG intron (-856 nt upstream of homologous ATG)",
+        "has_upstream_atg": true,
+        "prosit_tic_explained_pct": 4.72,
+        "prosit_cos": 0.7664,
+        "prosit_cos_excl_y1y2": 0.7006,
+        "verdict": "REFUTED_UPSTREAM_SGCG_INTRON_ARTIFACT",
+        "notes": "Only 7/185 peaks matched (4.72% TIC); top predicted mid-backbone ions y4 and y5 completely absent (0.00% TIC)."
+      }
+    ]
+  },
+  "riboseq_prjeb28810_d1_d3": {
+    "TATDN2P1_chrX_body": {
+      "strict_plus": 554,
+      "loose_plus": 238,
+      "total_sense_plus": 792,
+      "strict_minus": 4,
+      "loose_minus": 1,
+      "total_antisense_minus": 5,
+      "sense_to_antisense_ratio": 158.4
+    },
+    "TATDN2P1_chrX_nterm46": {
+      "strict_plus": 5,
+      "loose_plus": 11,
+      "total_sense_plus": 16,
+      "strict_minus": 2,
+      "loose_minus": 0,
+      "total_antisense_minus": 2
+    },
+    "TATDN2P3_chr13_body": {
+      "strict_plus": 14,
+      "loose_plus": 3,
+      "total_sense_plus": 17,
+      "strict_minus": 39,
+      "loose_minus": 16,
+      "total_antisense_minus": 55,
+      "antisense_to_sense_ratio": 3.24
+    },
+    "TATDN2P3_chr13_nterm46": {
+      "strict_plus": 0,
+      "loose_plus": 0,
+      "total_sense_plus": 0,
+      "strict_minus": 1,
+      "loose_minus": 0,
+      "total_antisense_minus": 1
+    }
+  },
+  "encode_testis_bams": {
+    "ENCSR693GGB_ENCFF160LHN": {
+      "desc": "ENCODE Adult 44y Testis polyA+ RNA-seq (STAR GRCh38)",
+      "total_mapped": 41772420,
+      "lib_type": "RF",
+      "strand_votes": {
+        "RF": 1693,
+        "FR": 2
+      },
+      "sgcg_exon_reads_mapq20": 109,
+      "sgcg_intron_spanning_reads": 10,
+      "sgcg_flank_up_5kb": {
+        "-": 10,
+        "uniq_-": 10,
+        "+": 4,
+        "uniq_+": 4
+      },
+      "sgcg_flank_dn_5kb": {
+        "-": 8,
+        "uniq_-": 8,
+        "+": 25,
+        "uniq_+": 25
+      },
+      "TATDN2P1_chrX": {
+        "total_reads": 125,
+        "sense_plus": 79,
+        "antisense_minus": 46,
+        "uniq_mapq20_plus": 79,
+        "uniq_mapq20_minus": 38,
+        "diag_self_only_plus": 77,
+        "diag_self_only_minus": 0,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 2,
+        "diag_ambig_no_site_minus": 46,
+        "hom_region_diag_self_plus": 77,
+        "hom_region_diag_self_minus": 0,
+        "nterm46_total_plus": 2,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 1,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 1,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {
+          "chrX:44284308(T/C)": {
+            "+": {
+              "T": 1
+            },
+            "-": {}
+          }
+        }
+      },
+      "TATDN2P3_chr13": {
+        "total_reads": 14,
+        "sense_plus": 4,
+        "antisense_minus": 10,
+        "uniq_mapq20_plus": 4,
+        "uniq_mapq20_minus": 10,
+        "diag_self_only_plus": 0,
+        "diag_self_only_minus": 7,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 4,
+        "diag_ambig_no_site_minus": 3,
+        "hom_region_diag_self_plus": 0,
+        "hom_region_diag_self_minus": 7,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {}
+      }
+    },
+    "ENCSR344MQK_ENCFF620AGE": {
+      "desc": "ENCODE Adult 54y Testis total RNA-seq (STAR GRCh38)",
+      "total_mapped": 193794512,
+      "lib_type": "RF",
+      "strand_votes": {
+        "RF": 1284,
+        "FR": 24
+      },
+      "sgcg_exon_reads_mapq20": 109,
+      "sgcg_intron_spanning_reads": 0,
+      "sgcg_flank_up_5kb": {
+        "+": 24,
+        "-": 59,
+        "uniq_-": 59,
+        "uniq_+": 22
+      },
+      "sgcg_flank_dn_5kb": {
+        "+": 41,
+        "-": 48,
+        "uniq_-": 48,
+        "uniq_+": 37
+      },
+      "TATDN2P1_chrX": {
+        "total_reads": 342,
+        "sense_plus": 313,
+        "antisense_minus": 29,
+        "uniq_mapq20_plus": 313,
+        "uniq_mapq20_minus": 28,
+        "diag_self_only_plus": 312,
+        "diag_self_only_minus": 16,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 1,
+        "diag_ambig_no_site_minus": 13,
+        "hom_region_diag_self_plus": 312,
+        "hom_region_diag_self_minus": 16,
+        "nterm46_total_plus": 35,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 34,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 1,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {
+          "chrX:44284308(T/C)": {
+            "+": {
+              "T": 5
+            },
+            "-": {}
+          },
+          "chrX:44284352(C/T)": {
+            "+": {
+              "C": 12
+            },
+            "-": {}
+          },
+          "chrX:44284369(A/G)": {
+            "+": {
+              "A": 23
+            },
+            "-": {}
+          },
+          "chrX:44284421(G/A)": {
+            "+": {
+              "G": 28
+            },
+            "-": {}
+          },
+          "chrX:44284426(A/T)": {
+            "+": {
+              "A": 28
+            },
+            "-": {}
+          }
+        }
+      },
+      "TATDN2P3_chr13": {
+        "total_reads": 175,
+        "sense_plus": 8,
+        "antisense_minus": 167,
+        "uniq_mapq20_plus": 6,
+        "uniq_mapq20_minus": 167,
+        "diag_self_only_plus": 2,
+        "diag_self_only_minus": 108,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 6,
+        "diag_ambig_no_site_minus": 59,
+        "hom_region_diag_self_plus": 2,
+        "hom_region_diag_self_minus": 108,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 19,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 16,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 3,
+        "nterm46_site_bases": {
+          "chr13:23245240(C/T)": {
+            "+": {},
+            "-": {
+              "C": 8
+            }
+          },
+          "chr13:23245284(T/C)": {
+            "+": {},
+            "-": {
+              "T": 7
+            }
+          },
+          "chr13:23245301(G/A)": {
+            "+": {},
+            "-": {
+              "G": 6
+            }
+          },
+          "chr13:23245353(A/G)": {
+            "+": {},
+            "-": {
+              "A": 8
+            }
+          },
+          "chr13:23245358(T/A)": {
+            "+": {},
+            "-": {
+              "T": 8
+            }
+          }
+        }
+      }
+    },
+    "ENCSR029KNZ_ENCFF254YHN": {
+      "desc": "ENCODE Adult 37y Testis total RNA-seq (STAR GRCh38)",
+      "total_mapped": 215408662,
+      "lib_type": "RF",
+      "strand_votes": {
+        "RF": 1181,
+        "FR": 28
+      },
+      "sgcg_exon_reads_mapq20": 290,
+      "sgcg_intron_spanning_reads": 2,
+      "sgcg_flank_up_5kb": {
+        "+": 14,
+        "uniq_+": 14,
+        "-": 63,
+        "uniq_-": 63
+      },
+      "sgcg_flank_dn_5kb": {
+        "+": 77,
+        "uniq_+": 75,
+        "-": 10,
+        "uniq_-": 10
+      },
+      "TATDN2P1_chrX": {
+        "total_reads": 474,
+        "sense_plus": 451,
+        "antisense_minus": 23,
+        "uniq_mapq20_plus": 451,
+        "uniq_mapq20_minus": 19,
+        "diag_self_only_plus": 444,
+        "diag_self_only_minus": 0,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 3,
+        "diag_ambig_no_site_minus": 23,
+        "hom_region_diag_self_plus": 444,
+        "hom_region_diag_self_minus": 0,
+        "nterm46_total_plus": 62,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 60,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 2,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {
+          "chrX:44284308(T/C)": {
+            "+": {
+              "T": 22
+            },
+            "-": {}
+          },
+          "chrX:44284352(C/T)": {
+            "+": {
+              "C": 20
+            },
+            "-": {}
+          },
+          "chrX:44284369(A/G)": {
+            "+": {
+              "A": 27
+            },
+            "-": {}
+          },
+          "chrX:44284421(G/A)": {
+            "+": {
+              "G": 33
+            },
+            "-": {}
+          },
+          "chrX:44284426(A/T)": {
+            "+": {
+              "A": 35
+            },
+            "-": {}
+          }
+        }
+      },
+      "TATDN2P3_chr13": {
+        "total_reads": 212,
+        "sense_plus": 38,
+        "antisense_minus": 174,
+        "uniq_mapq20_plus": 38,
+        "uniq_mapq20_minus": 174,
+        "diag_self_only_plus": 20,
+        "diag_self_only_minus": 120,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 18,
+        "diag_ambig_no_site_minus": 52,
+        "hom_region_diag_self_plus": 20,
+        "hom_region_diag_self_minus": 120,
+        "nterm46_total_plus": 7,
+        "nterm46_total_minus": 3,
+        "nterm46_diag_self_plus": 4,
+        "nterm46_diag_self_minus": 3,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 3,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {
+          "chr13:23245240(C/T)": {
+            "+": {
+              "C": 4
+            },
+            "-": {
+              "C": 1
+            }
+          },
+          "chr13:23245284(T/C)": {
+            "+": {
+              "T": 4
+            },
+            "-": {
+              "T": 2
+            }
+          },
+          "chr13:23245301(G/A)": {
+            "+": {
+              "G": 4
+            },
+            "-": {
+              "G": 2
+            }
+          }
+        }
+      }
+    },
+    "ENCSR755LFM_ENCFF230TDP": {
+      "desc": "ENCODE Fetal Testis polyA+ RNA-seq (STAR GRCh38)",
+      "total_mapped": 65325505,
+      "lib_type": "UNSTRANDED",
+      "strand_votes": {
+        "RF": 210,
+        "FR": 202
+      },
+      "sgcg_exon_reads_mapq20": 225,
+      "sgcg_intron_spanning_reads": 4,
+      "sgcg_flank_up_5kb": {
+        ".": 11,
+        "uniq_.": 10
+      },
+      "sgcg_flank_dn_5kb": {
+        ".": 42,
+        "uniq_.": 33
+      },
+      "TATDN2P1_chrX": {
+        "total_reads": 65,
+        "sense_plus": 0,
+        "antisense_minus": 0,
+        "uniq_mapq20_plus": 0,
+        "uniq_mapq20_minus": 0,
+        "diag_self_only_plus": 0,
+        "diag_self_only_minus": 0,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 0,
+        "diag_ambig_no_site_minus": 0,
+        "hom_region_diag_self_plus": 0,
+        "hom_region_diag_self_minus": 0,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {
+          "chrX:44284308(T/C)": {
+            "+": {},
+            "-": {}
+          },
+          "chrX:44284352(C/T)": {
+            "+": {},
+            "-": {}
+          },
+          "chrX:44284369(A/G)": {
+            "+": {},
+            "-": {}
+          }
+        }
+      },
+      "TATDN2P3_chr13": {
+        "total_reads": 15,
+        "sense_plus": 0,
+        "antisense_minus": 0,
+        "uniq_mapq20_plus": 0,
+        "uniq_mapq20_minus": 0,
+        "diag_self_only_plus": 0,
+        "diag_self_only_minus": 0,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 0,
+        "diag_ambig_no_site_minus": 0,
+        "hom_region_diag_self_plus": 0,
+        "hom_region_diag_self_minus": 0,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {}
+      }
+    },
+    "ENCSR819LQD_ENCFF883ISL": {
+      "desc": "ENCODE Fetal Testis PacBio Iso-Seq (GRCh38)",
+      "total_mapped": 5589286,
+      "lib_type": "FR",
+      "strand_votes": {
+        "note": "PacBio Iso-Seq cDNA"
+      },
+      "sgcg_exon_reads_mapq20": 99,
+      "sgcg_intron_spanning_reads": 56,
+      "sgcg_flank_up_5kb": {
+        "+": 5,
+        "uniq_+": 5,
+        "-": 5,
+        "uniq_-": 4
+      },
+      "sgcg_flank_dn_5kb": {
+        "+": 8,
+        "uniq_+": 8,
+        "-": 7,
+        "uniq_-": 7
+      },
+      "TATDN2P1_chrX": {
+        "total_reads": 8,
+        "sense_plus": 3,
+        "antisense_minus": 5,
+        "uniq_mapq20_plus": 3,
+        "uniq_mapq20_minus": 5,
+        "diag_self_only_plus": 3,
+        "diag_self_only_minus": 3,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 0,
+        "diag_ambig_no_site_minus": 2,
+        "hom_region_diag_self_plus": 3,
+        "hom_region_diag_self_minus": 3,
+        "nterm46_total_plus": 2,
+        "nterm46_total_minus": 2,
+        "nterm46_diag_self_plus": 2,
+        "nterm46_diag_self_minus": 2,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {
+          "chrX:44284308(T/C)": {
+            "+": {
+              "T": 2
+            },
+            "-": {
+              "T": 2
+            }
+          },
+          "chrX:44284352(C/T)": {
+            "+": {
+              "C": 2
+            },
+            "-": {
+              "C": 2
+            }
+          },
+          "chrX:44284369(A/G)": {
+            "+": {
+              "A": 2
+            },
+            "-": {
+              "A": 2
+            }
+          },
+          "chrX:44284421(G/A)": {
+            "+": {
+              "G": 2
+            },
+            "-": {
+              "G": 2
+            }
+          },
+          "chrX:44284426(A/T)": {
+            "+": {
+              "A": 2
+            },
+            "-": {
+              "A": 2
+            }
+          }
+        }
+      },
+      "TATDN2P3_chr13": {
+        "total_reads": 10,
+        "sense_plus": 6,
+        "antisense_minus": 4,
+        "uniq_mapq20_plus": 6,
+        "uniq_mapq20_minus": 4,
+        "diag_self_only_plus": 2,
+        "diag_self_only_minus": 1,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 4,
+        "diag_ambig_no_site_minus": 3,
+        "hom_region_diag_self_plus": 2,
+        "hom_region_diag_self_minus": 1,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {}
+      }
+    },
+    "ENCSR966PBL_ENCFF073KGZ": {
+      "desc": "ENCODE Fetal Testis PacBio Iso-Seq (GRCh38)",
+      "total_mapped": 3255415,
+      "lib_type": "FR",
+      "strand_votes": {
+        "note": "PacBio Iso-Seq cDNA"
+      },
+      "sgcg_exon_reads_mapq20": 61,
+      "sgcg_intron_spanning_reads": 36,
+      "sgcg_flank_up_5kb": {
+        "+": 4,
+        "uniq_+": 4,
+        "-": 2,
+        "uniq_-": 2
+      },
+      "sgcg_flank_dn_5kb": {
+        "+": 7,
+        "uniq_+": 7,
+        "-": 2,
+        "uniq_-": 2
+      },
+      "TATDN2P1_chrX": {
+        "total_reads": 2,
+        "sense_plus": 2,
+        "antisense_minus": 0,
+        "uniq_mapq20_plus": 2,
+        "uniq_mapq20_minus": 0,
+        "diag_self_only_plus": 1,
+        "diag_self_only_minus": 0,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 1,
+        "diag_ambig_no_site_minus": 0,
+        "hom_region_diag_self_plus": 1,
+        "hom_region_diag_self_minus": 0,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {}
+      },
+      "TATDN2P3_chr13": {
+        "total_reads": 5,
+        "sense_plus": 4,
+        "antisense_minus": 1,
+        "uniq_mapq20_plus": 4,
+        "uniq_mapq20_minus": 1,
+        "diag_self_only_plus": 0,
+        "diag_self_only_minus": 0,
+        "diag_other_only_plus": 0,
+        "diag_other_only_minus": 0,
+        "diag_ambig_no_site_plus": 4,
+        "diag_ambig_no_site_minus": 1,
+        "hom_region_diag_self_plus": 0,
+        "hom_region_diag_self_minus": 0,
+        "nterm46_total_plus": 0,
+        "nterm46_total_minus": 0,
+        "nterm46_diag_self_plus": 0,
+        "nterm46_diag_self_minus": 0,
+        "nterm46_diag_other_plus": 0,
+        "nterm46_diag_other_minus": 0,
+        "nterm46_ambig_plus": 0,
+        "nterm46_ambig_minus": 0,
+        "nterm46_site_bases": {}
+      }
+    }
+  },
+  "sra_adult_testis_isoseq": {
+    "SRR12544672": {
+      "desc": "Pooled adult human testis PacBio Iso-Seq TeloPrime",
+      "n_reads": 606488,
+      "counts": {
+        "TATDN2_chr3": 1,
+        "TATDN2P1_chrX": 1,
+        "TATDN2P2_chr6": 1
+      },
+      "TATDN2P3_hits": [],
+      "TATDN2P1_hits": [
+        {
+          "qname": "SRR12544672.304632",
+          "qlen": 2213,
+          "strand": "+",
+          "tstart": 4676,
+          "tend": 5957,
+          "nmatch": 1271,
+          "blen": 1281,
+          "id": 0.9922,
+          "mapq": 60,
+          "covers_M1_46aa": false
+        }
+      ]
+    },
+    "SRR12544673": {
+      "desc": "Pooled adult human testis PacBio Iso-Seq",
+      "n_reads": 551565,
+      "counts": {
+        "TATDN2P2_chr6": 1,
+        "TATDN2P1_chrX": 1
+      },
+      "TATDN2P3_hits": [],
+      "TATDN2P1_hits": [
+        {
+          "qname": "SRR12544673.502521",
+          "qlen": 3452,
+          "strand": "+",
+          "tstart": 1294,
+          "tend": 4735,
+          "nmatch": 3434,
+          "blen": 3444,
+          "id": 0.9971,
+          "mapq": 60,
+          "covers_M1_46aa": true
+        }
+      ]
+    }
+  },
+  "prjeb28810_matched_rna_note": "ENA FTP downloads for ERR2812361-ERR2812363 failed with transient transfer errors (curl 18/52) during audit; 6 ENCODE testis BAMs (>520M reads) and 2 pooled adult testis PacBio Iso-Seq libraries (1.16M CCS reads) were completed in full.",
+  "verdict": "TATDN2P3 (chr13) is an antisense-SGCG-intron-buried processed pseudogene with 0/5 validated PSMs, 0 sense+ Ribo-seq reads in its 46-aa N-terminal ORF, 0 adult polyA+ sense+ diagnostic reads, 0 adult PacBio Iso-Seq reads, and 6-54x antisense SGCG intron excess in total RNA."
+}
